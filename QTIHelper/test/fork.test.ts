@@ -1,5 +1,7 @@
 import type { Kysely } from 'kysely';
 import { describe, expect, it } from 'vitest';
+import { DEFAULT_LOGO, logoFor, SPECIAL_LOGOS, validateCalendar } from '../src/fork/logo/calendar.ts';
+import { todaysLogo } from '../src/fork/logo/index.ts';
 import { isQti } from '../src/fork/qti/access.ts';
 import { postMotd } from '../src/fork/qti/index.ts';
 import { renameForClone } from '../src/fork/qti/rename.ts';
@@ -93,7 +95,7 @@ describe('ticket store', () => {
 });
 
 describe('/motd API contract', () => {
-  const cfg = { QTI_ADMIN_IDS: [], QTI_MOTD_URL: 'https://api.example/motd', QTI_MOTD_TOKEN: 'secret' };
+  const cfg = { QTI_ADMIN_IDS: [], QTI_MOTD_URL: 'https://api.example/motd', QTI_MOTD_TOKEN: 'secret', QTI_LOGO_TZ: 'Europe/London' };
   it('POSTs {"motd": text} with a Bearer token', async () => {
     let seen: { url: string; init: RequestInit } | null = null;
     await postMotd('Hello QTI', cfg, (async (url: string, init: RequestInit) => {
@@ -124,5 +126,47 @@ describe('QTI access', () => {
     expect(await isQti(interaction({ roles: ['111111111111111111'] }), ctx)).toBe(true);
     expect(await isQti(interaction({ admin: true }), ctx)).toBe(true);
     expect(await isQti(interaction({ roles: ['222222222222222222'] }), ctx)).toBe(false);
+  });
+});
+
+describe('scheduled logo', () => {
+  it.each([
+    [12, 1, 'Christmas'],
+    [12, 15, 'Christmas'],
+    [12, 27, 'Christmas'],
+    [12, 28, 'Default'],
+    [10, 31, 'Halloween'],
+    [6, 1, 'Pride'],
+    [6, 30, 'Pride'],
+    [7, 1, 'Default'],
+    [2, 25, 'Inverted'],
+    [5, 11, 'Black & white'],
+    [6, 27, 'A4E0C3'],
+    [8, 11, '00A19B'],
+    [7, 14, '6D0808'],
+    [1, 1, 'Default'],
+  ])('%i/%i -> %s', (m, d, name) => expect(logoFor(m, d).name).toBe(name));
+
+  it('falls back to the default logo', () => expect(logoFor(3, 3).url).toBe(DEFAULT_LOGO));
+
+  it('supports ranges, including ones that wrap the new year, and first match wins', () => {
+    const list = [
+      { name: 'Day', date: '12-25', url: 'https://x/a' },
+      { name: 'Winter', date: '12-20', until: '01-02', url: 'https://x/b' },
+    ];
+    expect(logoFor(12, 25, list).name).toBe('Day');
+    expect(logoFor(12, 31, list).name).toBe('Winter');
+    expect(logoFor(1, 2, list).name).toBe('Winter');
+    expect(logoFor(1, 3, list).name).toBe('Default');
+  });
+
+  it('uses the configured time zone to decide the day', () => {
+    expect(todaysLogo(Date.parse('2026-10-30T23:30:00Z'), 'Europe/Paris').name).toBe('Halloween');
+    expect(todaysLogo(Date.parse('2026-10-30T23:30:00Z'), 'UTC').name).toBe('Default');
+  });
+
+  it('the shipped calendar is valid', () => {
+    expect(() => validateCalendar(SPECIAL_LOGOS)).not.toThrow();
+    expect(() => validateCalendar([{ name: 'bad', date: '13-01', url: 'https://x' }])).toThrow();
   });
 });
