@@ -1,5 +1,6 @@
 import type { Module } from '../modules/types.ts';
 import { colourModule } from './colour/index.ts';
 import { jagModule } from './jag/index.js';
+import { whitelistModule } from './whitelist/index.ts';
 
-export const forkModules: Module[] = [colourModule, jagModule];
+export const forkModules: Module[] = [colourModule, jagModule, whitelistModule];
