@@ -1,0 +1,7 @@
+kind: reaction-roles
+panels:
+  - title: Age
+    exclusive: true
+    roles:
+      - emoji: "👶"
+        id: "1582664567648026809"

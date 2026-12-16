@@ -37,9 +37,14 @@ async function main() {
   const intents = [GatewayIntentBits.Guilds, GatewayIntentBits.GuildMembers];
   const messageContent = config.ENABLE_MESSAGE_CONTENT || modules.some((m) => m.needsMessageContent);
   if (messageContent) intents.push(GatewayIntentBits.GuildMessages, GatewayIntentBits.MessageContent);
+  const partials = [Partials.GuildMember];
+  if (modules.some((m) => m.needsReactions)) {
+    intents.push(GatewayIntentBits.GuildMessageReactions);
+    partials.push(Partials.Message, Partials.Reaction, Partials.User);
+  }
   const client = new Client({
     intents,
-    partials: [Partials.GuildMember],
+    partials,
     makeCache: Options.cacheWithLimits({
       ...Options.DefaultMakeCacheSettings,
       GuildMemberManager: { maxSize: 500, keepOverLimit: (m) => m.id === m.client.user.id },
@@ -107,6 +112,12 @@ async function main() {
   client.on(Events.MessageCreate, (msg) => {
     if (msg.inGuild() && !msg.author.bot) dispatch('message', msg.guildId, (fn) => fn(msg, ctx));
   });
+  client.on(Events.MessageReactionAdd, (r, u) => {
+    if (r.message.guildId) dispatch('reactionAdd', r.message.guildId, (fn) => fn(r, u, ctx));
+  });
+  client.on(Events.MessageReactionRemove, (r, u) => {
+    if (r.message.guildId) dispatch('reactionRemove', r.message.guildId, (fn) => fn(r, u, ctx));
+  });
   client.on(Events.GuildCreate, (g) => {
     void svc.guilds.ensure(g.id).then(() => dispatch('guildJoin', g.id, (fn) => fn(g, ctx)));
   });
@@ -116,11 +127,11 @@ async function main() {
 
   const http = config.port
     ? await startHttpServer({
-        port: config.port,
-        metrics: svc.metrics,
-        log,
-        health: async () => ({ gateway: client.isReady(), db: await sql`select 1`.execute(db).then(() => true, () => false) }),
-      })
+      port: config.port,
+      metrics: svc.metrics,
+      log,
+      health: async () => ({ gateway: client.isReady(), db: await sql`select 1`.execute(db).then(() => true, () => false) }),
+    })
     : null;
 
   client.once(Events.ClientReady, async (ready) => {

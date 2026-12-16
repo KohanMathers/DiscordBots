@@ -3,6 +3,10 @@ import type {
   ChatInputCommandInteraction,
   Guild,
   GuildMember,
+  MessageReaction,
+  PartialMessageReaction,
+  PartialUser,
+  User,
   Message,
   MessageComponentInteraction,
   MessageContextMenuCommandInteraction,
@@ -46,6 +50,8 @@ export interface ModuleEvents {
   message?(m: Message<true>, ctx: BotContext): Promise<void>;
   guildJoin?(g: Guild, ctx: BotContext): Promise<void>;
   ready?(ctx: BotContext): Promise<void>;
+  reactionAdd?(r: MessageReaction | PartialMessageReaction, u: User | PartialUser, ctx: BotContext): Promise<void>;
+  reactionRemove?(r: MessageReaction | PartialMessageReaction, u: User | PartialUser, ctx: BotContext): Promise<void>;
 }
 
 export interface Module {
@@ -54,6 +60,7 @@ export interface Module {
   description: string;
   required?: boolean;
   needsMessageContent?: boolean;
+  needsReactions?: boolean;
   commands?: CommandSpec[];
   components?: ComponentSpec[];
   settings?: SettingSpec<any>[];
