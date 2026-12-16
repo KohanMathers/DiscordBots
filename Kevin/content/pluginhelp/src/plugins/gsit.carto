@@ -1,0 +1,60 @@
+module plugins.gsit
+
+import help.ui.{Page, Para, Section, Command, Tip, Warning, Option, back, home}
+
+pub map gsit
+    on back -> back
+    on home -> end
+
+    node overview: Page
+        title = "🪑 GSit"
+        description = "Sit on stairs, slabs and carpets, sit on other players, lay down, crawl and pose."
+        color = "#c27c0e"
+        Section("Get up", "**Sneak** to get up from anything.", inline: true)
+        Section("Sit by clicking", "Right-click a stair, slab, carpet or snow layer **with an empty hand**.", inline: true)
+        choice
+            > (emoji: "📜") "Commands" #primary -> commands
+            > (emoji: "🧍") "Sitting on players" -> playersit
+            > (emoji: "🐛") "Crawling" -> crawling
+            > (emoji: "🔕") "Turning click-sitting off" -> toggles
+            > (emoji: "❓") "\"You can't sit here!\"" -> faq_cant
+
+    node commands: Page
+        title = "🪑 GSit · Commands"
+        Command("/sit", "Sit down where you are.", permission: "gsit.sit", aliases: ["/gsit"])
+        Command("/lay", "Lay down on your back.", permission: "gsit.lay", aliases: ["/glay", "/layback"])
+        Command("/bellyflop", "Lay on your front.", permission: "gsit.bellyflop", aliases: ["/gbellyflop"])
+        Command("/legsup", "Lay down with your legs up.", permission: "gsit.legsup", aliases: ["/glegsup"])
+        Command("/spin", "Spin around on the spot.", permission: "gsit.spin", aliases: ["/gspin"])
+        Command("/crawl", "Start or stop crawling.", permission: "gsit.crawl", aliases: ["/gcrawl"])
+        Tip("While you're laying down you don't count towards sleeping, so everyone else can still skip the night, and your phantom timer resets.")
+        await
+
+    node playersit: Page
+        title = "🪑 GSit · Sitting on players"
+        Para("Right-click another player **with an empty hand** to sit on their head. People can stack up on top of each other.")
+        Para("If someone is sitting on you, **sneak** to throw them off.")
+        Command("/sit playertoggle", "Stop people sitting on you, and stop yourself sitting on people by clicking. Run it again to turn it back on.", permission: "gsit.playersittoggle")
+        await
+
+    node crawling: Page
+        title = "🪑 GSit · Crawling"
+        Para("Use `/crawl`, or **sneak** in front of a 1-block-high gap to crawl into it.")
+        Para("Sneak again, or run `/crawl`, to stand up.")
+        Command("/crawl toggle", "Turn sneak-to-crawl off or on for yourself.", permission: "gsit.crawltoggle")
+        await
+
+    node toggles: Page
+        title = "🪑 GSit · Turning click-sitting off"
+        Command("/sit toggle", "Stop right-clicking stairs, slabs and carpets from sitting you down. Run it again to turn it back on.", permission: "gsit.sittoggle")
+        Command("/sit playertoggle", "The same for sitting on players.", permission: "gsit.playersittoggle")
+        Command("/crawl toggle", "The same for sneak-to-crawl.", permission: "gsit.crawltoggle")
+        Tip("`/sit toggle off` and `/sit toggle on` set it directly instead of flipping it.")
+        await
+
+    node faq_cant: Page
+        title = "\"You can't sit here!\""
+        Para("Some things to check:")
+        Para("• Your hand has to be empty.\n• Slabs have to be bottom slabs, and stairs the right way up.\n• Someone else might already be sitting there.\n• The spot has to be safe to sit in.")
+        Warning("Some commands, like `/skin`, are blocked while you're sitting. Get up first.")
+        await

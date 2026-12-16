@@ -1,0 +1,51 @@
+module help.menu
+
+import help.ui.{Page, Tip, Option}
+import plugins.slashhome.slashhome
+import plugins.pronouns.pronouns
+import plugins.chatdesign.chatdesign
+import plugins.gsit.gsit
+import plugins.veinminer.veinminer
+import plugins.skinsrestorer.skinsrestorer
+import plugins.attune.attune
+import plugins.pentara.pentara
+import plugins.afk.afk
+import plugins.boxbox.boxbox
+
+@endless
+pub map pluginhelp
+    node menu: Page
+        title = "Plugin help"
+        description = "Pick a plugin to see what it does and how to use it."
+        Tip("You can come back here any time with the 🏠 button.")
+        choice
+            > (emoji: "🏡", description: "Set homes, teleport to them and share them") "SlashHome"
+                call slashhome()
+                -> self
+            > (emoji: "🏳️‍🌈", description: "Show your pronouns next to your name") "Pronouns"
+                call pronouns()
+                -> self
+            > (emoji: "💬", description: "How chat looks, nicknames, locked chat") "ChatDesign"
+                call chatdesign()
+                -> self
+            > (emoji: "🪑", description: "Sit, lay, crawl and sit on other players") "GSit"
+                call gsit()
+                -> self
+            > (emoji: "⛏️", description: "Mine whole veins and trees at once") "VeinMiner"
+                call veinminer()
+                -> self
+            > (emoji: "👕", description: "Change your skin in-game") "SkinsRestorer"
+                call skinsrestorer()
+                -> self
+            > (emoji: "✨", description: "Craftable traits, mastery and evolutions") "Attune"
+                call attune()
+                -> self
+            > (emoji: "🏰", description: "Double doors and other server features") "PentaraPlugin"
+                call pentara()
+                -> self
+            > (emoji: "💤", description: "Mark yourself as away") "AFK"
+                call afk()
+                -> self
+            > (emoji: "🏁", description: "Ice boat racing") "BoxBox"
+                call boxbox()
+                -> self

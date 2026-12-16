@@ -8,6 +8,9 @@ importers:
 
   .:
     dependencies:
+      '@kohanmathers/carto':
+        specifier: ^1.0.0
+        version: 1.0.0
       better-sqlite3:
         specifier: ^13.0.3
         version: 13.0.3
@@ -82,6 +85,11 @@ packages:
 
   '@jridgewell/trace-mapping@0.3.31':
     resolution: {integrity: sha512-zzNR+SdQSDJzc8joaeP8QQoCQr8NuYx2dIIytl1QeBEZHJ9uW6hebsrYgbz8hJwUQao3TWCMtmfV8Nu1twOLAw==}
+
+  '@kohanmathers/carto@1.0.0':
+    resolution: {integrity: sha512-9+YET3apMwzkR88UWHViPFyWMdZTmZ+SIafP/rIDsvSpUWQVscDTSxh/hovFuPDHUk/v+mxLeFj6D2L0xZifiA==}
+    engines: {node: '>=22'}
+    hasBin: true
 
   '@oxc-project/types@0.156.0':
     resolution: {integrity: sha512-1Duyg48TdJNdyhEB8Xn1L36bT9Pv6GUtlKjHxOys8xkaF/rQq3XJE+bAurSK/AgIz5mGFsb77cn9Pb20+WCScw==}
@@ -820,6 +828,8 @@ snapshots:
     dependencies:
       '@jridgewell/resolve-uri': 3.1.2
       '@jridgewell/sourcemap-codec': 1.6.0
+
+  '@kohanmathers/carto@1.0.0': {}
 
   '@oxc-project/types@0.156.0': {}
 

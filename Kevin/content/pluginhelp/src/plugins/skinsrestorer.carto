@@ -1,0 +1,53 @@
+module plugins.skinsrestorer
+
+import help.ui.{Page, Para, Section, Command, Tip, Link, Option, back, home}
+
+pub map skinsrestorer
+    on back -> back
+    on home -> end
+
+    node overview: Page
+        title = "👕 SkinsRestorer"
+        description = "Change your skin on the server to any player's skin, a skin from a link, or a random one."
+        color = "#1abc9c"
+        Section("Cooldown", "**30 seconds** between skin changes.", inline: true)
+        Section("Quickest way", "`/skin <player name>`", inline: true)
+        choice
+            > (emoji: "📜") "Commands" #primary -> commands
+            > (emoji: "🔗") "Using a skin from a link" -> url
+            > (emoji: "⭐") "Favourites and history" -> favourites
+            > (emoji: "❓") "My skin didn't change" -> faq
+
+    node commands: Page
+        title = "👕 SkinsRestorer · Commands"
+        Command("/skin <name>", "Use that player's skin.", permission: "skinsrestorer.command.set", aliases: ["/skin set <name>"])
+        Command("/skin url <link> [classic|slim]", "Use a skin from an image link.", permission: "skinsrestorer.command.set.url")
+        Command("/skins", "Open the skin menu and pick one.", permission: "skinsrestorer.command.gui", aliases: ["/skin menu"])
+        Command("/skin random", "Get a random skin.", permission: "skinsrestorer.command.random")
+        Command("/skin search <tag>", "Get a link to skins with a tag, such as `knight`.", permission: "skinsrestorer.command.search")
+        Command("/skin undo", "Go back to your previous skin.", permission: "skinsrestorer.command.undo", aliases: ["/skin revert"])
+        Command("/skin clear", "Remove your custom skin and go back to your own.", permission: "skinsrestorer.command.clear", aliases: ["/skin reset"])
+        Command("/skin update", "Reload your skin, for example after changing it on minecraft.net.", permission: "skinsrestorer.command.update", aliases: ["/skin refresh"])
+        Command("/skin edit", "Get a link to edit your current skin online.", permission: "skinsrestorer.command.edit")
+        await
+
+    node url: Page
+        title = "👕 SkinsRestorer · Skins from a link"
+        Command("/skin url <link> [classic|slim]", "Use a skin image from a link. Add `slim` for skins with thin arms.", permission: "skinsrestorer.command.set.url")
+        Para("The link has to go straight to the skin's PNG file. A NameMC skin page link works with `/skin <link>` too.")
+        Tip("Run `/skin search <tag>` to get a NameMC link to browse skins.")
+        Link("Browse skins on NameMC", "https://namemc.com/minecraft-skins")
+        await
+
+    node favourites: Page
+        title = "👕 SkinsRestorer · Favourites and history"
+        Command("/skin favourite", "Save the skin you're wearing to your favourites.", permission: "skinsrestorer.command.favourite")
+        Command("/skin favourites", "List your favourite skins.", permission: "skinsrestorer.command.favourite")
+        Command("/skin history", "List skins you've worn before.", permission: "skinsrestorer.command.undo")
+        Command("/skin undo", "Go back to your previous skin.", permission: "skinsrestorer.command.undo")
+        await
+
+    node faq: Page
+        title = "My skin didn't change"
+        Para("• **\"You can change your skin again in…\"**: wait for the 30 second cooldown.\n• **Sitting down?** `/skin` doesn't work while you're sitting or laying. Sneak to get up first.\n• **Wrong arms?** Use `/skin url <link> slim` or `classic`.\n• **Still your old skin?** Try `/skin update`.")
+        await

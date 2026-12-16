@@ -11,9 +11,13 @@
     "start": "node --env-file-if-exists=.env src/main.ts",
     "dev": "node --env-file-if-exists=.env --watch src/main.ts",
     "typecheck": "tsc",
-    "test": "vitest run"
+    "test": "vitest run",
+    "help:build": "carto -C content/pluginhelp build",
+    "help:test": "carto -C content/pluginhelp test --coverage",
+    "help:play": "carto -C content/pluginhelp play pluginhelp"
   },
   "dependencies": {
+    "@kohanmathers/carto": "^1.0.0",
     "better-sqlite3": "^13.0.3",
     "discord.js": "^14.28.1",
     "kysely": "^0.29.8",

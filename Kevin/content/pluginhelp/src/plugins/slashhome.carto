@@ -1,0 +1,98 @@
+module plugins.slashhome
+
+import help.ui.{Page, Para, Section, Command, Tip, Warning, Option, back, home, has_permission}
+
+pub map slashhome
+    on back -> back
+    on home -> end
+
+    node overview: Page
+        title = "🏡 SlashHome"
+        description = "Save places in the world, teleport back to them, and share them with friends."
+        color = "#3ba55d"
+        Section("Homes", "You can have up to **10** homes.", inline: true)
+        Section("Warmup", "**3 seconds**. Moving cancels it.", inline: true)
+        Section("Cooldown", "**5 seconds** between teleports.", inline: true)
+        Tip("Your home called `home` is your default: `/home` and `/sethome` with no name use it, and you respawn there.")
+        choice
+            > (emoji: "📜") "Commands" #primary -> commands
+            > (emoji: "🤝") "Sharing homes" -> sharing
+            > (emoji: "🏷️") "Tags" -> tags
+            > (emoji: "❓") "FAQ" -> faq
+            > (emoji: "🛡️") "Staff commands" if has_permission("ManageMessages") #danger -> staff
+
+    node commands: Page
+        title = "🏡 SlashHome · Commands"
+        Command("/sethome [name]", "Save a home where you're standing. With no name it sets your default home, `home`.", permission: "slashhome.sethome")
+        Command("/home [name]", "Teleport to one of your homes. With no name it goes to `home`.", permission: "slashhome.home")
+        Command("/home <player> <name>", "Teleport to a home someone has shared with you.", permission: "slashhome.home.other")
+        Command("/homes [tag]", "List your homes, or only the ones with a tag.", permission: "slashhome.homes")
+        Command("/homeinfo [name]", "Show a home's coordinates, world, visits, tags and who it's shared with.", permission: "slashhome.info")
+        Command("/delhome [name]", "Delete a home.", permission: "slashhome.delhome")
+        Tip("Home names aren't case-sensitive: `Farm` and `farm` are the same home.")
+        await
+
+    node sharing: Page
+        title = "🏡 SlashHome · Sharing"
+        description = "Let friends teleport to one of your homes."
+        Command("/sharehome <name> <player> [duration]", "Share a home. Add a duration such as `30m`, `2h`, `7d`, `1mo` or `1y` to make it temporary.", permission: "slashhome.sharehome")
+        Command("/revokehome <name> <player>", "Take back someone's access to a home.", permission: "slashhome.revokehome")
+        Para("The other player then uses `/home <your name> <home name>`. They don't need to be online when you share it.")
+        Para("Duration units: `s`, `m`, `h`, `d`, `mo` (30 days) and `y`.")
+        await
+
+    node tags: Page
+        title = "🏡 SlashHome · Tags"
+        description = "Group your homes, for example `farm` or `base`."
+        Command("/taghome [name] <tag>", "Add a tag to a home. With only a tag, it tags `home`.", permission: "slashhome.taghome")
+        Command("/untaghome [name] <tag>", "Remove a tag from a home.", permission: "slashhome.untaghome")
+        Command("/homes <tag>", "List only the homes with that tag.", permission: "slashhome.homes")
+        await
+
+    node faq: Page
+        title = "🏡 SlashHome · FAQ"
+        choice
+            > "\"You already have a default home\"" -> faq_default
+            > "\"Home may be unsafe\"" -> faq_unsafe
+            > "\"Teleport cancelled because you moved\"" -> faq_moved
+            > "\"You can only set a max of 10 homes\"" -> faq_limit
+            > "I want to move a home" -> faq_move
+
+    node faq_default: Page
+        title = "\"You already have a default home\""
+        Para("`/sethome` with no name replaces your default home, so it asks first. Run `/sethome` again to confirm.")
+        await
+
+    node faq_unsafe: Page
+        title = "\"Home may be unsafe\""
+        Para("SlashHome checks where you'd land: no ground, lava, or blocks where your feet or head would be.")
+        Warning("Run the same `/home` command again to teleport anyway.")
+        await
+
+    node faq_moved: Page
+        title = "\"Teleport cancelled because you moved\""
+        Para("There's a 3 second warmup. Stand still until it finishes. Turning your head is fine; moving to another block isn't.")
+        await
+
+    node faq_limit: Page
+        title = "Out of homes?"
+        Para("You can have 10 homes. Delete one you don't use with `/delhome <name>`, then set the new one.")
+        await
+
+    node faq_move: Page
+        title = "Moving a home"
+        Para("For a named home, `/delhome <name>`, then stand in the new spot and `/sethome <name>`.")
+        Para("For your default home, just `/sethome` in the new spot and run it again to confirm.")
+        await
+
+    node staff: Page
+        title = "🏡 SlashHome · Staff"
+        description = "Staff can work with anyone's homes."
+        Command("/home <player> <name>", "Teleport to any player's home, shared or not.", permission: "slashhome.home.other.bypass")
+        Command("/homes <player> [tag]", "List a player's homes.", permission: "slashhome.homes.other")
+        Command("/homeinfo <player> <name>", "Show info on a player's home.", permission: "slashhome.info.other")
+        Command("/delhome <player> <name>", "Delete a player's home.", permission: "slashhome.delhome.other")
+        Command("/untaghome <player> <name> <tag>", "Remove a tag from a player's home.", permission: "slashhome.untaghome.other")
+        Command("/revokehome <owner> <name> <player>", "Remove someone's access to another player's home.", permission: "slashhome.revokehome.other")
+        Para("Staff also skip the warmup and cooldown.")
+        await

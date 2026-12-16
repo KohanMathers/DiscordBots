@@ -1,0 +1,2 @@
+minimumReleaseAgeExclude:
+  - '@kohanmathers/carto@1.0.0'

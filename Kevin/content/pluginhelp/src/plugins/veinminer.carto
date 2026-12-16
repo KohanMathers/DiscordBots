@@ -1,0 +1,59 @@
+module plugins.veinminer
+
+import help.ui.{Page, Para, Section, Command, Tip, Warning, Link, Option, back, home}
+
+pub map veinminer
+    on back -> back
+    on home -> end
+
+    node overview: Page
+        title = "⛏️ VeinMiner"
+        description = "Break a whole vein of ore, a whole tree or a field of crops in one go."
+        color = "#e67e22"
+        Section("How", "Hold **sneak** and break a block with the right tool.", inline: true)
+        Section("Max blocks", "**64** at a time", inline: true)
+        Para("Drops and XP all land where you broke the first block.")
+        Warning("It costs extra hunger, and your tool takes damage for every block.")
+        choice
+            > (emoji: "📜") "Commands" #primary -> commands
+            > (emoji: "🪓") "What each tool mines" -> tools
+            > (emoji: "📐") "Patterns" -> patterns
+            > (emoji: "🎮") "Activation modes" -> modes
+
+    node commands: Page
+        title = "⛏️ VeinMiner · Commands"
+        Command("/veinminer toggle [category]", "Turn vein mining off or on, for every tool or just one category (`axe`, `hoe`, `pickaxe`, `shears`, `shovel`).", permission: "veinminer.command.toggle", aliases: ["/vm toggle"])
+        Command("/veinminer mode <mode>", "Choose how you start vein mining. See **Activation modes**.", permission: "veinminer.command.mode", aliases: ["/vm mode"])
+        Command("/veinminer pattern <pattern>", "Choose what shape gets mined. See **Patterns**.", permission: "veinminer.command.pattern", aliases: ["/vm pattern"])
+        await
+
+    node tools: Page
+        title = "⛏️ VeinMiner · What each tool mines"
+        Section("⛏️ Pickaxe", "Every ore (coal, copper, iron, gold, nether gold, lapis, redstone, diamond, emerald and quartz), ancient debris, raw ore blocks, amethyst clusters, glowstone, magma blocks, obsidian and observers.")
+        Section("🪓 Axe", "Logs and wood of every tree, mushroom blocks, mangrove roots, melons, pumpkins and creaking hearts.")
+        Section("🌾 Hoe", "Fully grown wheat, carrots, potatoes and beetroots, mushrooms, moss and sculk.")
+        Section("🪣 Shovel", "Sand, red sand, gravel, clay, mud, soul sand, soul soil and snow.")
+        Section("✂️ Shears", "Leaves, wool, cobwebs and glow lichen.")
+        Section("🧰 Any of the tools above", "Ice, packed ice and blue ice.")
+        Tip("Crops only vein-mine when they're fully grown, so you won't flatten a half-grown field.")
+        await
+
+    node patterns: Page
+        title = "⛏️ VeinMiner · Patterns"
+        Section("`default`", "Mines every connected block of the same type: a whole vein or tree.")
+        Section("`tunnel`", "Digs a 3×3 tunnel straight ahead.")
+        Section("`staircase_up` / `staircase_down`", "Digs a staircase up or down.")
+        Tip("Every pattern only breaks blocks of the same type as the first one, up to 64 blocks.")
+        Para("Change it with `/vm pattern <name>`, for example `/vm pattern tunnel`.")
+        await
+
+    node modes: Page
+        title = "⛏️ VeinMiner · Activation modes"
+        Section("`sneak`", "Vein mine while sneaking. This is the default.")
+        Section("`stand`", "Vein mine while **not** sneaking. Sneak to break one block.")
+        Section("`always`", "Always vein mine.")
+        Section("`client`", "Use a key bind. Needs the VeinMiner Companion mod.")
+        Section("`none`", "Never vein mine.")
+        Para("Change it with `/vm mode <name>`, for example `/vm mode stand`.")
+        Link("VeinMiner Companion mod", "https://www.curseforge.com/minecraft/mc-mods/veinminer-companion")
+        await

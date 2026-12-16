@@ -1,0 +1,38 @@
+module plugins.chatdesign
+
+import help.ui.{Page, Para, Section, Command, Tip, Option, back, home, has_permission}
+
+pub map chatdesign
+    on back -> back
+    on home -> end
+
+    node overview: Page
+        title = "💬 ChatDesign"
+        description = "Formats the in-game chat: your pronouns, your rank and your name in front of every message."
+        color = "#5865f2"
+        Section("Your messages look like", "`<[they/them] Steve> hello!`")
+        Para("Pronouns come from the Pronouns plugin. Set them with `/pronouns set`.")
+        choice
+            > (emoji: "❓") "Can I change my nickname?" -> faq_nick
+            > (emoji: "🔒") "\"Chat is currently locked!\"" -> faq_locked
+            > (emoji: "🛡️") "Staff commands" if has_permission("ManageMessages") #danger -> staff
+
+    node faq_nick: Page
+        title = "Nicknames"
+        Para("Not at the moment: nicknames are turned off on this server, so `/nick` replies \"Invalid nickname!\" whatever you type.")
+        Tip("You can still show your pronouns next to your name with `/pronouns set`.")
+        await
+
+    node faq_locked: Page
+        title = "Locked or muted?"
+        Para("**\"Chat is currently locked!\"** means a staff member has paused chat for everyone. Wait for them to unlock it.")
+        Para("**\"You are muted!\"** means a staff member has muted you. Ask them about it on Discord.")
+        await
+
+    node staff: Page
+        title = "💬 ChatDesign · Staff"
+        Command("/chat mute <player>", "Stop a player from chatting.", permission: "chatdesign.chat.mute")
+        Command("/chat unmute <player>", "Let them chat again.", permission: "chatdesign.chat.mute")
+        Command("/chat lock", "Lock chat for everyone without the bypass.", permission: "chatdesign.chat.lock")
+        Command("/chat unlock", "Unlock chat.", permission: "chatdesign.chat.lock")
+        await

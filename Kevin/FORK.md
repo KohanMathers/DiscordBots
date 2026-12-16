@@ -17,11 +17,12 @@ This file records how this bot differs from the MemberMessenger base, so fixes t
 
 ## Changes from the base
 
-| Area        | Change                                                                                                                                 |
-| ----------- | -------------------------------------------------------------------------------------------------------------------------------------- |
-| variant.ts  | —                                                                                                                                      |
-| content/    | —                                                                                                                                      |
-| src/fork/   | `colour` module — `/colour` self-assigns a colour role from `content/fun/role-map.yaml`                                                |
-| src/fork/   | `jag` module — replies to "But it's okay" with the Jag GIF                                                                             |
-| src/fork/   | `whitelist` module — `/whitelist <username>` checks Mojang, whitelists over RCON, posts to `WHITELIST_CHANNEL_ID` (env: `WHITELIST_*`) |
-| other files | `.env.example` (`WHITELIST_*`), `test/fork.test.ts`                                                                                    |
+| Area        | Change                                                                                                                                            |
+| ----------- | ------------------------------------------------------------------------------------------------------------------------------------------------- |
+| variant.ts  | —                                                                                                                                                 |
+| content/    | —                                                                                                                                                 |
+| src/fork/   | `colour` module — `/colour` self-assigns a colour role from `content/fun/role-map.yaml`                                                           |
+| src/fork/   | `jag` module — replies to "But it's okay" with the Jag GIF                                                                                        |
+| src/fork/   | `whitelist` module — `/whitelist <username>` checks Mojang, whitelists over RCON, posts to `WHITELIST_CHANNEL_ID` (env: `WHITELIST_*`)            |
+| src/fork/   | `pluginhelp` module — `/pluginhelp` ephemeral, button-driven plugin help, written in Carto under `content/pluginhelp/` (`@kohanmathers/carto`)    |
+| other files | `.env.example` (`WHITELIST_*`), `test/fork.test.ts`, `test/pluginhelp.test.ts`, `pnpm-workspace.yaml` (lets pnpm install the fresh carto release) |

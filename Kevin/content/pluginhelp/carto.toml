@@ -1,0 +1,14 @@
+[project]
+name    = "pluginhelp"
+version = "0.1.0"
+src     = "src"
+
+[build]
+out     = "build/pluginhelp.carto.json"
+entries = ["help.menu.pluginhelp"]
+profile = "strict"
+
+[locales]
+source  = "en"
+targets = []
+dir     = "locales"

@@ -1,0 +1,277 @@
+import help.menu.pluginhelp
+import help.ui.{Command, Para, Section, back, home, has_permission}
+
+test "menu lists every plugin"
+    start pluginhelp
+    expect choices ["SlashHome", "Pronouns", "ChatDesign", "GSit", "VeinMiner", "SkinsRestorer", "Attune", "PentaraPlugin", "AFK", "BoxBox"]
+
+test "back from a plugin's first page returns to the menu"
+    start pluginhelp
+    choose "SlashHome"
+    send back
+    expect choices ["SlashHome", "Pronouns", "ChatDesign", "GSit", "VeinMiner", "SkinsRestorer", "Attune", "PentaraPlugin", "AFK", "BoxBox"]
+
+test "back inside a plugin goes to the previous page"
+    start pluginhelp
+    choose "SlashHome"
+    choose "Commands"
+    send back
+    expect choices ["Commands", "Sharing homes", "Tags", "FAQ"]
+
+test "home from deep inside a plugin returns to the menu"
+    start pluginhelp
+    choose "BoxBox"
+    choose "FAQ"
+    choose "Where did my inventory go?"
+    send home
+    expect choices ["SlashHome", "Pronouns", "ChatDesign", "GSit", "VeinMiner", "SkinsRestorer", "Attune", "PentaraPlugin", "AFK", "BoxBox"]
+
+test "back and home work in every plugin"
+    start pluginhelp
+    choose "AFK"
+    send home
+    expect at menu
+    choose "Attune"
+    send home
+    expect at menu
+    choose "GSit"
+    send home
+    expect at menu
+    choose "PentaraPlugin"
+    send back
+    expect at menu
+    choose "SkinsRestorer"
+    send home
+    expect at menu
+    choose "VeinMiner"
+    send home
+    expect at menu
+
+test "members don't see staff pages"
+    start pluginhelp
+    choose "SlashHome"
+    expect choices ["Commands", "Sharing homes", "Tags", "FAQ"]
+    send home
+    choose "Pronouns"
+    expect choices ["Commands", "Gradients", "What's allowed"]
+    send home
+    choose "ChatDesign"
+    expect choices ["Can I change my nickname?", "*locked*"]
+    send home
+    choose "PentaraPlugin"
+    expect choices ["My double door doesn't open together"]
+    send home
+    choose "BoxBox"
+    expect choices ["Getting started", "Racing commands", "Race modes", "Race engineers and radio", "Teams", "Your driver profile", "Rules and penalties", "Replays and leaderboards", "FAQ"]
+
+test "staff see staff pages"
+    mock query has_permission(_) = true
+    start pluginhelp
+    choose "SlashHome"
+    choose "Staff commands"
+    expect beat Command(usage: "/delhome <player> <name>", permission: "slashhome.delhome.other")
+    send home
+    choose "Pronouns"
+    choose "Staff commands"
+    expect beat Command(usage: "/pronouns remove <player>")
+    send home
+    choose "ChatDesign"
+    choose "Staff commands"
+    expect beat Command(usage: "/chat lock")
+    send home
+    choose "PentaraPlugin"
+    choose "Staff: event dimensions"
+    expect beat Command(usage: "/eventdim create <id>", permission: "pentara.eventdimensions")
+    send home
+    choose "BoxBox"
+    choose "Staff commands"
+    expect beat Command(usage: "/bb session create <mode> <track> [laps] [minutes]")
+
+test "slashhome pages"
+    start pluginhelp
+    choose "SlashHome"
+    expect beat Section(heading: "Homes", text: "*10*")
+    choose "Commands"
+    expect beat Command(usage: "/sethome [name]", permission: "slashhome.sethome")
+    expect beat Command(usage: "/home <player> <name>", permission: "slashhome.home.other")
+    send back
+    choose "Sharing homes"
+    expect beat Command(usage: "/sharehome <name> <player> [duration]")
+    send back
+    choose "Tags"
+    expect beat Command(usage: "/taghome [name] <tag>")
+
+test "slashhome faq"
+    start pluginhelp
+    choose "SlashHome"
+    choose "FAQ"
+    expect choices ["*default home*", "*unsafe*", "*moved*", "*max of 10 homes*", "I want to move a home"]
+    choose "*default home*"
+    send back
+    choose "*unsafe*"
+    expect beat Para(text: "*no ground*")
+    send back
+    choose "*moved*"
+    send back
+    choose "*max of 10 homes*"
+    send back
+    choose "I want to move a home"
+    expect beat Para(text: "*/delhome <name>*")
+
+test "pronouns pages"
+    start pluginhelp
+    choose "Pronouns"
+    choose "Commands"
+    expect beat Command(usage: "/pronouns set <colour> <pronouns>", aliases: ["/pronoun", "/pn"])
+    send back
+    choose "Gradients"
+    expect beat Section(heading: "Presets", text: "*transgender*")
+    send back
+    choose "What's allowed"
+    expect beat Para(text: "*word/word*")
+
+test "chatdesign pages"
+    start pluginhelp
+    choose "ChatDesign"
+    choose "Can I change my nickname?"
+    expect beat Para(text: "*turned off*")
+    send back
+    choose "*locked*"
+    expect beat Para(text: "*locked*")
+
+test "gsit pages"
+    start pluginhelp
+    choose "GSit"
+    choose "Commands"
+    expect beat Command(usage: "/sit", permission: "gsit.sit")
+    expect beat Command(usage: "/crawl")
+    send back
+    choose "Sitting on players"
+    expect beat Command(usage: "/sit playertoggle")
+    send back
+    choose "Crawling"
+    expect beat Command(usage: "/crawl toggle")
+    send back
+    choose "Turning click-sitting off"
+    expect beat Command(usage: "/sit toggle")
+    send back
+    choose "*can't sit here*"
+    expect beat Para(text: "*empty*")
+
+test "veinminer pages"
+    start pluginhelp
+    choose "VeinMiner"
+    expect beat Section(heading: "Max blocks", text: "*64*")
+    choose "Commands"
+    expect beat Command(usage: "/veinminer toggle [category]", aliases: ["/vm toggle"])
+    send back
+    choose "What each tool mines"
+    expect beat Section(heading: "⛏️ Pickaxe")
+    send back
+    choose "Patterns"
+    expect beat Section(heading: "`tunnel`")
+    send back
+    choose "Activation modes"
+    expect beat Section(heading: "`sneak`")
+
+test "skinsrestorer pages"
+    start pluginhelp
+    choose "SkinsRestorer"
+    choose "Commands"
+    expect beat Command(usage: "/skin <name>", permission: "skinsrestorer.command.set")
+    expect beat Command(usage: "/skins")
+    send back
+    choose "Using a skin from a link"
+    expect beat Command(usage: "/skin url <link> [classic|slim]")
+    send back
+    choose "Favourites and history"
+    expect beat Command(usage: "/skin favourite")
+    send back
+    choose "My skin didn't change"
+    expect beat Para(text: "*cooldown*")
+
+test "attune pages"
+    start pluginhelp
+    choose "Attune"
+    choose "Getting started"
+    expect beat Section(heading: "1. Craft an essence")
+    send back
+    choose "Commands"
+    expect beat Command(usage: "/attune", aliases: ["/att"])
+    send back
+    choose "Modifiers"
+    expect beat Section(heading: "Size (−5 to +5)")
+    send back
+    choose "Effects"
+    expect beat Section(heading: "Double Jump")
+    send back
+    choose "The altar"
+    send back
+    choose "Mastery and evolution"
+    send back
+    choose "Discovering locked traits"
+    send back
+    choose "Burdens"
+    expect beat Section(heading: "Frail")
+    send back
+    choose "Attunement and unlocks"
+    expect beat Section(heading: "100")
+
+test "pentara double doors"
+    start pluginhelp
+    choose "PentaraPlugin"
+    expect beat Section(heading: "🚪 Double doors")
+    choose "My double door doesn't open together"
+    expect beat Para(text: "*same kind of door*")
+
+test "afk is a single page"
+    start pluginhelp
+    choose "AFK"
+    expect beat Command(usage: "/afk [reason]")
+    expect beat Section(heading: "Automatic", text: "*5 minutes*")
+    send back
+    expect at menu
+
+test "boxbox pages"
+    start pluginhelp
+    choose "BoxBox"
+    choose "Getting started"
+    expect beat Section(heading: "2. Start a time trial")
+    send back
+    choose "Racing commands"
+    expect beat Command(usage: "/bb tt [track]", permission: "boxbox.play")
+    send back
+    choose "Race modes"
+    expect beat Section(heading: "Grand Prix")
+    send back
+    choose "Race engineers and radio"
+    expect beat Command(usage: "/radio <message>")
+    send back
+    choose "Teams"
+    expect beat Command(usage: "/bb team list")
+    send back
+    choose "Your driver profile"
+    expect beat Command(usage: "/bb set number <1-99>")
+    send back
+    choose "Rules and penalties"
+    expect beat Section(heading: "Track limits")
+    send back
+    choose "Replays and leaderboards"
+    expect beat Command(usage: "/bb top [track] [page]")
+
+test "boxbox faq"
+    start pluginhelp
+    choose "BoxBox"
+    choose "FAQ"
+    choose "Where did my inventory go?"
+    send back
+    choose "*/home*"
+    expect beat Para(text: "*only `/bb`*")
+    send back
+    choose "*closed for time trials*"
+    send back
+    choose "I disconnected mid-race"
+    expect beat Para(text: "*60 seconds*")
+    send back
+    choose "How do I restart a lap?"
+    expect beat Para(text: "*F*")

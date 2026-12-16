@@ -1,0 +1,32 @@
+module plugins.pentara
+
+import help.ui.{Page, Para, Section, Command, Tip, Option, back, home, has_permission}
+
+pub map pentara
+    on back -> back
+    on home -> end
+
+    node overview: Page
+        title = "🏰 PentaraPlugin"
+        description = "PentaraSMP's own plugin. Most of it works behind the scenes. The part you'll notice is double doors."
+        color = "#00a19b"
+        Section("🚪 Double doors", "Open or close one door of a double door and the other one follows.")
+        Tip("**Sneak** while you right-click to open just one side.")
+        choice
+            > (emoji: "❓") "My double door doesn't open together" -> faq_doors
+            > (emoji: "🛡️") "Staff: event dimensions" if has_permission("ManageMessages") #danger -> staff
+
+    node faq_doors: Page
+        title = "Double door not working?"
+        Para("Both doors have to be:\n• the same kind of door,\n• facing the same way,\n• hinged on opposite sides, so they meet in the middle,\n• both open or both closed to start with.")
+        Para("Iron doors still need redstone. Clicking them does nothing, as normal.")
+        await
+
+    node staff: Page
+        title = "🏰 PentaraPlugin · Event dimensions"
+        description = "Empty void worlds for events."
+        Command("/eventdim create <id>", "Create an event world. IDs are lowercase letters, numbers and `_`, up to 32 characters.", permission: "pentara.eventdimensions")
+        Command("/eventdim delete <id>", "Delete an event world. Anyone inside is sent to the main world spawn.", permission: "pentara.eventdimensions")
+        Command("/eventdim list", "List the event worlds.", permission: "pentara.eventdimensions")
+        Para("Only owners have this permission.")
+        await

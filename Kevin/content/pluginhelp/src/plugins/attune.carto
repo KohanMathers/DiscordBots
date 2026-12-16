@@ -1,0 +1,134 @@
+module plugins.attune
+
+import help.ui.{Page, Para, Section, Command, Tip, Warning, Option, back, home}
+
+pub map attune
+    on back -> back
+    on home -> end
+
+    node overview: Page
+        title = "✨ Attune"
+        description = "Craft and drink draughts to gain traits: bigger or smaller, faster, stronger, water breathing, double jump and more. Master them to make them permanent and evolve them."
+        color = "#9b59b6"
+        Section("Start with", "**1** modifier slot and **1** effect slot", inline: true)
+        Section("Up to", "**4** of each", inline: true)
+        Para("Your traits stay with you when you die.")
+        choice
+            > (emoji: "🚀") "Getting started" #primary -> start
+            > (emoji: "📜") "Commands" -> commands
+            > (emoji: "💪") "Modifiers" -> modifiers
+            > (emoji: "🌊") "Effects" -> effects
+            > (emoji: "🔮") "The altar" -> altar
+            > (emoji: "🏅") "Mastery and evolution" -> mastery
+            > (emoji: "📜") "Discovering locked traits" -> discovery
+            > (emoji: "☠️") "Burdens" -> burdens
+            > (emoji: "📈") "Attunement and unlocks" -> attunement
+
+    node start: Page
+        title = "✨ Attune · Getting started"
+        Section("1. Craft an essence", "Each essence is 4 of one item around 4 of another, with an **amethyst shard** in the middle. Makes 2. For example, Essence of Motion is sugar and feathers.")
+        Section("2. Craft a draught", "A **glass bottle**, an essence and a couple of ingredients, shapeless. For example, a Swiftness Draught is a bottle, Essence of Motion and 2 sugar.")
+        Section("3. Drink it", "It fills a modifier or effect slot, or raises a modifier you already have.")
+        Section("4. Build an altar", "Amethyst, gold and an ender pearl on top of 3 obsidian. See **The altar**.")
+        Tip("Check your recipe book: draught recipes show up there. Locked traits' recipes stay hidden until you discover them.")
+        await
+
+    node commands: Page
+        title = "✨ Attune · Commands"
+        Command("/attune", "Open your Attune menu: your slots, attunement level, burdens, codex, cosmetics and the leaderboard.", permission: "attune.use", aliases: ["/att"])
+        Command("/attune toggle", "Turn all your traits off or on at once. You don't earn mastery while they're off.", permission: "attune.use")
+        Command("/attune codex", "Every trait, your mastery of it and what it evolves into.", permission: "attune.use")
+        Command("/attune top [attunement|codex]", "The leaderboard for attunement level or codex completion.", permission: "attune.use")
+        Tip("There's a 5 second cooldown on `/attune toggle`.")
+        await
+
+    node modifiers: Page
+        title = "✨ Attune · Modifiers"
+        description = "Modifiers have a power you raise by drinking more draughts. Tier I draughts take most of them to power 2; add a **Nether Infusion** (Tier II) or **Void Infusion** (Tier III) to go higher."
+        Section("Size (−5 to +5)", "Shrinking or Growth Draught. Small means fewer hearts, big means harder landings, until mastered.", inline: true)
+        Section("Swiftness (0–5)", "Move faster.", inline: true)
+        Section("Might (0–5)", "Hit harder. Evolves into **Berserker**.", inline: true)
+        Section("Vitality (0–5)", "One extra heart per power.", inline: true)
+        Section("Reach (0–3)", "Reach blocks and mobs from further away. Locked.", inline: true)
+        Section("Leap (0–4)", "Jump higher and land softer.", inline: true)
+        Section("Stride (0–2)", "Walk up full blocks without jumping.", inline: true)
+        Section("Gravity (−3 to +3)", "Feather or Anchor Draught. Fall slower or faster.", inline: true)
+        Section("Delving (0–5)", "Break blocks faster.", inline: true)
+        Section("Hide (0–4)", "Natural armour. Slightly slower until mastered.", inline: true)
+        Section("Steadfast (0–4)", "Resist knockback.", inline: true)
+        Section("Fins (0–4)", "Swim faster, hold your breath longer.", inline: true)
+        await
+
+    node effects: Page
+        title = "✨ Attune · Effects"
+        description = "Effects are permanent potion-like powers. Haste, Fortune's Favour and Magnetism come in tiers."
+        Section("Water Breathing", "Evolves into **Aquatic**.", inline: true)
+        Section("Night Vision", "Evolves into **Nocturnal**.", inline: true)
+        Section("Fire Resistance", "Evolves into **Infernal**.", inline: true)
+        Section("Haste (I–II)", "Dig and swing faster. Locked.", inline: true)
+        Section("Dolphin's Grace", "Glide through water. Locked.", inline: true)
+        Section("Featherfall", "Drift down. Sneak to drop normally. Locked.", inline: true)
+        Section("Fortune's Favour (I–II)", "Better chest and fishing loot. Locked.", inline: true)
+        Section("Conduit's Blessing", "Underwater sight, breath and mining. Locked.", inline: true)
+        Section("Double Jump", "Jump again in mid-air. Evolves into **Sky Dancer**. Locked.", inline: true)
+        Section("Wall Climb", "Hold jump against a wall to climb, sneak to cling. Locked.", inline: true)
+        Section("Magnetism (I–III)", "Pull nearby items and XP to you. Sneak to stop. Locked.", inline: true)
+        Para("\"Locked\" traits need recipe fragments first. See **Discovering locked traits**.")
+        await
+
+    node altar: Page
+        title = "✨ Attune · The altar"
+        Section("Recipe", "Top row: amethyst shard, gold ingot, amethyst shard. Middle: gold ingot, ender pearl, gold ingot. Bottom: 3 obsidian.")
+        Para("Right-click an altar to:\n• **neutralize** a trait to free its slot. It costs that trait's essence, and it's free once you've mastered it.\n• **re-equip** a trait you've mastered, at any power you've reached before.\n• take on **burdens**.\n• manage **loadouts**.")
+        Warning("Swapping traits at the altar has a **10 minute** cooldown.")
+        Tip("Altars can't be blown up or moved by pistons.")
+        await
+
+    node mastery: Page
+        title = "✨ Attune · Mastery and evolution"
+        Para("Traits earn mastery XP while they're active, for example from time spent with them on, swimming, mining or fighting, depending on the trait.")
+        Section("Mastery tiers", "Each trait has tiers I, II and III. They're permanent, and some remove a trait's drawbacks.")
+        Section("Evolution", "At mastery III some traits evolve into a stronger version that still takes one slot.")
+        Section("Evolutions", "Water Breathing → **Aquatic** · Night Vision → **Nocturnal** · Fire Resistance → **Infernal** · Double Jump → **Sky Dancer** · Might → **Berserker**")
+        Tip("Mastered traits are free to neutralize and can be re-equipped at the altar any time.")
+        await
+
+    node discovery: Page
+        title = "✨ Attune · Discovering locked traits"
+        Para("Some traits start locked. Find **recipe fragments** (paper) in structure chests and from bosses, then right-click them to study. Once you have enough, the recipe unlocks.")
+        Section("Where to look", "Mineshafts, dungeons, desert and jungle temples, shipwrecks, buried treasure, ocean ruins, pillager outposts, trial chambers, stronghold libraries, woodland mansions, bastions, ancient cities and end cities.")
+        Section("Bosses always drop some", "Elder Guardian, Warden, Wither and Ender Dragon. Breezes sometimes drop Double Jump fragments.")
+        Tip("A fragment for a trait you've already discovered turns into mastery XP.")
+        await
+
+    node burdens: Page
+        title = "✨ Attune · Burdens"
+        description = "Optional curses you take on at an altar. Each one makes all your traits earn mastery faster, and has its own mastery. Unlocks at Attunement 3."
+        Section("Frail", "Two fewer hearts. +25%", inline: true)
+        Section("Famished", "Get hungry much faster. +20%", inline: true)
+        Section("Outlaw", "Iron golems attack you. +15%", inline: true)
+        Section("Sluggish", "10% slower. +20%", inline: true)
+        Section("Glass Bones", "+50% fall damage, +15% damage taken. +25%", inline: true)
+        Section("Photophobic", "Sunlight sets you on fire without a helmet. +30%", inline: true)
+        Section("Hydrophobic", "Water and rain hurt you. +30%", inline: true)
+        Section("Clumsy", "Slower swings and digging. +20%", inline: true)
+        Warning("You can carry at most **3** burdens, and each has to stay on for at least **60 minutes** before you can lift it.")
+        await
+
+    node attunement: Page
+        title = "✨ Attune · Attunement and unlocks"
+        Para("Your attunement level goes up by 1 for every mastery tier you reach and by 2 for every evolution.")
+        Section("1", "+1 effect slot", inline: true)
+        Section("2", "+1 modifier slot", inline: true)
+        Section("3", "Burdens", inline: true)
+        Section("5", "Loadouts (2 slots)", inline: true)
+        Section("8", "Embers aura", inline: true)
+        Section("12", "+1 loadout slot", inline: true)
+        Section("16", "Enchanted aura", inline: true)
+        Section("20", "Starlight aura", inline: true)
+        Section("27", "Cherry and Spore auras", inline: true)
+        Section("30", "+1 loadout slot, Soulfire aura", inline: true)
+        Section("60", "Void aura, +1 effect and +1 modifier slot", inline: true)
+        Section("100", "Attuned aura, +1 effect and +1 modifier slot", inline: true)
+        Tip("Pick your aura from **Cosmetics** in `/attune`.")
+        await

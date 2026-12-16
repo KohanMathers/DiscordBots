@@ -1,0 +1,167 @@
+module plugins.boxbox
+
+import help.ui.{Page, Para, Section, Command, Tip, Warning, Option, back, home, has_permission}
+
+pub map boxbox
+    on back -> back
+    on home -> end
+
+    node overview: Page
+        title = "🏁 BoxBox"
+        description = "Ice boat racing: time trials, races with qualifying and pit stops, race engineers, stewards, replays and leaderboards."
+        color = "#ff4d4d"
+        Section("Quickest start", "Stand near a track and run `/bb tt` for a time trial.", inline: true)
+        Section("Help in-game", "`/bb help`", inline: true)
+        choice
+            > (emoji: "🚀") "Getting started" #primary -> start
+            > (emoji: "📜") "Racing commands" -> commands
+            > (emoji: "🏎️") "Race modes" -> modes
+            > (emoji: "🎧") "Race engineers and radio" -> engineer
+            > (emoji: "👥") "Teams" -> teams
+            > (emoji: "🪪") "Your driver profile" -> profile
+            > (emoji: "⚖️") "Rules and penalties" -> rules
+            > (emoji: "📼") "Replays and leaderboards" -> replays
+            > (emoji: "❓") "FAQ" -> faq
+            > (emoji: "🛡️") "Staff commands" if has_permission("ManageMessages") #danger -> staff
+
+    node start: Page
+        title = "🏁 BoxBox · Getting started"
+        Section("1. Find a track", "`/bb track list` lists every track. Click **[tt]** next to one, or stand within 64 blocks of it.")
+        Section("2. Start a time trial", "`/bb tt` uses the nearest track. `/bb tt <track>` picks one.")
+        Section("3. Drive", "You get a boat and a driver hotbar. Cross the start line to start your lap.")
+        Section("4. Leave", "`/bb leave` or the red dye in slot 9. Your inventory comes back and you return to where you were.")
+        Tip("Join a race someone has set up with `/bb sessions`, then click **[join]**.")
+        await
+
+    node commands: Page
+        title = "🏁 BoxBox · Racing commands"
+        Command("/bb tt [track]", "Start a time trial on a track, or the nearest one.", permission: "boxbox.play", aliases: ["/boxbox tt"])
+        Command("/bb sessions", "List running sessions, with **[join]** and **[watch]** buttons.", aliases: ["/bb list"])
+        Command("/bb join <session> [partner]", "Join a session. Add a partner for driver-swap modes.", permission: "boxbox.play")
+        Command("/bb leave", "Leave your session, queue or build.")
+        Command("/bb queue [list]", "List public queues.")
+        Command("/bb queue join <id>", "Join a queue.", permission: "boxbox.play")
+        Command("/bb queue leave", "Leave a queue.")
+        Command("/bb spectate <session>", "Watch a session.", permission: "boxbox.spectate", aliases: ["/bb watch"])
+        Command("/bb event list", "List upcoming events, with **[register]** buttons.")
+        Command("/bb event register <id>", "Register for an event.")
+        Command("/bb champ standings <id>", "See a championship's standings.")
+        Command("/bb hud", "Change your race HUD.")
+        Command("/bb pack", "Get the BoxBox resource pack for the enhanced HUD.")
+        await
+
+    node modes: Page
+        title = "🏁 BoxBox · Race modes"
+        Section("Time Trial", "Solo laps against the clock and ghosts. No collisions.", inline: true)
+        Section("Free Practice", "15 minutes, starting from the pit lane.", inline: true)
+        Section("Qualifying", "Set a lap to decide the grid.", inline: true)
+        Section("Grand Prix", "10 laps, standing start, grid from qualifying.", inline: true)
+        Section("Sprint", "A 5-lap Grand Prix.", inline: true)
+        Section("Changeover", "A Grand Prix with 2 drivers per car and an engineer.", inline: true)
+        Section("Endurance", "30 minutes, 3 drivers per car, 2 mandatory pit stops.", inline: true)
+        Section("Elimination", "Last place is knocked out every lap. No resets.", inline: true)
+        Section("Duel", "Head-to-head, 2 boats, best of 3 heats.", inline: true)
+        Section("Rally Stage", "Staggered starts 15 seconds apart. No collisions.", inline: true)
+        await
+
+    node engineer: Page
+        title = "🏁 BoxBox · Race engineers and radio"
+        description = "An engineer watches a driver's race from the pit wall and talks to them over team radio."
+        Command("/bb engineer <driver>", "Become the race engineer of a player who's driving in a session.", permission: "boxbox.engineer")
+        Command("/radio <message>", "Send a team radio message to your driver or engineer.", aliases: ["/bb radio <message>"])
+        Para("Drivers have a **Radio** note block in their hotbar with quick replies.")
+        Warning("Stewards can read team radio, so keep it clean.")
+        await
+
+    node teams: Page
+        title = "🏁 BoxBox · Teams"
+        Command("/bb team", "Show your team.", aliases: ["/bb team info [team]"])
+        Command("/bb team list", "List every team.")
+        Command("/bb team accept [role]", "Accept a team invite. You join as a driver unless you give another role.")
+        Command("/bb team leave", "Leave your team.")
+        Section("Team principals", "The player who created a team can `invite <player>`, `kick <player>`, set `colour <#hex> [#hex]` and `livery <boat wood>`, and `disband` it.")
+        Para("Creating a new team (`/bb team create <id> <name>`) is limited to admins.")
+        await
+
+    node profile: Page
+        title = "🏁 BoxBox · Your driver profile"
+        Command("/bb profile [player]", "Races, wins, podiums, poles, fastest laps and rating.")
+        Command("/bb set code <ABC>", "Your 3-letter timing code.")
+        Command("/bb set number <1-99>", "Your race number.")
+        Command("/bb set colour <#hex>", "Your colour on the timing screens.")
+        Command("/bb set country <XX>", "Your country code.")
+        await
+
+    node rules: Page
+        title = "🏁 BoxBox · Rules and penalties"
+        Section("Track limits", "Warnings for the first 2, a black-and-white flag on the 3rd, then **5 seconds** each time. Gaining time off track means giving it back.")
+        Section("Collisions", "Hitting someone from behind and costing them a place, or rejoining unsafely: **5 seconds**. Side contact: warning.")
+        Section("Jump start", "**5 seconds**.", inline: true)
+        Section("Ignoring blue flags", "**5 seconds**.", inline: true)
+        Section("Yellow flags", "Not slowing under yellow: **5 seconds**.", inline: true)
+        Section("Pit lane speeding", "Warning, then 5 seconds, then a drive-through.", inline: true)
+        Section("Resets", "The feather resets you to the track. It's free in practice and time trials, and a **5 second** penalty in other sessions. Elimination has no resets.", inline: true)
+        Section("Wrong way", "Warning.", inline: true)
+        Para("Unserved drive-throughs and stop-go penalties lead to disqualification.")
+        Command("/bb report [player] <what happened>", "Report an incident in your session to the stewards.")
+        Command("/bb appeal <session> <incident> <reason>", "Appeal a steward decision.")
+        await
+
+    node replays: Page
+        title = "🏁 BoxBox · Replays and leaderboards"
+        Command("/bb top [track] [page]", "A track's fastest laps.", aliases: ["/bb leaderboard"])
+        Command("/bb replay list", "The latest saved replays. Click one to watch.", permission: "boxbox.replay")
+        Command("/bb replay watch <id>", "Watch a replay.", permission: "boxbox.replay")
+        Command("/bb replay stop", "Stop watching.", permission: "boxbox.replay")
+        Para("Replays are kept for 30 days. The top 100 time-trial laps on each track are kept for ghosts.")
+        Tip("In a time trial, the phantom membrane in your hotbar picks which ghosts you race.")
+        await
+
+    node faq: Page
+        title = "🏁 BoxBox · FAQ"
+        choice
+            > "Where did my inventory go?" -> faq_inventory
+            > "\"I can't use /home\" in a race" -> faq_commands
+            > "\"That track is closed for time trials\"" -> faq_closed
+            > "I disconnected mid-race" -> faq_disconnect
+            > "How do I restart a lap?" -> faq_restart
+
+    node faq_inventory: Page
+        title = "Where did my inventory go?"
+        Para("BoxBox puts your inventory away while you're in a session and gives you a driver hotbar instead. You get everything back when you leave.")
+        await
+
+    node faq_commands: Page
+        title = "Commands in a session"
+        Para("While you're in a session, only `/bb`, `/radio` and chat commands like `/msg`, `/r` and `/me` work. Other commands ask you to leave the session first.")
+        await
+
+    node faq_closed: Page
+        title = "\"That track is closed for time trials\""
+        Para("Some tracks are only for organised races. If a race is running on a track you'll see \"A race is running on that track\" instead. Watch it with `/bb spectate <session>`.")
+        await
+
+    node faq_disconnect: Page
+        title = "Disconnected mid-race?"
+        Para("Rejoin within **60 seconds** to keep your place.")
+        await
+
+    node faq_restart: Page
+        title = "Restarting a lap"
+        Para("In time trials, use the clock in your hotbar or press **F** (swap hands) to go back to the start of your out-lap.")
+        await
+
+    node staff: Page
+        title = "🏁 BoxBox · Staff"
+        Command("/bb session create <mode> <track> [laps] [minutes]", "Set up a session and announce it.", permission: "boxbox.session.create")
+        Command("/bb session start|end|close <id>", "Run a session.", permission: "boxbox.session.create")
+        Command("/bb track create|list", "Make and manage tracks.", permission: "boxbox.builder")
+        Command("/bb build …", "Track builder tools.", permission: "boxbox.builder")
+        Command("/bb steward join|list|replay|decide|nfa", "Steward a session.", permission: "boxbox.steward")
+        Command("/bb appeals", "Review appeals.", permission: "boxbox.steward")
+        Command("/bb director <session>", "Race control.", permission: "boxbox.director")
+        Command("/bb flag vsc|sc|red|resume|chequered|sector", "Show flags.", permission: "boxbox.director")
+        Command("/bb event · /bb champ · /bb bracket", "Events and championships.", permission: "boxbox.event.manage")
+        Command("/bb team create <id> <name>", "Create a team.", permission: "boxbox.team.create")
+        Command("/bb admin reload|snapshot|sweep", "Admin tools.", permission: "boxbox.admin")
+        await

@@ -1,0 +1,3217 @@
+{
+ "version": 1,
+ "scopes": {
+  "help.menu.pluginhelp.menu": {
+   "next": 24,
+   "strings": [
+    {
+     "id": "help.menu.pluginhelp.menu.1",
+     "ordinal": 1,
+     "hash": "7672c4"
+    },
+    {
+     "id": "help.menu.pluginhelp.menu.2",
+     "ordinal": 2,
+     "hash": "518000"
+    },
+    {
+     "id": "help.menu.pluginhelp.menu.3",
+     "ordinal": 3,
+     "hash": "5414f0"
+    },
+    {
+     "id": "help.menu.pluginhelp.menu.4",
+     "ordinal": 4,
+     "hash": "fbb041"
+    },
+    {
+     "id": "help.menu.pluginhelp.menu.5",
+     "ordinal": 5,
+     "hash": "56c000"
+    },
+    {
+     "id": "help.menu.pluginhelp.menu.6",
+     "ordinal": 6,
+     "hash": "28104b"
+    },
+    {
+     "id": "help.menu.pluginhelp.menu.7",
+     "ordinal": 7,
+     "hash": "dddb98"
+    },
+    {
+     "id": "help.menu.pluginhelp.menu.8",
+     "ordinal": 8,
+     "hash": "c2f65e"
+    },
+    {
+     "id": "help.menu.pluginhelp.menu.9",
+     "ordinal": 9,
+     "hash": "91f4ce"
+    },
+    {
+     "id": "help.menu.pluginhelp.menu.10",
+     "ordinal": 10,
+     "hash": "9b6319"
+    },
+    {
+     "id": "help.menu.pluginhelp.menu.11",
+     "ordinal": 11,
+     "hash": "91fa3e"
+    },
+    {
+     "id": "help.menu.pluginhelp.menu.12",
+     "ordinal": 12,
+     "hash": "205699"
+    },
+    {
+     "id": "help.menu.pluginhelp.menu.13",
+     "ordinal": 13,
+     "hash": "a4fdd2"
+    },
+    {
+     "id": "help.menu.pluginhelp.menu.14",
+     "ordinal": 14,
+     "hash": "eaf44d"
+    },
+    {
+     "id": "help.menu.pluginhelp.menu.15",
+     "ordinal": 15,
+     "hash": "1c3f19"
+    },
+    {
+     "id": "help.menu.pluginhelp.menu.16",
+     "ordinal": 16,
+     "hash": "f12d9d"
+    },
+    {
+     "id": "help.menu.pluginhelp.menu.17",
+     "ordinal": 17,
+     "hash": "32c1c1"
+    },
+    {
+     "id": "help.menu.pluginhelp.menu.18",
+     "ordinal": 18,
+     "hash": "99ef63"
+    },
+    {
+     "id": "help.menu.pluginhelp.menu.19",
+     "ordinal": 19,
+     "hash": "9d99ee"
+    },
+    {
+     "id": "help.menu.pluginhelp.menu.20",
+     "ordinal": 20,
+     "hash": "875e05"
+    },
+    {
+     "id": "help.menu.pluginhelp.menu.21",
+     "ordinal": 21,
+     "hash": "afa72d"
+    },
+    {
+     "id": "help.menu.pluginhelp.menu.22",
+     "ordinal": 22,
+     "hash": "66906e"
+    },
+    {
+     "id": "help.menu.pluginhelp.menu.23",
+     "ordinal": 23,
+     "hash": "4b3e6a"
+    }
+   ]
+  },
+  "plugins.afk.afk.overview": {
+   "next": 10,
+   "strings": [
+    {
+     "id": "plugins.afk.afk.overview.1",
+     "ordinal": 1,
+     "hash": "c0722c"
+    },
+    {
+     "id": "plugins.afk.afk.overview.2",
+     "ordinal": 2,
+     "hash": "db1d1d"
+    },
+    {
+     "id": "plugins.afk.afk.overview.3",
+     "ordinal": 3,
+     "hash": "9cd23a"
+    },
+    {
+     "id": "plugins.afk.afk.overview.4",
+     "ordinal": 4,
+     "hash": "d461a4"
+    },
+    {
+     "id": "plugins.afk.afk.overview.5",
+     "ordinal": 5,
+     "hash": "b860bd"
+    },
+    {
+     "id": "plugins.afk.afk.overview.6",
+     "ordinal": 6,
+     "hash": "a93136"
+    },
+    {
+     "id": "plugins.afk.afk.overview.7",
+     "ordinal": 7,
+     "hash": "bb839b"
+    },
+    {
+     "id": "plugins.afk.afk.overview.8",
+     "ordinal": 8,
+     "hash": "b6ff27"
+    },
+    {
+     "id": "plugins.afk.afk.overview.9",
+     "ordinal": 9,
+     "hash": "e83a5f"
+    }
+   ]
+  },
+  "plugins.attune.attune.overview": {
+   "next": 17,
+   "strings": [
+    {
+     "id": "plugins.attune.attune.overview.1",
+     "ordinal": 1,
+     "hash": "834ad5"
+    },
+    {
+     "id": "plugins.attune.attune.overview.2",
+     "ordinal": 2,
+     "hash": "499dad"
+    },
+    {
+     "id": "plugins.attune.attune.overview.3",
+     "ordinal": 3,
+     "hash": "a78c1d"
+    },
+    {
+     "id": "plugins.attune.attune.overview.4",
+     "ordinal": 4,
+     "hash": "2d6921"
+    },
+    {
+     "id": "plugins.attune.attune.overview.5",
+     "ordinal": 5,
+     "hash": "3e2884"
+    },
+    {
+     "id": "plugins.attune.attune.overview.6",
+     "ordinal": 6,
+     "hash": "c3b971"
+    },
+    {
+     "id": "plugins.attune.attune.overview.7",
+     "ordinal": 7,
+     "hash": "e6faea"
+    },
+    {
+     "id": "plugins.attune.attune.overview.8",
+     "ordinal": 8,
+     "hash": "831d0f"
+    },
+    {
+     "id": "plugins.attune.attune.overview.9",
+     "ordinal": 9,
+     "hash": "b269dc"
+    },
+    {
+     "id": "plugins.attune.attune.overview.10",
+     "ordinal": 10,
+     "hash": "072da5"
+    },
+    {
+     "id": "plugins.attune.attune.overview.11",
+     "ordinal": 11,
+     "hash": "358511"
+    },
+    {
+     "id": "plugins.attune.attune.overview.12",
+     "ordinal": 12,
+     "hash": "c288ad"
+    },
+    {
+     "id": "plugins.attune.attune.overview.13",
+     "ordinal": 13,
+     "hash": "af21b6"
+    },
+    {
+     "id": "plugins.attune.attune.overview.14",
+     "ordinal": 14,
+     "hash": "d0117d"
+    },
+    {
+     "id": "plugins.attune.attune.overview.15",
+     "ordinal": 15,
+     "hash": "07da64"
+    },
+    {
+     "id": "plugins.attune.attune.overview.16",
+     "ordinal": 16,
+     "hash": "18dccc"
+    }
+   ]
+  },
+  "plugins.attune.attune.start": {
+   "next": 11,
+   "strings": [
+    {
+     "id": "plugins.attune.attune.start.1",
+     "ordinal": 1,
+     "hash": "e393f7"
+    },
+    {
+     "id": "plugins.attune.attune.start.2",
+     "ordinal": 2,
+     "hash": "587668"
+    },
+    {
+     "id": "plugins.attune.attune.start.3",
+     "ordinal": 3,
+     "hash": "f67f8c"
+    },
+    {
+     "id": "plugins.attune.attune.start.4",
+     "ordinal": 4,
+     "hash": "fcdc7b"
+    },
+    {
+     "id": "plugins.attune.attune.start.5",
+     "ordinal": 5,
+     "hash": "ab39d6"
+    },
+    {
+     "id": "plugins.attune.attune.start.6",
+     "ordinal": 6,
+     "hash": "ee9004"
+    },
+    {
+     "id": "plugins.attune.attune.start.7",
+     "ordinal": 7,
+     "hash": "9ac7b3"
+    },
+    {
+     "id": "plugins.attune.attune.start.8",
+     "ordinal": 8,
+     "hash": "c1c944"
+    },
+    {
+     "id": "plugins.attune.attune.start.9",
+     "ordinal": 9,
+     "hash": "000e55"
+    },
+    {
+     "id": "plugins.attune.attune.start.10",
+     "ordinal": 10,
+     "hash": "d6d9a5"
+    }
+   ]
+  },
+  "plugins.attune.attune.commands": {
+   "next": 7,
+   "strings": [
+    {
+     "id": "plugins.attune.attune.commands.1",
+     "ordinal": 1,
+     "hash": "d8c97c"
+    },
+    {
+     "id": "plugins.attune.attune.commands.2",
+     "ordinal": 2,
+     "hash": "3fe74f"
+    },
+    {
+     "id": "plugins.attune.attune.commands.3",
+     "ordinal": 3,
+     "hash": "fe7554"
+    },
+    {
+     "id": "plugins.attune.attune.commands.4",
+     "ordinal": 4,
+     "hash": "906aa6"
+    },
+    {
+     "id": "plugins.attune.attune.commands.5",
+     "ordinal": 5,
+     "hash": "f036fd"
+    },
+    {
+     "id": "plugins.attune.attune.commands.6",
+     "ordinal": 6,
+     "hash": "2aa8ae"
+    }
+   ]
+  },
+  "plugins.attune.attune.modifiers": {
+   "next": 27,
+   "strings": [
+    {
+     "id": "plugins.attune.attune.modifiers.1",
+     "ordinal": 1,
+     "hash": "f1918f"
+    },
+    {
+     "id": "plugins.attune.attune.modifiers.2",
+     "ordinal": 2,
+     "hash": "a44f98"
+    },
+    {
+     "id": "plugins.attune.attune.modifiers.3",
+     "ordinal": 3,
+     "hash": "906f70"
+    },
+    {
+     "id": "plugins.attune.attune.modifiers.4",
+     "ordinal": 4,
+     "hash": "edab8c"
+    },
+    {
+     "id": "plugins.attune.attune.modifiers.5",
+     "ordinal": 5,
+     "hash": "1e4cc8"
+    },
+    {
+     "id": "plugins.attune.attune.modifiers.6",
+     "ordinal": 6,
+     "hash": "f3955a"
+    },
+    {
+     "id": "plugins.attune.attune.modifiers.7",
+     "ordinal": 7,
+     "hash": "b3fe09"
+    },
+    {
+     "id": "plugins.attune.attune.modifiers.8",
+     "ordinal": 8,
+     "hash": "ceb69a"
+    },
+    {
+     "id": "plugins.attune.attune.modifiers.9",
+     "ordinal": 9,
+     "hash": "276091"
+    },
+    {
+     "id": "plugins.attune.attune.modifiers.10",
+     "ordinal": 10,
+     "hash": "7490b6"
+    },
+    {
+     "id": "plugins.attune.attune.modifiers.11",
+     "ordinal": 11,
+     "hash": "2aaa39"
+    },
+    {
+     "id": "plugins.attune.attune.modifiers.12",
+     "ordinal": 12,
+     "hash": "7719bc"
+    },
+    {
+     "id": "plugins.attune.attune.modifiers.13",
+     "ordinal": 13,
+     "hash": "749820"
+    },
+    {
+     "id": "plugins.attune.attune.modifiers.14",
+     "ordinal": 14,
+     "hash": "b98f69"
+    },
+    {
+     "id": "plugins.attune.attune.modifiers.15",
+     "ordinal": 15,
+     "hash": "73943b"
+    },
+    {
+     "id": "plugins.attune.attune.modifiers.16",
+     "ordinal": 16,
+     "hash": "06a51f"
+    },
+    {
+     "id": "plugins.attune.attune.modifiers.17",
+     "ordinal": 17,
+     "hash": "9241d4"
+    },
+    {
+     "id": "plugins.attune.attune.modifiers.18",
+     "ordinal": 18,
+     "hash": "662610"
+    },
+    {
+     "id": "plugins.attune.attune.modifiers.19",
+     "ordinal": 19,
+     "hash": "caca8a"
+    },
+    {
+     "id": "plugins.attune.attune.modifiers.20",
+     "ordinal": 20,
+     "hash": "2f2040"
+    },
+    {
+     "id": "plugins.attune.attune.modifiers.21",
+     "ordinal": 21,
+     "hash": "fb74ac"
+    },
+    {
+     "id": "plugins.attune.attune.modifiers.22",
+     "ordinal": 22,
+     "hash": "788a5a"
+    },
+    {
+     "id": "plugins.attune.attune.modifiers.23",
+     "ordinal": 23,
+     "hash": "779959"
+    },
+    {
+     "id": "plugins.attune.attune.modifiers.24",
+     "ordinal": 24,
+     "hash": "744e79"
+    },
+    {
+     "id": "plugins.attune.attune.modifiers.25",
+     "ordinal": 25,
+     "hash": "bbfe7e"
+    },
+    {
+     "id": "plugins.attune.attune.modifiers.26",
+     "ordinal": 26,
+     "hash": "392636"
+    }
+   ]
+  },
+  "plugins.attune.attune.effects": {
+   "next": 26,
+   "strings": [
+    {
+     "id": "plugins.attune.attune.effects.1",
+     "ordinal": 1,
+     "hash": "ca95c5"
+    },
+    {
+     "id": "plugins.attune.attune.effects.2",
+     "ordinal": 2,
+     "hash": "241e63"
+    },
+    {
+     "id": "plugins.attune.attune.effects.3",
+     "ordinal": 3,
+     "hash": "4fa023"
+    },
+    {
+     "id": "plugins.attune.attune.effects.4",
+     "ordinal": 4,
+     "hash": "2299c5"
+    },
+    {
+     "id": "plugins.attune.attune.effects.5",
+     "ordinal": 5,
+     "hash": "4cbe4a"
+    },
+    {
+     "id": "plugins.attune.attune.effects.6",
+     "ordinal": 6,
+     "hash": "992151"
+    },
+    {
+     "id": "plugins.attune.attune.effects.7",
+     "ordinal": 7,
+     "hash": "e23621"
+    },
+    {
+     "id": "plugins.attune.attune.effects.8",
+     "ordinal": 8,
+     "hash": "1fdb8d"
+    },
+    {
+     "id": "plugins.attune.attune.effects.9",
+     "ordinal": 9,
+     "hash": "df450c"
+    },
+    {
+     "id": "plugins.attune.attune.effects.10",
+     "ordinal": 10,
+     "hash": "4ddb39"
+    },
+    {
+     "id": "plugins.attune.attune.effects.11",
+     "ordinal": 11,
+     "hash": "7a0cd2"
+    },
+    {
+     "id": "plugins.attune.attune.effects.12",
+     "ordinal": 12,
+     "hash": "9017e3"
+    },
+    {
+     "id": "plugins.attune.attune.effects.13",
+     "ordinal": 13,
+     "hash": "30b523"
+    },
+    {
+     "id": "plugins.attune.attune.effects.14",
+     "ordinal": 14,
+     "hash": "8d020c"
+    },
+    {
+     "id": "plugins.attune.attune.effects.15",
+     "ordinal": 15,
+     "hash": "3e5611"
+    },
+    {
+     "id": "plugins.attune.attune.effects.16",
+     "ordinal": 16,
+     "hash": "68e99c"
+    },
+    {
+     "id": "plugins.attune.attune.effects.17",
+     "ordinal": 17,
+     "hash": "bc490f"
+    },
+    {
+     "id": "plugins.attune.attune.effects.18",
+     "ordinal": 18,
+     "hash": "8d8150"
+    },
+    {
+     "id": "plugins.attune.attune.effects.19",
+     "ordinal": 19,
+     "hash": "40614e"
+    },
+    {
+     "id": "plugins.attune.attune.effects.20",
+     "ordinal": 20,
+     "hash": "61ba94"
+    },
+    {
+     "id": "plugins.attune.attune.effects.21",
+     "ordinal": 21,
+     "hash": "7c57a8"
+    },
+    {
+     "id": "plugins.attune.attune.effects.22",
+     "ordinal": 22,
+     "hash": "d18f29"
+    },
+    {
+     "id": "plugins.attune.attune.effects.23",
+     "ordinal": 23,
+     "hash": "1fbde3"
+    },
+    {
+     "id": "plugins.attune.attune.effects.24",
+     "ordinal": 24,
+     "hash": "7f4294"
+    },
+    {
+     "id": "plugins.attune.attune.effects.25",
+     "ordinal": 25,
+     "hash": "251094"
+    }
+   ]
+  },
+  "plugins.attune.attune.altar": {
+   "next": 7,
+   "strings": [
+    {
+     "id": "plugins.attune.attune.altar.1",
+     "ordinal": 1,
+     "hash": "248dc3"
+    },
+    {
+     "id": "plugins.attune.attune.altar.2",
+     "ordinal": 2,
+     "hash": "aec693"
+    },
+    {
+     "id": "plugins.attune.attune.altar.3",
+     "ordinal": 3,
+     "hash": "a6513d"
+    },
+    {
+     "id": "plugins.attune.attune.altar.4",
+     "ordinal": 4,
+     "hash": "3a2eb5"
+    },
+    {
+     "id": "plugins.attune.attune.altar.5",
+     "ordinal": 5,
+     "hash": "d36cbf"
+    },
+    {
+     "id": "plugins.attune.attune.altar.6",
+     "ordinal": 6,
+     "hash": "f0d398"
+    }
+   ]
+  },
+  "plugins.attune.attune.mastery": {
+   "next": 10,
+   "strings": [
+    {
+     "id": "plugins.attune.attune.mastery.1",
+     "ordinal": 1,
+     "hash": "7bb2b6"
+    },
+    {
+     "id": "plugins.attune.attune.mastery.2",
+     "ordinal": 2,
+     "hash": "47ade0"
+    },
+    {
+     "id": "plugins.attune.attune.mastery.3",
+     "ordinal": 3,
+     "hash": "939e38"
+    },
+    {
+     "id": "plugins.attune.attune.mastery.4",
+     "ordinal": 4,
+     "hash": "4134fe"
+    },
+    {
+     "id": "plugins.attune.attune.mastery.5",
+     "ordinal": 5,
+     "hash": "160a7e"
+    },
+    {
+     "id": "plugins.attune.attune.mastery.6",
+     "ordinal": 6,
+     "hash": "acef74"
+    },
+    {
+     "id": "plugins.attune.attune.mastery.7",
+     "ordinal": 7,
+     "hash": "5f2590"
+    },
+    {
+     "id": "plugins.attune.attune.mastery.8",
+     "ordinal": 8,
+     "hash": "2e24c6"
+    },
+    {
+     "id": "plugins.attune.attune.mastery.9",
+     "ordinal": 9,
+     "hash": "632705"
+    }
+   ]
+  },
+  "plugins.attune.attune.discovery": {
+   "next": 8,
+   "strings": [
+    {
+     "id": "plugins.attune.attune.discovery.1",
+     "ordinal": 1,
+     "hash": "972804"
+    },
+    {
+     "id": "plugins.attune.attune.discovery.2",
+     "ordinal": 2,
+     "hash": "5bd51a"
+    },
+    {
+     "id": "plugins.attune.attune.discovery.3",
+     "ordinal": 3,
+     "hash": "2ae4d5"
+    },
+    {
+     "id": "plugins.attune.attune.discovery.4",
+     "ordinal": 4,
+     "hash": "a86167"
+    },
+    {
+     "id": "plugins.attune.attune.discovery.5",
+     "ordinal": 5,
+     "hash": "409f5e"
+    },
+    {
+     "id": "plugins.attune.attune.discovery.6",
+     "ordinal": 6,
+     "hash": "e9b081"
+    },
+    {
+     "id": "plugins.attune.attune.discovery.7",
+     "ordinal": 7,
+     "hash": "7a0c74"
+    }
+   ]
+  },
+  "plugins.attune.attune.burdens": {
+   "next": 20,
+   "strings": [
+    {
+     "id": "plugins.attune.attune.burdens.1",
+     "ordinal": 1,
+     "hash": "27cb7f"
+    },
+    {
+     "id": "plugins.attune.attune.burdens.2",
+     "ordinal": 2,
+     "hash": "5758a4"
+    },
+    {
+     "id": "plugins.attune.attune.burdens.3",
+     "ordinal": 3,
+     "hash": "be2a7b"
+    },
+    {
+     "id": "plugins.attune.attune.burdens.4",
+     "ordinal": 4,
+     "hash": "e6da5c"
+    },
+    {
+     "id": "plugins.attune.attune.burdens.5",
+     "ordinal": 5,
+     "hash": "a95d39"
+    },
+    {
+     "id": "plugins.attune.attune.burdens.6",
+     "ordinal": 6,
+     "hash": "3bf8a7"
+    },
+    {
+     "id": "plugins.attune.attune.burdens.7",
+     "ordinal": 7,
+     "hash": "2b2740"
+    },
+    {
+     "id": "plugins.attune.attune.burdens.8",
+     "ordinal": 8,
+     "hash": "6973ae"
+    },
+    {
+     "id": "plugins.attune.attune.burdens.9",
+     "ordinal": 9,
+     "hash": "5b96a4"
+    },
+    {
+     "id": "plugins.attune.attune.burdens.10",
+     "ordinal": 10,
+     "hash": "8f1569"
+    },
+    {
+     "id": "plugins.attune.attune.burdens.11",
+     "ordinal": 11,
+     "hash": "352180"
+    },
+    {
+     "id": "plugins.attune.attune.burdens.12",
+     "ordinal": 12,
+     "hash": "4e297f"
+    },
+    {
+     "id": "plugins.attune.attune.burdens.13",
+     "ordinal": 13,
+     "hash": "b2e216"
+    },
+    {
+     "id": "plugins.attune.attune.burdens.14",
+     "ordinal": 14,
+     "hash": "43dbcb"
+    },
+    {
+     "id": "plugins.attune.attune.burdens.15",
+     "ordinal": 15,
+     "hash": "7be257"
+    },
+    {
+     "id": "plugins.attune.attune.burdens.16",
+     "ordinal": 16,
+     "hash": "57d815"
+    },
+    {
+     "id": "plugins.attune.attune.burdens.17",
+     "ordinal": 17,
+     "hash": "c70f17"
+    },
+    {
+     "id": "plugins.attune.attune.burdens.18",
+     "ordinal": 18,
+     "hash": "6b58ee"
+    },
+    {
+     "id": "plugins.attune.attune.burdens.19",
+     "ordinal": 19,
+     "hash": "0d55bb"
+    }
+   ]
+  },
+  "plugins.attune.attune.attunement": {
+   "next": 28,
+   "strings": [
+    {
+     "id": "plugins.attune.attune.attunement.1",
+     "ordinal": 1,
+     "hash": "ccca21"
+    },
+    {
+     "id": "plugins.attune.attune.attunement.2",
+     "ordinal": 2,
+     "hash": "763f24"
+    },
+    {
+     "id": "plugins.attune.attune.attunement.3",
+     "ordinal": 3,
+     "hash": "6b86b2"
+    },
+    {
+     "id": "plugins.attune.attune.attunement.4",
+     "ordinal": 4,
+     "hash": "51efd6"
+    },
+    {
+     "id": "plugins.attune.attune.attunement.5",
+     "ordinal": 5,
+     "hash": "d4735e"
+    },
+    {
+     "id": "plugins.attune.attune.attunement.6",
+     "ordinal": 6,
+     "hash": "219da5"
+    },
+    {
+     "id": "plugins.attune.attune.attunement.7",
+     "ordinal": 7,
+     "hash": "4e0740"
+    },
+    {
+     "id": "plugins.attune.attune.attunement.8",
+     "ordinal": 8,
+     "hash": "07da64"
+    },
+    {
+     "id": "plugins.attune.attune.attunement.9",
+     "ordinal": 9,
+     "hash": "ef2d12"
+    },
+    {
+     "id": "plugins.attune.attune.attunement.10",
+     "ordinal": 10,
+     "hash": "eb778b"
+    },
+    {
+     "id": "plugins.attune.attune.attunement.11",
+     "ordinal": 11,
+     "hash": "2c6242"
+    },
+    {
+     "id": "plugins.attune.attune.attunement.12",
+     "ordinal": 12,
+     "hash": "8b8849"
+    },
+    {
+     "id": "plugins.attune.attune.attunement.13",
+     "ordinal": 13,
+     "hash": "6b51d4"
+    },
+    {
+     "id": "plugins.attune.attune.attunement.14",
+     "ordinal": 14,
+     "hash": "1cffb2"
+    },
+    {
+     "id": "plugins.attune.attune.attunement.15",
+     "ordinal": 15,
+     "hash": "b17ef6"
+    },
+    {
+     "id": "plugins.attune.attune.attunement.16",
+     "ordinal": 16,
+     "hash": "120942"
+    },
+    {
+     "id": "plugins.attune.attune.attunement.17",
+     "ordinal": 17,
+     "hash": "f5ca38"
+    },
+    {
+     "id": "plugins.attune.attune.attunement.18",
+     "ordinal": 18,
+     "hash": "57a2fe"
+    },
+    {
+     "id": "plugins.attune.attune.attunement.19",
+     "ordinal": 19,
+     "hash": "670671"
+    },
+    {
+     "id": "plugins.attune.attune.attunement.20",
+     "ordinal": 20,
+     "hash": "ed2b81"
+    },
+    {
+     "id": "plugins.attune.attune.attunement.21",
+     "ordinal": 21,
+     "hash": "624b60"
+    },
+    {
+     "id": "plugins.attune.attune.attunement.22",
+     "ordinal": 22,
+     "hash": "f027bc"
+    },
+    {
+     "id": "plugins.attune.attune.attunement.23",
+     "ordinal": 23,
+     "hash": "39fa9e"
+    },
+    {
+     "id": "plugins.attune.attune.attunement.24",
+     "ordinal": 24,
+     "hash": "dc83ca"
+    },
+    {
+     "id": "plugins.attune.attune.attunement.25",
+     "ordinal": 25,
+     "hash": "ad5736"
+    },
+    {
+     "id": "plugins.attune.attune.attunement.26",
+     "ordinal": 26,
+     "hash": "5451e4"
+    },
+    {
+     "id": "plugins.attune.attune.attunement.27",
+     "ordinal": 27,
+     "hash": "07cfb6"
+    }
+   ]
+  },
+  "plugins.boxbox.boxbox.overview": {
+   "next": 17,
+   "strings": [
+    {
+     "id": "plugins.boxbox.boxbox.overview.1",
+     "ordinal": 1,
+     "hash": "7e2175"
+    },
+    {
+     "id": "plugins.boxbox.boxbox.overview.2",
+     "ordinal": 2,
+     "hash": "b6e5ca"
+    },
+    {
+     "id": "plugins.boxbox.boxbox.overview.3",
+     "ordinal": 3,
+     "hash": "704415"
+    },
+    {
+     "id": "plugins.boxbox.boxbox.overview.4",
+     "ordinal": 4,
+     "hash": "e0aa89"
+    },
+    {
+     "id": "plugins.boxbox.boxbox.overview.5",
+     "ordinal": 5,
+     "hash": "fcff6b"
+    },
+    {
+     "id": "plugins.boxbox.boxbox.overview.6",
+     "ordinal": 6,
+     "hash": "79f09f"
+    },
+    {
+     "id": "plugins.boxbox.boxbox.overview.7",
+     "ordinal": 7,
+     "hash": "831d0f"
+    },
+    {
+     "id": "plugins.boxbox.boxbox.overview.8",
+     "ordinal": 8,
+     "hash": "76965f"
+    },
+    {
+     "id": "plugins.boxbox.boxbox.overview.9",
+     "ordinal": 9,
+     "hash": "806691"
+    },
+    {
+     "id": "plugins.boxbox.boxbox.overview.10",
+     "ordinal": 10,
+     "hash": "453b91"
+    },
+    {
+     "id": "plugins.boxbox.boxbox.overview.11",
+     "ordinal": 11,
+     "hash": "1e1a1c"
+    },
+    {
+     "id": "plugins.boxbox.boxbox.overview.12",
+     "ordinal": 12,
+     "hash": "8dd806"
+    },
+    {
+     "id": "plugins.boxbox.boxbox.overview.13",
+     "ordinal": 13,
+     "hash": "1b5361"
+    },
+    {
+     "id": "plugins.boxbox.boxbox.overview.14",
+     "ordinal": 14,
+     "hash": "c2138c"
+    },
+    {
+     "id": "plugins.boxbox.boxbox.overview.15",
+     "ordinal": 15,
+     "hash": "dbc468"
+    },
+    {
+     "id": "plugins.boxbox.boxbox.overview.16",
+     "ordinal": 16,
+     "hash": "f2ec52"
+    }
+   ]
+  },
+  "plugins.boxbox.boxbox.start": {
+   "next": 11,
+   "strings": [
+    {
+     "id": "plugins.boxbox.boxbox.start.1",
+     "ordinal": 1,
+     "hash": "3486c4"
+    },
+    {
+     "id": "plugins.boxbox.boxbox.start.2",
+     "ordinal": 2,
+     "hash": "4ff05c"
+    },
+    {
+     "id": "plugins.boxbox.boxbox.start.3",
+     "ordinal": 3,
+     "hash": "517e34"
+    },
+    {
+     "id": "plugins.boxbox.boxbox.start.4",
+     "ordinal": 4,
+     "hash": "b438d2"
+    },
+    {
+     "id": "plugins.boxbox.boxbox.start.5",
+     "ordinal": 5,
+     "hash": "ed17cf"
+    },
+    {
+     "id": "plugins.boxbox.boxbox.start.6",
+     "ordinal": 6,
+     "hash": "226ca4"
+    },
+    {
+     "id": "plugins.boxbox.boxbox.start.7",
+     "ordinal": 7,
+     "hash": "38f9d5"
+    },
+    {
+     "id": "plugins.boxbox.boxbox.start.8",
+     "ordinal": 8,
+     "hash": "0dacb9"
+    },
+    {
+     "id": "plugins.boxbox.boxbox.start.9",
+     "ordinal": 9,
+     "hash": "d15466"
+    },
+    {
+     "id": "plugins.boxbox.boxbox.start.10",
+     "ordinal": 10,
+     "hash": "d08d77"
+    }
+   ]
+  },
+  "plugins.boxbox.boxbox.commands": {
+   "next": 15,
+   "strings": [
+    {
+     "id": "plugins.boxbox.boxbox.commands.1",
+     "ordinal": 1,
+     "hash": "2c2ab2"
+    },
+    {
+     "id": "plugins.boxbox.boxbox.commands.2",
+     "ordinal": 2,
+     "hash": "53ec43"
+    },
+    {
+     "id": "plugins.boxbox.boxbox.commands.3",
+     "ordinal": 3,
+     "hash": "43e3d8"
+    },
+    {
+     "id": "plugins.boxbox.boxbox.commands.4",
+     "ordinal": 4,
+     "hash": "69a494"
+    },
+    {
+     "id": "plugins.boxbox.boxbox.commands.5",
+     "ordinal": 5,
+     "hash": "1fde6f"
+    },
+    {
+     "id": "plugins.boxbox.boxbox.commands.6",
+     "ordinal": 6,
+     "hash": "1ba13a"
+    },
+    {
+     "id": "plugins.boxbox.boxbox.commands.7",
+     "ordinal": 7,
+     "hash": "53151a"
+    },
+    {
+     "id": "plugins.boxbox.boxbox.commands.8",
+     "ordinal": 8,
+     "hash": "57a64a"
+    },
+    {
+     "id": "plugins.boxbox.boxbox.commands.9",
+     "ordinal": 9,
+     "hash": "fc4787"
+    },
+    {
+     "id": "plugins.boxbox.boxbox.commands.10",
+     "ordinal": 10,
+     "hash": "935ecb"
+    },
+    {
+     "id": "plugins.boxbox.boxbox.commands.11",
+     "ordinal": 11,
+     "hash": "0b2660"
+    },
+    {
+     "id": "plugins.boxbox.boxbox.commands.12",
+     "ordinal": 12,
+     "hash": "336e5b"
+    },
+    {
+     "id": "plugins.boxbox.boxbox.commands.13",
+     "ordinal": 13,
+     "hash": "634010"
+    },
+    {
+     "id": "plugins.boxbox.boxbox.commands.14",
+     "ordinal": 14,
+     "hash": "caa478"
+    }
+   ]
+  },
+  "plugins.boxbox.boxbox.modes": {
+   "next": 22,
+   "strings": [
+    {
+     "id": "plugins.boxbox.boxbox.modes.1",
+     "ordinal": 1,
+     "hash": "ffa5f7"
+    },
+    {
+     "id": "plugins.boxbox.boxbox.modes.2",
+     "ordinal": 2,
+     "hash": "c08a58"
+    },
+    {
+     "id": "plugins.boxbox.boxbox.modes.3",
+     "ordinal": 3,
+     "hash": "ed0f4b"
+    },
+    {
+     "id": "plugins.boxbox.boxbox.modes.4",
+     "ordinal": 4,
+     "hash": "30e7a9"
+    },
+    {
+     "id": "plugins.boxbox.boxbox.modes.5",
+     "ordinal": 5,
+     "hash": "eb3db1"
+    },
+    {
+     "id": "plugins.boxbox.boxbox.modes.6",
+     "ordinal": 6,
+     "hash": "fdc516"
+    },
+    {
+     "id": "plugins.boxbox.boxbox.modes.7",
+     "ordinal": 7,
+     "hash": "b88b5d"
+    },
+    {
+     "id": "plugins.boxbox.boxbox.modes.8",
+     "ordinal": 8,
+     "hash": "731d9b"
+    },
+    {
+     "id": "plugins.boxbox.boxbox.modes.9",
+     "ordinal": 9,
+     "hash": "09fb26"
+    },
+    {
+     "id": "plugins.boxbox.boxbox.modes.10",
+     "ordinal": 10,
+     "hash": "fd0478"
+    },
+    {
+     "id": "plugins.boxbox.boxbox.modes.11",
+     "ordinal": 11,
+     "hash": "cf8bc4"
+    },
+    {
+     "id": "plugins.boxbox.boxbox.modes.12",
+     "ordinal": 12,
+     "hash": "b29783"
+    },
+    {
+     "id": "plugins.boxbox.boxbox.modes.13",
+     "ordinal": 13,
+     "hash": "9898e5"
+    },
+    {
+     "id": "plugins.boxbox.boxbox.modes.14",
+     "ordinal": 14,
+     "hash": "98c8ab"
+    },
+    {
+     "id": "plugins.boxbox.boxbox.modes.15",
+     "ordinal": 15,
+     "hash": "694686"
+    },
+    {
+     "id": "plugins.boxbox.boxbox.modes.16",
+     "ordinal": 16,
+     "hash": "8a7c31"
+    },
+    {
+     "id": "plugins.boxbox.boxbox.modes.17",
+     "ordinal": 17,
+     "hash": "03eb79"
+    },
+    {
+     "id": "plugins.boxbox.boxbox.modes.18",
+     "ordinal": 18,
+     "hash": "15ea5c"
+    },
+    {
+     "id": "plugins.boxbox.boxbox.modes.19",
+     "ordinal": 19,
+     "hash": "72b009"
+    },
+    {
+     "id": "plugins.boxbox.boxbox.modes.20",
+     "ordinal": 20,
+     "hash": "09f247"
+    },
+    {
+     "id": "plugins.boxbox.boxbox.modes.21",
+     "ordinal": 21,
+     "hash": "52f736"
+    }
+   ]
+  },
+  "plugins.boxbox.boxbox.engineer": {
+   "next": 7,
+   "strings": [
+    {
+     "id": "plugins.boxbox.boxbox.engineer.1",
+     "ordinal": 1,
+     "hash": "bbe8ef"
+    },
+    {
+     "id": "plugins.boxbox.boxbox.engineer.2",
+     "ordinal": 2,
+     "hash": "c7639f"
+    },
+    {
+     "id": "plugins.boxbox.boxbox.engineer.3",
+     "ordinal": 3,
+     "hash": "dff66f"
+    },
+    {
+     "id": "plugins.boxbox.boxbox.engineer.4",
+     "ordinal": 4,
+     "hash": "34cb52"
+    },
+    {
+     "id": "plugins.boxbox.boxbox.engineer.5",
+     "ordinal": 5,
+     "hash": "cdffe1"
+    },
+    {
+     "id": "plugins.boxbox.boxbox.engineer.6",
+     "ordinal": 6,
+     "hash": "39f14c"
+    }
+   ]
+  },
+  "plugins.boxbox.boxbox.teams": {
+   "next": 9,
+   "strings": [
+    {
+     "id": "plugins.boxbox.boxbox.teams.1",
+     "ordinal": 1,
+     "hash": "e51d1a"
+    },
+    {
+     "id": "plugins.boxbox.boxbox.teams.2",
+     "ordinal": 2,
+     "hash": "f1afec"
+    },
+    {
+     "id": "plugins.boxbox.boxbox.teams.3",
+     "ordinal": 3,
+     "hash": "559718"
+    },
+    {
+     "id": "plugins.boxbox.boxbox.teams.4",
+     "ordinal": 4,
+     "hash": "0a8d56"
+    },
+    {
+     "id": "plugins.boxbox.boxbox.teams.5",
+     "ordinal": 5,
+     "hash": "62e345"
+    },
+    {
+     "id": "plugins.boxbox.boxbox.teams.6",
+     "ordinal": 6,
+     "hash": "47bd65"
+    },
+    {
+     "id": "plugins.boxbox.boxbox.teams.7",
+     "ordinal": 7,
+     "hash": "1c2e2a"
+    },
+    {
+     "id": "plugins.boxbox.boxbox.teams.8",
+     "ordinal": 8,
+     "hash": "09ebf3"
+    }
+   ]
+  },
+  "plugins.boxbox.boxbox.profile": {
+   "next": 7,
+   "strings": [
+    {
+     "id": "plugins.boxbox.boxbox.profile.1",
+     "ordinal": 1,
+     "hash": "6d50bc"
+    },
+    {
+     "id": "plugins.boxbox.boxbox.profile.2",
+     "ordinal": 2,
+     "hash": "bbea02"
+    },
+    {
+     "id": "plugins.boxbox.boxbox.profile.3",
+     "ordinal": 3,
+     "hash": "22af39"
+    },
+    {
+     "id": "plugins.boxbox.boxbox.profile.4",
+     "ordinal": 4,
+     "hash": "3502a4"
+    },
+    {
+     "id": "plugins.boxbox.boxbox.profile.5",
+     "ordinal": 5,
+     "hash": "02918d"
+    },
+    {
+     "id": "plugins.boxbox.boxbox.profile.6",
+     "ordinal": 6,
+     "hash": "11984f"
+    }
+   ]
+  },
+  "plugins.boxbox.boxbox.rules": {
+   "next": 21,
+   "strings": [
+    {
+     "id": "plugins.boxbox.boxbox.rules.1",
+     "ordinal": 1,
+     "hash": "24e969"
+    },
+    {
+     "id": "plugins.boxbox.boxbox.rules.2",
+     "ordinal": 2,
+     "hash": "7dad97"
+    },
+    {
+     "id": "plugins.boxbox.boxbox.rules.3",
+     "ordinal": 3,
+     "hash": "7a32b7"
+    },
+    {
+     "id": "plugins.boxbox.boxbox.rules.4",
+     "ordinal": 4,
+     "hash": "38a015"
+    },
+    {
+     "id": "plugins.boxbox.boxbox.rules.5",
+     "ordinal": 5,
+     "hash": "d5b6f5"
+    },
+    {
+     "id": "plugins.boxbox.boxbox.rules.6",
+     "ordinal": 6,
+     "hash": "709e1a"
+    },
+    {
+     "id": "plugins.boxbox.boxbox.rules.7",
+     "ordinal": 7,
+     "hash": "0e4d81"
+    },
+    {
+     "id": "plugins.boxbox.boxbox.rules.8",
+     "ordinal": 8,
+     "hash": "224d3d"
+    },
+    {
+     "id": "plugins.boxbox.boxbox.rules.9",
+     "ordinal": 9,
+     "hash": "0e4d81"
+    },
+    {
+     "id": "plugins.boxbox.boxbox.rules.10",
+     "ordinal": 10,
+     "hash": "521fb8"
+    },
+    {
+     "id": "plugins.boxbox.boxbox.rules.11",
+     "ordinal": 11,
+     "hash": "da997f"
+    },
+    {
+     "id": "plugins.boxbox.boxbox.rules.12",
+     "ordinal": 12,
+     "hash": "81a1dc"
+    },
+    {
+     "id": "plugins.boxbox.boxbox.rules.13",
+     "ordinal": 13,
+     "hash": "07f099"
+    },
+    {
+     "id": "plugins.boxbox.boxbox.rules.14",
+     "ordinal": 14,
+     "hash": "7816b9"
+    },
+    {
+     "id": "plugins.boxbox.boxbox.rules.15",
+     "ordinal": 15,
+     "hash": "81dd91"
+    },
+    {
+     "id": "plugins.boxbox.boxbox.rules.16",
+     "ordinal": 16,
+     "hash": "684b08"
+    },
+    {
+     "id": "plugins.boxbox.boxbox.rules.17",
+     "ordinal": 17,
+     "hash": "fd4209"
+    },
+    {
+     "id": "plugins.boxbox.boxbox.rules.18",
+     "ordinal": 18,
+     "hash": "fe61ce"
+    },
+    {
+     "id": "plugins.boxbox.boxbox.rules.19",
+     "ordinal": 19,
+     "hash": "5fb82f"
+    },
+    {
+     "id": "plugins.boxbox.boxbox.rules.20",
+     "ordinal": 20,
+     "hash": "7490fb"
+    }
+   ]
+  },
+  "plugins.boxbox.boxbox.replays": {
+   "next": 8,
+   "strings": [
+    {
+     "id": "plugins.boxbox.boxbox.replays.1",
+     "ordinal": 1,
+     "hash": "d295cc"
+    },
+    {
+     "id": "plugins.boxbox.boxbox.replays.2",
+     "ordinal": 2,
+     "hash": "30fe65"
+    },
+    {
+     "id": "plugins.boxbox.boxbox.replays.3",
+     "ordinal": 3,
+     "hash": "eb6d32"
+    },
+    {
+     "id": "plugins.boxbox.boxbox.replays.4",
+     "ordinal": 4,
+     "hash": "b34e6b"
+    },
+    {
+     "id": "plugins.boxbox.boxbox.replays.5",
+     "ordinal": 5,
+     "hash": "d727c9"
+    },
+    {
+     "id": "plugins.boxbox.boxbox.replays.6",
+     "ordinal": 6,
+     "hash": "802ed9"
+    },
+    {
+     "id": "plugins.boxbox.boxbox.replays.7",
+     "ordinal": 7,
+     "hash": "ded8ab"
+    }
+   ]
+  },
+  "plugins.boxbox.boxbox.faq": {
+   "next": 7,
+   "strings": [
+    {
+     "id": "plugins.boxbox.boxbox.faq.1",
+     "ordinal": 1,
+     "hash": "464406"
+    },
+    {
+     "id": "plugins.boxbox.boxbox.faq.2",
+     "ordinal": 2,
+     "hash": "225002"
+    },
+    {
+     "id": "plugins.boxbox.boxbox.faq.3",
+     "ordinal": 3,
+     "hash": "fc480d"
+    },
+    {
+     "id": "plugins.boxbox.boxbox.faq.4",
+     "ordinal": 4,
+     "hash": "f72c33"
+    },
+    {
+     "id": "plugins.boxbox.boxbox.faq.5",
+     "ordinal": 5,
+     "hash": "5c71f1"
+    },
+    {
+     "id": "plugins.boxbox.boxbox.faq.6",
+     "ordinal": 6,
+     "hash": "6ec263"
+    }
+   ]
+  },
+  "plugins.boxbox.boxbox.faq_inventory": {
+   "next": 3,
+   "strings": [
+    {
+     "id": "plugins.boxbox.boxbox.faq_inventory.1",
+     "ordinal": 1,
+     "hash": "225002"
+    },
+    {
+     "id": "plugins.boxbox.boxbox.faq_inventory.2",
+     "ordinal": 2,
+     "hash": "821649"
+    }
+   ]
+  },
+  "plugins.boxbox.boxbox.faq_commands": {
+   "next": 3,
+   "strings": [
+    {
+     "id": "plugins.boxbox.boxbox.faq_commands.1",
+     "ordinal": 1,
+     "hash": "222545"
+    },
+    {
+     "id": "plugins.boxbox.boxbox.faq_commands.2",
+     "ordinal": 2,
+     "hash": "412f78"
+    }
+   ]
+  },
+  "plugins.boxbox.boxbox.faq_closed": {
+   "next": 3,
+   "strings": [
+    {
+     "id": "plugins.boxbox.boxbox.faq_closed.1",
+     "ordinal": 1,
+     "hash": "f72c33"
+    },
+    {
+     "id": "plugins.boxbox.boxbox.faq_closed.2",
+     "ordinal": 2,
+     "hash": "50bcae"
+    }
+   ]
+  },
+  "plugins.boxbox.boxbox.faq_disconnect": {
+   "next": 3,
+   "strings": [
+    {
+     "id": "plugins.boxbox.boxbox.faq_disconnect.1",
+     "ordinal": 1,
+     "hash": "69270e"
+    },
+    {
+     "id": "plugins.boxbox.boxbox.faq_disconnect.2",
+     "ordinal": 2,
+     "hash": "b57f62"
+    }
+   ]
+  },
+  "plugins.boxbox.boxbox.faq_restart": {
+   "next": 3,
+   "strings": [
+    {
+     "id": "plugins.boxbox.boxbox.faq_restart.1",
+     "ordinal": 1,
+     "hash": "cfd04d"
+    },
+    {
+     "id": "plugins.boxbox.boxbox.faq_restart.2",
+     "ordinal": 2,
+     "hash": "264525"
+    }
+   ]
+  },
+  "plugins.boxbox.boxbox.staff": {
+   "next": 13,
+   "strings": [
+    {
+     "id": "plugins.boxbox.boxbox.staff.1",
+     "ordinal": 1,
+     "hash": "cdbe88"
+    },
+    {
+     "id": "plugins.boxbox.boxbox.staff.2",
+     "ordinal": 2,
+     "hash": "962bd9"
+    },
+    {
+     "id": "plugins.boxbox.boxbox.staff.3",
+     "ordinal": 3,
+     "hash": "6d12e4"
+    },
+    {
+     "id": "plugins.boxbox.boxbox.staff.4",
+     "ordinal": 4,
+     "hash": "0d5c95"
+    },
+    {
+     "id": "plugins.boxbox.boxbox.staff.5",
+     "ordinal": 5,
+     "hash": "eb3a05"
+    },
+    {
+     "id": "plugins.boxbox.boxbox.staff.6",
+     "ordinal": 6,
+     "hash": "1ec2dc"
+    },
+    {
+     "id": "plugins.boxbox.boxbox.staff.7",
+     "ordinal": 7,
+     "hash": "54508a"
+    },
+    {
+     "id": "plugins.boxbox.boxbox.staff.8",
+     "ordinal": 8,
+     "hash": "53a615"
+    },
+    {
+     "id": "plugins.boxbox.boxbox.staff.9",
+     "ordinal": 9,
+     "hash": "d31c57"
+    },
+    {
+     "id": "plugins.boxbox.boxbox.staff.10",
+     "ordinal": 10,
+     "hash": "054534"
+    },
+    {
+     "id": "plugins.boxbox.boxbox.staff.11",
+     "ordinal": 11,
+     "hash": "d9f082"
+    },
+    {
+     "id": "plugins.boxbox.boxbox.staff.12",
+     "ordinal": 12,
+     "hash": "f98934"
+    }
+   ]
+  },
+  "plugins.chatdesign.chatdesign.overview": {
+   "next": 9,
+   "strings": [
+    {
+     "id": "plugins.chatdesign.chatdesign.overview.1",
+     "ordinal": 1,
+     "hash": "d4460d"
+    },
+    {
+     "id": "plugins.chatdesign.chatdesign.overview.2",
+     "ordinal": 2,
+     "hash": "6b1c81"
+    },
+    {
+     "id": "plugins.chatdesign.chatdesign.overview.3",
+     "ordinal": 3,
+     "hash": "a5226c"
+    },
+    {
+     "id": "plugins.chatdesign.chatdesign.overview.4",
+     "ordinal": 4,
+     "hash": "f3adfc"
+    },
+    {
+     "id": "plugins.chatdesign.chatdesign.overview.5",
+     "ordinal": 5,
+     "hash": "01d3c1"
+    },
+    {
+     "id": "plugins.chatdesign.chatdesign.overview.6",
+     "ordinal": 6,
+     "hash": "c7de04"
+    },
+    {
+     "id": "plugins.chatdesign.chatdesign.overview.7",
+     "ordinal": 7,
+     "hash": "1e160b"
+    },
+    {
+     "id": "plugins.chatdesign.chatdesign.overview.8",
+     "ordinal": 8,
+     "hash": "f2ec52"
+    }
+   ]
+  },
+  "plugins.chatdesign.chatdesign.faq_nick": {
+   "next": 4,
+   "strings": [
+    {
+     "id": "plugins.chatdesign.chatdesign.faq_nick.1",
+     "ordinal": 1,
+     "hash": "3a5b6a"
+    },
+    {
+     "id": "plugins.chatdesign.chatdesign.faq_nick.2",
+     "ordinal": 2,
+     "hash": "8f5f17"
+    },
+    {
+     "id": "plugins.chatdesign.chatdesign.faq_nick.3",
+     "ordinal": 3,
+     "hash": "c39cab"
+    }
+   ]
+  },
+  "plugins.chatdesign.chatdesign.faq_locked": {
+   "next": 4,
+   "strings": [
+    {
+     "id": "plugins.chatdesign.chatdesign.faq_locked.1",
+     "ordinal": 1,
+     "hash": "9b2afc"
+    },
+    {
+     "id": "plugins.chatdesign.chatdesign.faq_locked.2",
+     "ordinal": 2,
+     "hash": "9a34e7"
+    },
+    {
+     "id": "plugins.chatdesign.chatdesign.faq_locked.3",
+     "ordinal": 3,
+     "hash": "0b11c0"
+    }
+   ]
+  },
+  "plugins.chatdesign.chatdesign.staff": {
+   "next": 6,
+   "strings": [
+    {
+     "id": "plugins.chatdesign.chatdesign.staff.1",
+     "ordinal": 1,
+     "hash": "b835ec"
+    },
+    {
+     "id": "plugins.chatdesign.chatdesign.staff.2",
+     "ordinal": 2,
+     "hash": "373cfd"
+    },
+    {
+     "id": "plugins.chatdesign.chatdesign.staff.3",
+     "ordinal": 3,
+     "hash": "e4b1ed"
+    },
+    {
+     "id": "plugins.chatdesign.chatdesign.staff.4",
+     "ordinal": 4,
+     "hash": "689ced"
+    },
+    {
+     "id": "plugins.chatdesign.chatdesign.staff.5",
+     "ordinal": 5,
+     "hash": "9483e2"
+    }
+   ]
+  },
+  "plugins.gsit.gsit.overview": {
+   "next": 12,
+   "strings": [
+    {
+     "id": "plugins.gsit.gsit.overview.1",
+     "ordinal": 1,
+     "hash": "159e38"
+    },
+    {
+     "id": "plugins.gsit.gsit.overview.2",
+     "ordinal": 2,
+     "hash": "a13b66"
+    },
+    {
+     "id": "plugins.gsit.gsit.overview.3",
+     "ordinal": 3,
+     "hash": "08326f"
+    },
+    {
+     "id": "plugins.gsit.gsit.overview.4",
+     "ordinal": 4,
+     "hash": "b48f50"
+    },
+    {
+     "id": "plugins.gsit.gsit.overview.5",
+     "ordinal": 5,
+     "hash": "48d318"
+    },
+    {
+     "id": "plugins.gsit.gsit.overview.6",
+     "ordinal": 6,
+     "hash": "2bd61e"
+    },
+    {
+     "id": "plugins.gsit.gsit.overview.7",
+     "ordinal": 7,
+     "hash": "b269dc"
+    },
+    {
+     "id": "plugins.gsit.gsit.overview.8",
+     "ordinal": 8,
+     "hash": "6e5147"
+    },
+    {
+     "id": "plugins.gsit.gsit.overview.9",
+     "ordinal": 9,
+     "hash": "808332"
+    },
+    {
+     "id": "plugins.gsit.gsit.overview.10",
+     "ordinal": 10,
+     "hash": "77b5b6"
+    },
+    {
+     "id": "plugins.gsit.gsit.overview.11",
+     "ordinal": 11,
+     "hash": "abbffc"
+    }
+   ]
+  },
+  "plugins.gsit.gsit.commands": {
+   "next": 9,
+   "strings": [
+    {
+     "id": "plugins.gsit.gsit.commands.1",
+     "ordinal": 1,
+     "hash": "8ddc32"
+    },
+    {
+     "id": "plugins.gsit.gsit.commands.2",
+     "ordinal": 2,
+     "hash": "eb4066"
+    },
+    {
+     "id": "plugins.gsit.gsit.commands.3",
+     "ordinal": 3,
+     "hash": "77a6ef"
+    },
+    {
+     "id": "plugins.gsit.gsit.commands.4",
+     "ordinal": 4,
+     "hash": "ae1090"
+    },
+    {
+     "id": "plugins.gsit.gsit.commands.5",
+     "ordinal": 5,
+     "hash": "1d14ae"
+    },
+    {
+     "id": "plugins.gsit.gsit.commands.6",
+     "ordinal": 6,
+     "hash": "edd6f9"
+    },
+    {
+     "id": "plugins.gsit.gsit.commands.7",
+     "ordinal": 7,
+     "hash": "8c1de3"
+    },
+    {
+     "id": "plugins.gsit.gsit.commands.8",
+     "ordinal": 8,
+     "hash": "cb801c"
+    }
+   ]
+  },
+  "plugins.gsit.gsit.playersit": {
+   "next": 5,
+   "strings": [
+    {
+     "id": "plugins.gsit.gsit.playersit.1",
+     "ordinal": 1,
+     "hash": "cac6c3"
+    },
+    {
+     "id": "plugins.gsit.gsit.playersit.2",
+     "ordinal": 2,
+     "hash": "6fa268"
+    },
+    {
+     "id": "plugins.gsit.gsit.playersit.3",
+     "ordinal": 3,
+     "hash": "1d065b"
+    },
+    {
+     "id": "plugins.gsit.gsit.playersit.4",
+     "ordinal": 4,
+     "hash": "442d6d"
+    }
+   ]
+  },
+  "plugins.gsit.gsit.crawling": {
+   "next": 5,
+   "strings": [
+    {
+     "id": "plugins.gsit.gsit.crawling.1",
+     "ordinal": 1,
+     "hash": "7ac69f"
+    },
+    {
+     "id": "plugins.gsit.gsit.crawling.2",
+     "ordinal": 2,
+     "hash": "ca3590"
+    },
+    {
+     "id": "plugins.gsit.gsit.crawling.3",
+     "ordinal": 3,
+     "hash": "881142"
+    },
+    {
+     "id": "plugins.gsit.gsit.crawling.4",
+     "ordinal": 4,
+     "hash": "4f42fb"
+    }
+   ]
+  },
+  "plugins.gsit.gsit.toggles": {
+   "next": 6,
+   "strings": [
+    {
+     "id": "plugins.gsit.gsit.toggles.1",
+     "ordinal": 1,
+     "hash": "5d9853"
+    },
+    {
+     "id": "plugins.gsit.gsit.toggles.2",
+     "ordinal": 2,
+     "hash": "797a6b"
+    },
+    {
+     "id": "plugins.gsit.gsit.toggles.3",
+     "ordinal": 3,
+     "hash": "bcd989"
+    },
+    {
+     "id": "plugins.gsit.gsit.toggles.4",
+     "ordinal": 4,
+     "hash": "2e7ff6"
+    },
+    {
+     "id": "plugins.gsit.gsit.toggles.5",
+     "ordinal": 5,
+     "hash": "a24797"
+    }
+   ]
+  },
+  "plugins.gsit.gsit.faq_cant": {
+   "next": 5,
+   "strings": [
+    {
+     "id": "plugins.gsit.gsit.faq_cant.1",
+     "ordinal": 1,
+     "hash": "abbffc"
+    },
+    {
+     "id": "plugins.gsit.gsit.faq_cant.2",
+     "ordinal": 2,
+     "hash": "f786e0"
+    },
+    {
+     "id": "plugins.gsit.gsit.faq_cant.3",
+     "ordinal": 3,
+     "hash": "4f5f5c"
+    },
+    {
+     "id": "plugins.gsit.gsit.faq_cant.4",
+     "ordinal": 4,
+     "hash": "aadb45"
+    }
+   ]
+  },
+  "plugins.pentara.pentara.overview": {
+   "next": 8,
+   "strings": [
+    {
+     "id": "plugins.pentara.pentara.overview.1",
+     "ordinal": 1,
+     "hash": "76ca9c"
+    },
+    {
+     "id": "plugins.pentara.pentara.overview.2",
+     "ordinal": 2,
+     "hash": "f66d46"
+    },
+    {
+     "id": "plugins.pentara.pentara.overview.3",
+     "ordinal": 3,
+     "hash": "e9d47a"
+    },
+    {
+     "id": "plugins.pentara.pentara.overview.4",
+     "ordinal": 4,
+     "hash": "4ed436"
+    },
+    {
+     "id": "plugins.pentara.pentara.overview.5",
+     "ordinal": 5,
+     "hash": "785c48"
+    },
+    {
+     "id": "plugins.pentara.pentara.overview.6",
+     "ordinal": 6,
+     "hash": "75eb55"
+    },
+    {
+     "id": "plugins.pentara.pentara.overview.7",
+     "ordinal": 7,
+     "hash": "749669"
+    }
+   ]
+  },
+  "plugins.pentara.pentara.faq_doors": {
+   "next": 4,
+   "strings": [
+    {
+     "id": "plugins.pentara.pentara.faq_doors.1",
+     "ordinal": 1,
+     "hash": "e6f170"
+    },
+    {
+     "id": "plugins.pentara.pentara.faq_doors.2",
+     "ordinal": 2,
+     "hash": "1e062e"
+    },
+    {
+     "id": "plugins.pentara.pentara.faq_doors.3",
+     "ordinal": 3,
+     "hash": "a3211a"
+    }
+   ]
+  },
+  "plugins.pentara.pentara.staff": {
+   "next": 7,
+   "strings": [
+    {
+     "id": "plugins.pentara.pentara.staff.1",
+     "ordinal": 1,
+     "hash": "6692c8"
+    },
+    {
+     "id": "plugins.pentara.pentara.staff.2",
+     "ordinal": 2,
+     "hash": "0de3d2"
+    },
+    {
+     "id": "plugins.pentara.pentara.staff.3",
+     "ordinal": 3,
+     "hash": "a146e3"
+    },
+    {
+     "id": "plugins.pentara.pentara.staff.4",
+     "ordinal": 4,
+     "hash": "4a9b89"
+    },
+    {
+     "id": "plugins.pentara.pentara.staff.5",
+     "ordinal": 5,
+     "hash": "e02617"
+    },
+    {
+     "id": "plugins.pentara.pentara.staff.6",
+     "ordinal": 6,
+     "hash": "ff6bc1"
+    }
+   ]
+  },
+  "plugins.pronouns.pronouns.overview": {
+   "next": 11,
+   "strings": [
+    {
+     "id": "plugins.pronouns.pronouns.overview.1",
+     "ordinal": 1,
+     "hash": "759364"
+    },
+    {
+     "id": "plugins.pronouns.pronouns.overview.2",
+     "ordinal": 2,
+     "hash": "5ac8b1"
+    },
+    {
+     "id": "plugins.pronouns.pronouns.overview.3",
+     "ordinal": 3,
+     "hash": "49be2a"
+    },
+    {
+     "id": "plugins.pronouns.pronouns.overview.4",
+     "ordinal": 4,
+     "hash": "e59304"
+    },
+    {
+     "id": "plugins.pronouns.pronouns.overview.5",
+     "ordinal": 5,
+     "hash": "973385"
+    },
+    {
+     "id": "plugins.pronouns.pronouns.overview.6",
+     "ordinal": 6,
+     "hash": "9fcf2a"
+    },
+    {
+     "id": "plugins.pronouns.pronouns.overview.7",
+     "ordinal": 7,
+     "hash": "b269dc"
+    },
+    {
+     "id": "plugins.pronouns.pronouns.overview.8",
+     "ordinal": 8,
+     "hash": "ab6461"
+    },
+    {
+     "id": "plugins.pronouns.pronouns.overview.9",
+     "ordinal": 9,
+     "hash": "64944e"
+    },
+    {
+     "id": "plugins.pronouns.pronouns.overview.10",
+     "ordinal": 10,
+     "hash": "f2ec52"
+    }
+   ]
+  },
+  "plugins.pronouns.pronouns.commands": {
+   "next": 8,
+   "strings": [
+    {
+     "id": "plugins.pronouns.pronouns.commands.1",
+     "ordinal": 1,
+     "hash": "7bd75e"
+    },
+    {
+     "id": "plugins.pronouns.pronouns.commands.2",
+     "ordinal": 2,
+     "hash": "4d3b01"
+    },
+    {
+     "id": "plugins.pronouns.pronouns.commands.3",
+     "ordinal": 3,
+     "hash": "bc8029"
+    },
+    {
+     "id": "plugins.pronouns.pronouns.commands.4",
+     "ordinal": 4,
+     "hash": "28302d"
+    },
+    {
+     "id": "plugins.pronouns.pronouns.commands.5",
+     "ordinal": 5,
+     "hash": "88f202"
+    },
+    {
+     "id": "plugins.pronouns.pronouns.commands.6",
+     "ordinal": 6,
+     "hash": "b78b5c"
+    },
+    {
+     "id": "plugins.pronouns.pronouns.commands.7",
+     "ordinal": 7,
+     "hash": "5ebeac"
+    }
+   ]
+  },
+  "plugins.pronouns.pronouns.gradients": {
+   "next": 6,
+   "strings": [
+    {
+     "id": "plugins.pronouns.pronouns.gradients.1",
+     "ordinal": 1,
+     "hash": "67885f"
+    },
+    {
+     "id": "plugins.pronouns.pronouns.gradients.2",
+     "ordinal": 2,
+     "hash": "42db46"
+    },
+    {
+     "id": "plugins.pronouns.pronouns.gradients.3",
+     "ordinal": 3,
+     "hash": "08c34a"
+    },
+    {
+     "id": "plugins.pronouns.pronouns.gradients.4",
+     "ordinal": 4,
+     "hash": "954f93"
+    },
+    {
+     "id": "plugins.pronouns.pronouns.gradients.5",
+     "ordinal": 5,
+     "hash": "ffba50"
+    }
+   ]
+  },
+  "plugins.pronouns.pronouns.allowed": {
+   "next": 5,
+   "strings": [
+    {
+     "id": "plugins.pronouns.pronouns.allowed.1",
+     "ordinal": 1,
+     "hash": "9a1136"
+    },
+    {
+     "id": "plugins.pronouns.pronouns.allowed.2",
+     "ordinal": 2,
+     "hash": "3de74f"
+    },
+    {
+     "id": "plugins.pronouns.pronouns.allowed.3",
+     "ordinal": 3,
+     "hash": "aaa584"
+    },
+    {
+     "id": "plugins.pronouns.pronouns.allowed.4",
+     "ordinal": 4,
+     "hash": "20dcef"
+    }
+   ]
+  },
+  "plugins.pronouns.pronouns.staff": {
+   "next": 4,
+   "strings": [
+    {
+     "id": "plugins.pronouns.pronouns.staff.1",
+     "ordinal": 1,
+     "hash": "2b41d0"
+    },
+    {
+     "id": "plugins.pronouns.pronouns.staff.2",
+     "ordinal": 2,
+     "hash": "2792dc"
+    },
+    {
+     "id": "plugins.pronouns.pronouns.staff.3",
+     "ordinal": 3,
+     "hash": "90cf1f"
+    }
+   ]
+  },
+  "plugins.skinsrestorer.skinsrestorer.overview": {
+   "next": 11,
+   "strings": [
+    {
+     "id": "plugins.skinsrestorer.skinsrestorer.overview.1",
+     "ordinal": 1,
+     "hash": "fc5abd"
+    },
+    {
+     "id": "plugins.skinsrestorer.skinsrestorer.overview.2",
+     "ordinal": 2,
+     "hash": "716ac1"
+    },
+    {
+     "id": "plugins.skinsrestorer.skinsrestorer.overview.3",
+     "ordinal": 3,
+     "hash": "0924a6"
+    },
+    {
+     "id": "plugins.skinsrestorer.skinsrestorer.overview.4",
+     "ordinal": 4,
+     "hash": "107b7f"
+    },
+    {
+     "id": "plugins.skinsrestorer.skinsrestorer.overview.5",
+     "ordinal": 5,
+     "hash": "1d44ac"
+    },
+    {
+     "id": "plugins.skinsrestorer.skinsrestorer.overview.6",
+     "ordinal": 6,
+     "hash": "d2b490"
+    },
+    {
+     "id": "plugins.skinsrestorer.skinsrestorer.overview.7",
+     "ordinal": 7,
+     "hash": "b269dc"
+    },
+    {
+     "id": "plugins.skinsrestorer.skinsrestorer.overview.8",
+     "ordinal": 8,
+     "hash": "209818"
+    },
+    {
+     "id": "plugins.skinsrestorer.skinsrestorer.overview.9",
+     "ordinal": 9,
+     "hash": "6621b5"
+    },
+    {
+     "id": "plugins.skinsrestorer.skinsrestorer.overview.10",
+     "ordinal": 10,
+     "hash": "b35c49"
+    }
+   ]
+  },
+  "plugins.skinsrestorer.skinsrestorer.commands": {
+   "next": 11,
+   "strings": [
+    {
+     "id": "plugins.skinsrestorer.skinsrestorer.commands.1",
+     "ordinal": 1,
+     "hash": "691833"
+    },
+    {
+     "id": "plugins.skinsrestorer.skinsrestorer.commands.2",
+     "ordinal": 2,
+     "hash": "d2738d"
+    },
+    {
+     "id": "plugins.skinsrestorer.skinsrestorer.commands.3",
+     "ordinal": 3,
+     "hash": "fbcd45"
+    },
+    {
+     "id": "plugins.skinsrestorer.skinsrestorer.commands.4",
+     "ordinal": 4,
+     "hash": "a94eea"
+    },
+    {
+     "id": "plugins.skinsrestorer.skinsrestorer.commands.5",
+     "ordinal": 5,
+     "hash": "dbe0a4"
+    },
+    {
+     "id": "plugins.skinsrestorer.skinsrestorer.commands.6",
+     "ordinal": 6,
+     "hash": "cc1290"
+    },
+    {
+     "id": "plugins.skinsrestorer.skinsrestorer.commands.7",
+     "ordinal": 7,
+     "hash": "da41d0"
+    },
+    {
+     "id": "plugins.skinsrestorer.skinsrestorer.commands.8",
+     "ordinal": 8,
+     "hash": "2d1923"
+    },
+    {
+     "id": "plugins.skinsrestorer.skinsrestorer.commands.9",
+     "ordinal": 9,
+     "hash": "654e8f"
+    },
+    {
+     "id": "plugins.skinsrestorer.skinsrestorer.commands.10",
+     "ordinal": 10,
+     "hash": "1f9071"
+    }
+   ]
+  },
+  "plugins.skinsrestorer.skinsrestorer.url": {
+   "next": 6,
+   "strings": [
+    {
+     "id": "plugins.skinsrestorer.skinsrestorer.url.1",
+     "ordinal": 1,
+     "hash": "1fbee5"
+    },
+    {
+     "id": "plugins.skinsrestorer.skinsrestorer.url.2",
+     "ordinal": 2,
+     "hash": "47a0b4"
+    },
+    {
+     "id": "plugins.skinsrestorer.skinsrestorer.url.3",
+     "ordinal": 3,
+     "hash": "0acc40"
+    },
+    {
+     "id": "plugins.skinsrestorer.skinsrestorer.url.4",
+     "ordinal": 4,
+     "hash": "d88f0c"
+    },
+    {
+     "id": "plugins.skinsrestorer.skinsrestorer.url.5",
+     "ordinal": 5,
+     "hash": "189e9f"
+    }
+   ]
+  },
+  "plugins.skinsrestorer.skinsrestorer.favourites": {
+   "next": 6,
+   "strings": [
+    {
+     "id": "plugins.skinsrestorer.skinsrestorer.favourites.1",
+     "ordinal": 1,
+     "hash": "1e46ca"
+    },
+    {
+     "id": "plugins.skinsrestorer.skinsrestorer.favourites.2",
+     "ordinal": 2,
+     "hash": "6d6c8d"
+    },
+    {
+     "id": "plugins.skinsrestorer.skinsrestorer.favourites.3",
+     "ordinal": 3,
+     "hash": "e24f46"
+    },
+    {
+     "id": "plugins.skinsrestorer.skinsrestorer.favourites.4",
+     "ordinal": 4,
+     "hash": "811c4a"
+    },
+    {
+     "id": "plugins.skinsrestorer.skinsrestorer.favourites.5",
+     "ordinal": 5,
+     "hash": "da41d0"
+    }
+   ]
+  },
+  "plugins.skinsrestorer.skinsrestorer.faq": {
+   "next": 3,
+   "strings": [
+    {
+     "id": "plugins.skinsrestorer.skinsrestorer.faq.1",
+     "ordinal": 1,
+     "hash": "b35c49"
+    },
+    {
+     "id": "plugins.skinsrestorer.skinsrestorer.faq.2",
+     "ordinal": 2,
+     "hash": "4e50ff"
+    }
+   ]
+  },
+  "plugins.slashhome.slashhome.overview": {
+   "next": 15,
+   "strings": [
+    {
+     "id": "plugins.slashhome.slashhome.overview.1",
+     "ordinal": 1,
+     "hash": "608686"
+    },
+    {
+     "id": "plugins.slashhome.slashhome.overview.2",
+     "ordinal": 2,
+     "hash": "6cd29f"
+    },
+    {
+     "id": "plugins.slashhome.slashhome.overview.3",
+     "ordinal": 3,
+     "hash": "a42d39"
+    },
+    {
+     "id": "plugins.slashhome.slashhome.overview.4",
+     "ordinal": 4,
+     "hash": "6261ab"
+    },
+    {
+     "id": "plugins.slashhome.slashhome.overview.5",
+     "ordinal": 5,
+     "hash": "111a4d"
+    },
+    {
+     "id": "plugins.slashhome.slashhome.overview.6",
+     "ordinal": 6,
+     "hash": "c538b3"
+    },
+    {
+     "id": "plugins.slashhome.slashhome.overview.7",
+     "ordinal": 7,
+     "hash": "0924a6"
+    },
+    {
+     "id": "plugins.slashhome.slashhome.overview.8",
+     "ordinal": 8,
+     "hash": "b21858"
+    },
+    {
+     "id": "plugins.slashhome.slashhome.overview.9",
+     "ordinal": 9,
+     "hash": "57b358"
+    },
+    {
+     "id": "plugins.slashhome.slashhome.overview.10",
+     "ordinal": 10,
+     "hash": "b269dc"
+    },
+    {
+     "id": "plugins.slashhome.slashhome.overview.11",
+     "ordinal": 11,
+     "hash": "3e1540"
+    },
+    {
+     "id": "plugins.slashhome.slashhome.overview.12",
+     "ordinal": 12,
+     "hash": "133127"
+    },
+    {
+     "id": "plugins.slashhome.slashhome.overview.13",
+     "ordinal": 13,
+     "hash": "dbc468"
+    },
+    {
+     "id": "plugins.slashhome.slashhome.overview.14",
+     "ordinal": 14,
+     "hash": "f2ec52"
+    }
+   ]
+  },
+  "plugins.slashhome.slashhome.commands": {
+   "next": 9,
+   "strings": [
+    {
+     "id": "plugins.slashhome.slashhome.commands.1",
+     "ordinal": 1,
+     "hash": "0737db"
+    },
+    {
+     "id": "plugins.slashhome.slashhome.commands.2",
+     "ordinal": 2,
+     "hash": "5d97da"
+    },
+    {
+     "id": "plugins.slashhome.slashhome.commands.3",
+     "ordinal": 3,
+     "hash": "928950"
+    },
+    {
+     "id": "plugins.slashhome.slashhome.commands.4",
+     "ordinal": 4,
+     "hash": "83e78c"
+    },
+    {
+     "id": "plugins.slashhome.slashhome.commands.5",
+     "ordinal": 5,
+     "hash": "47e3bc"
+    },
+    {
+     "id": "plugins.slashhome.slashhome.commands.6",
+     "ordinal": 6,
+     "hash": "347851"
+    },
+    {
+     "id": "plugins.slashhome.slashhome.commands.7",
+     "ordinal": 7,
+     "hash": "56d100"
+    },
+    {
+     "id": "plugins.slashhome.slashhome.commands.8",
+     "ordinal": 8,
+     "hash": "90e364"
+    }
+   ]
+  },
+  "plugins.slashhome.slashhome.sharing": {
+   "next": 7,
+   "strings": [
+    {
+     "id": "plugins.slashhome.slashhome.sharing.1",
+     "ordinal": 1,
+     "hash": "6e7c12"
+    },
+    {
+     "id": "plugins.slashhome.slashhome.sharing.2",
+     "ordinal": 2,
+     "hash": "8e953d"
+    },
+    {
+     "id": "plugins.slashhome.slashhome.sharing.3",
+     "ordinal": 3,
+     "hash": "c34fc9"
+    },
+    {
+     "id": "plugins.slashhome.slashhome.sharing.4",
+     "ordinal": 4,
+     "hash": "785366"
+    },
+    {
+     "id": "plugins.slashhome.slashhome.sharing.5",
+     "ordinal": 5,
+     "hash": "20fdbd"
+    },
+    {
+     "id": "plugins.slashhome.slashhome.sharing.6",
+     "ordinal": 6,
+     "hash": "b9c838"
+    }
+   ]
+  },
+  "plugins.slashhome.slashhome.tags": {
+   "next": 6,
+   "strings": [
+    {
+     "id": "plugins.slashhome.slashhome.tags.1",
+     "ordinal": 1,
+     "hash": "fdb3ae"
+    },
+    {
+     "id": "plugins.slashhome.slashhome.tags.2",
+     "ordinal": 2,
+     "hash": "422d05"
+    },
+    {
+     "id": "plugins.slashhome.slashhome.tags.3",
+     "ordinal": 3,
+     "hash": "8b6d72"
+    },
+    {
+     "id": "plugins.slashhome.slashhome.tags.4",
+     "ordinal": 4,
+     "hash": "d5e863"
+    },
+    {
+     "id": "plugins.slashhome.slashhome.tags.5",
+     "ordinal": 5,
+     "hash": "85e32b"
+    }
+   ]
+  },
+  "plugins.slashhome.slashhome.faq": {
+   "next": 7,
+   "strings": [
+    {
+     "id": "plugins.slashhome.slashhome.faq.1",
+     "ordinal": 1,
+     "hash": "7c66ef"
+    },
+    {
+     "id": "plugins.slashhome.slashhome.faq.2",
+     "ordinal": 2,
+     "hash": "2f4c8d"
+    },
+    {
+     "id": "plugins.slashhome.slashhome.faq.3",
+     "ordinal": 3,
+     "hash": "0548ef"
+    },
+    {
+     "id": "plugins.slashhome.slashhome.faq.4",
+     "ordinal": 4,
+     "hash": "634960"
+    },
+    {
+     "id": "plugins.slashhome.slashhome.faq.5",
+     "ordinal": 5,
+     "hash": "2f7741"
+    },
+    {
+     "id": "plugins.slashhome.slashhome.faq.6",
+     "ordinal": 6,
+     "hash": "50aada"
+    }
+   ]
+  },
+  "plugins.slashhome.slashhome.faq_default": {
+   "next": 3,
+   "strings": [
+    {
+     "id": "plugins.slashhome.slashhome.faq_default.1",
+     "ordinal": 1,
+     "hash": "2f4c8d"
+    },
+    {
+     "id": "plugins.slashhome.slashhome.faq_default.2",
+     "ordinal": 2,
+     "hash": "a3ad40"
+    }
+   ]
+  },
+  "plugins.slashhome.slashhome.faq_unsafe": {
+   "next": 4,
+   "strings": [
+    {
+     "id": "plugins.slashhome.slashhome.faq_unsafe.1",
+     "ordinal": 1,
+     "hash": "0548ef"
+    },
+    {
+     "id": "plugins.slashhome.slashhome.faq_unsafe.2",
+     "ordinal": 2,
+     "hash": "0e9859"
+    },
+    {
+     "id": "plugins.slashhome.slashhome.faq_unsafe.3",
+     "ordinal": 3,
+     "hash": "d60966"
+    }
+   ]
+  },
+  "plugins.slashhome.slashhome.faq_moved": {
+   "next": 3,
+   "strings": [
+    {
+     "id": "plugins.slashhome.slashhome.faq_moved.1",
+     "ordinal": 1,
+     "hash": "634960"
+    },
+    {
+     "id": "plugins.slashhome.slashhome.faq_moved.2",
+     "ordinal": 2,
+     "hash": "c9f61a"
+    }
+   ]
+  },
+  "plugins.slashhome.slashhome.faq_limit": {
+   "next": 3,
+   "strings": [
+    {
+     "id": "plugins.slashhome.slashhome.faq_limit.1",
+     "ordinal": 1,
+     "hash": "11109e"
+    },
+    {
+     "id": "plugins.slashhome.slashhome.faq_limit.2",
+     "ordinal": 2,
+     "hash": "818f5a"
+    }
+   ]
+  },
+  "plugins.slashhome.slashhome.faq_move": {
+   "next": 4,
+   "strings": [
+    {
+     "id": "plugins.slashhome.slashhome.faq_move.1",
+     "ordinal": 1,
+     "hash": "e56e66"
+    },
+    {
+     "id": "plugins.slashhome.slashhome.faq_move.2",
+     "ordinal": 2,
+     "hash": "c85a43"
+    },
+    {
+     "id": "plugins.slashhome.slashhome.faq_move.3",
+     "ordinal": 3,
+     "hash": "5dd640"
+    }
+   ]
+  },
+  "plugins.slashhome.slashhome.staff": {
+   "next": 10,
+   "strings": [
+    {
+     "id": "plugins.slashhome.slashhome.staff.1",
+     "ordinal": 1,
+     "hash": "292402"
+    },
+    {
+     "id": "plugins.slashhome.slashhome.staff.2",
+     "ordinal": 2,
+     "hash": "81d541"
+    },
+    {
+     "id": "plugins.slashhome.slashhome.staff.3",
+     "ordinal": 3,
+     "hash": "dd65b9"
+    },
+    {
+     "id": "plugins.slashhome.slashhome.staff.4",
+     "ordinal": 4,
+     "hash": "ffa7e5"
+    },
+    {
+     "id": "plugins.slashhome.slashhome.staff.5",
+     "ordinal": 5,
+     "hash": "427166"
+    },
+    {
+     "id": "plugins.slashhome.slashhome.staff.6",
+     "ordinal": 6,
+     "hash": "39a216"
+    },
+    {
+     "id": "plugins.slashhome.slashhome.staff.7",
+     "ordinal": 7,
+     "hash": "8da4b6"
+    },
+    {
+     "id": "plugins.slashhome.slashhome.staff.8",
+     "ordinal": 8,
+     "hash": "2ba8f3"
+    },
+    {
+     "id": "plugins.slashhome.slashhome.staff.9",
+     "ordinal": 9,
+     "hash": "978655"
+    }
+   ]
+  },
+  "plugins.veinminer.veinminer.overview": {
+   "next": 13,
+   "strings": [
+    {
+     "id": "plugins.veinminer.veinminer.overview.1",
+     "ordinal": 1,
+     "hash": "a69b44"
+    },
+    {
+     "id": "plugins.veinminer.veinminer.overview.2",
+     "ordinal": 2,
+     "hash": "0c5edc"
+    },
+    {
+     "id": "plugins.veinminer.veinminer.overview.3",
+     "ordinal": 3,
+     "hash": "7470bd"
+    },
+    {
+     "id": "plugins.veinminer.veinminer.overview.4",
+     "ordinal": 4,
+     "hash": "30d285"
+    },
+    {
+     "id": "plugins.veinminer.veinminer.overview.5",
+     "ordinal": 5,
+     "hash": "9b3b79"
+    },
+    {
+     "id": "plugins.veinminer.veinminer.overview.6",
+     "ordinal": 6,
+     "hash": "f257fe"
+    },
+    {
+     "id": "plugins.veinminer.veinminer.overview.7",
+     "ordinal": 7,
+     "hash": "54e328"
+    },
+    {
+     "id": "plugins.veinminer.veinminer.overview.8",
+     "ordinal": 8,
+     "hash": "672118"
+    },
+    {
+     "id": "plugins.veinminer.veinminer.overview.9",
+     "ordinal": 9,
+     "hash": "b269dc"
+    },
+    {
+     "id": "plugins.veinminer.veinminer.overview.10",
+     "ordinal": 10,
+     "hash": "efe90a"
+    },
+    {
+     "id": "plugins.veinminer.veinminer.overview.11",
+     "ordinal": 11,
+     "hash": "160a13"
+    },
+    {
+     "id": "plugins.veinminer.veinminer.overview.12",
+     "ordinal": 12,
+     "hash": "d8e94a"
+    }
+   ]
+  },
+  "plugins.veinminer.veinminer.commands": {
+   "next": 5,
+   "strings": [
+    {
+     "id": "plugins.veinminer.veinminer.commands.1",
+     "ordinal": 1,
+     "hash": "55c4a3"
+    },
+    {
+     "id": "plugins.veinminer.veinminer.commands.2",
+     "ordinal": 2,
+     "hash": "bc8c09"
+    },
+    {
+     "id": "plugins.veinminer.veinminer.commands.3",
+     "ordinal": 3,
+     "hash": "cb1852"
+    },
+    {
+     "id": "plugins.veinminer.veinminer.commands.4",
+     "ordinal": 4,
+     "hash": "aea9a4"
+    }
+   ]
+  },
+  "plugins.veinminer.veinminer.tools": {
+   "next": 15,
+   "strings": [
+    {
+     "id": "plugins.veinminer.veinminer.tools.1",
+     "ordinal": 1,
+     "hash": "d0fb23"
+    },
+    {
+     "id": "plugins.veinminer.veinminer.tools.2",
+     "ordinal": 2,
+     "hash": "d24e6c"
+    },
+    {
+     "id": "plugins.veinminer.veinminer.tools.3",
+     "ordinal": 3,
+     "hash": "d4ef42"
+    },
+    {
+     "id": "plugins.veinminer.veinminer.tools.4",
+     "ordinal": 4,
+     "hash": "099119"
+    },
+    {
+     "id": "plugins.veinminer.veinminer.tools.5",
+     "ordinal": 5,
+     "hash": "6a702e"
+    },
+    {
+     "id": "plugins.veinminer.veinminer.tools.6",
+     "ordinal": 6,
+     "hash": "f04853"
+    },
+    {
+     "id": "plugins.veinminer.veinminer.tools.7",
+     "ordinal": 7,
+     "hash": "be3f33"
+    },
+    {
+     "id": "plugins.veinminer.veinminer.tools.8",
+     "ordinal": 8,
+     "hash": "1866ce"
+    },
+    {
+     "id": "plugins.veinminer.veinminer.tools.9",
+     "ordinal": 9,
+     "hash": "c13efc"
+    },
+    {
+     "id": "plugins.veinminer.veinminer.tools.10",
+     "ordinal": 10,
+     "hash": "01bf40"
+    },
+    {
+     "id": "plugins.veinminer.veinminer.tools.11",
+     "ordinal": 11,
+     "hash": "899713"
+    },
+    {
+     "id": "plugins.veinminer.veinminer.tools.12",
+     "ordinal": 12,
+     "hash": "86109e"
+    },
+    {
+     "id": "plugins.veinminer.veinminer.tools.13",
+     "ordinal": 13,
+     "hash": "698eb7"
+    },
+    {
+     "id": "plugins.veinminer.veinminer.tools.14",
+     "ordinal": 14,
+     "hash": "acd558"
+    }
+   ]
+  },
+  "plugins.veinminer.veinminer.patterns": {
+   "next": 10,
+   "strings": [
+    {
+     "id": "plugins.veinminer.veinminer.patterns.1",
+     "ordinal": 1,
+     "hash": "f94771"
+    },
+    {
+     "id": "plugins.veinminer.veinminer.patterns.2",
+     "ordinal": 2,
+     "hash": "c3d51b"
+    },
+    {
+     "id": "plugins.veinminer.veinminer.patterns.3",
+     "ordinal": 3,
+     "hash": "2c2523"
+    },
+    {
+     "id": "plugins.veinminer.veinminer.patterns.4",
+     "ordinal": 4,
+     "hash": "ee197e"
+    },
+    {
+     "id": "plugins.veinminer.veinminer.patterns.5",
+     "ordinal": 5,
+     "hash": "5de30e"
+    },
+    {
+     "id": "plugins.veinminer.veinminer.patterns.6",
+     "ordinal": 6,
+     "hash": "1f6e24"
+    },
+    {
+     "id": "plugins.veinminer.veinminer.patterns.7",
+     "ordinal": 7,
+     "hash": "57ffba"
+    },
+    {
+     "id": "plugins.veinminer.veinminer.patterns.8",
+     "ordinal": 8,
+     "hash": "88e8bf"
+    },
+    {
+     "id": "plugins.veinminer.veinminer.patterns.9",
+     "ordinal": 9,
+     "hash": "236d55"
+    }
+   ]
+  },
+  "plugins.veinminer.veinminer.modes": {
+   "next": 14,
+   "strings": [
+    {
+     "id": "plugins.veinminer.veinminer.modes.1",
+     "ordinal": 1,
+     "hash": "ab66bd"
+    },
+    {
+     "id": "plugins.veinminer.veinminer.modes.2",
+     "ordinal": 2,
+     "hash": "d0dfbf"
+    },
+    {
+     "id": "plugins.veinminer.veinminer.modes.3",
+     "ordinal": 3,
+     "hash": "fe87ec"
+    },
+    {
+     "id": "plugins.veinminer.veinminer.modes.4",
+     "ordinal": 4,
+     "hash": "de6e71"
+    },
+    {
+     "id": "plugins.veinminer.veinminer.modes.5",
+     "ordinal": 5,
+     "hash": "3eadae"
+    },
+    {
+     "id": "plugins.veinminer.veinminer.modes.6",
+     "ordinal": 6,
+     "hash": "f92878"
+    },
+    {
+     "id": "plugins.veinminer.veinminer.modes.7",
+     "ordinal": 7,
+     "hash": "06887c"
+    },
+    {
+     "id": "plugins.veinminer.veinminer.modes.8",
+     "ordinal": 8,
+     "hash": "53ae13"
+    },
+    {
+     "id": "plugins.veinminer.veinminer.modes.9",
+     "ordinal": 9,
+     "hash": "53586a"
+    },
+    {
+     "id": "plugins.veinminer.veinminer.modes.10",
+     "ordinal": 10,
+     "hash": "2fe3c2"
+    },
+    {
+     "id": "plugins.veinminer.veinminer.modes.11",
+     "ordinal": 11,
+     "hash": "83a90b"
+    },
+    {
+     "id": "plugins.veinminer.veinminer.modes.12",
+     "ordinal": 12,
+     "hash": "493898"
+    },
+    {
+     "id": "plugins.veinminer.veinminer.modes.13",
+     "ordinal": 13,
+     "hash": "a84c2a"
+    }
+   ]
+  },
+  "plugins.homes.homes.overview": {
+   "next": 10,
+   "strings": []
+  },
+  "plugins.homes.homes.commands": {
+   "next": 7,
+   "strings": []
+  },
+  "plugins.homes.homes.faq": {
+   "next": 4,
+   "strings": []
+  },
+  "plugins.homes.homes.faq_nether": {
+   "next": 4,
+   "strings": []
+  },
+  "plugins.homes.homes.faq_limit": {
+   "next": 4,
+   "strings": []
+  },
+  "plugins.homes.homes.staff": {
+   "next": 4,
+   "strings": []
+  },
+  "plugins.market.market.overview": {
+   "next": 6,
+   "strings": []
+  }
+ },
+ "retired": [
+  "plugins.homes.homes.commands.1",
+  "plugins.homes.homes.commands.2",
+  "plugins.homes.homes.commands.3",
+  "plugins.homes.homes.commands.4",
+  "plugins.homes.homes.commands.5",
+  "plugins.homes.homes.commands.6",
+  "plugins.homes.homes.faq.1",
+  "plugins.homes.homes.faq.2",
+  "plugins.homes.homes.faq.3",
+  "plugins.homes.homes.faq_limit.1",
+  "plugins.homes.homes.faq_limit.2",
+  "plugins.homes.homes.faq_limit.3",
+  "plugins.homes.homes.faq_nether.1",
+  "plugins.homes.homes.faq_nether.2",
+  "plugins.homes.homes.faq_nether.3",
+  "plugins.homes.homes.overview.1",
+  "plugins.homes.homes.overview.2",
+  "plugins.homes.homes.overview.3",
+  "plugins.homes.homes.overview.4",
+  "plugins.homes.homes.overview.5",
+  "plugins.homes.homes.overview.6",
+  "plugins.homes.homes.overview.7",
+  "plugins.homes.homes.overview.8",
+  "plugins.homes.homes.overview.9",
+  "plugins.homes.homes.staff.1",
+  "plugins.homes.homes.staff.2",
+  "plugins.homes.homes.staff.3",
+  "plugins.market.market.overview.1",
+  "plugins.market.market.overview.2",
+  "plugins.market.market.overview.3",
+  "plugins.market.market.overview.4",
+  "plugins.market.market.overview.5"
+ ]
+}

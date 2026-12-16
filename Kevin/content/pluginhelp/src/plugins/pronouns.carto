@@ -1,0 +1,48 @@
+module plugins.pronouns
+
+import help.ui.{Page, Para, Section, Command, Tip, Warning, Option, back, home, has_permission}
+
+pub map pronouns
+    on back -> back
+    on home -> end
+
+    node overview: Page
+        title = "🏳️‍🌈 Pronouns"
+        description = "Show your pronouns next to your name in chat and the tab list, in a colour or a gradient."
+        color = "#b57edc"
+        Section("Max length", "**20** characters", inline: true)
+        Section("Gradient colours", "Up to **7**", inline: true)
+        choice
+            > (emoji: "📜") "Commands" #primary -> commands
+            > (emoji: "🌈") "Gradients" -> gradients
+            > (emoji: "✅") "What's allowed" -> allowed
+            > (emoji: "🛡️") "Staff commands" if has_permission("ManageMessages") #danger -> staff
+
+    node commands: Page
+        title = "🏳️‍🌈 Pronouns · Commands"
+        Command("/pronouns set <colour> <pronouns>", "Set your pronouns in one colour, for example `/pronouns set aqua they/them`.", permission: "pronouns.use", aliases: ["/pronoun", "/pn"])
+        Command("/pronouns set gradient <preset or colours> <pronouns>", "Set your pronouns in a gradient. See **Gradients**.", permission: "pronouns.gradient")
+        Command("/pronouns remove", "Remove your pronouns.", permission: "pronouns.use")
+        Section("Colours", "`black`, `dark_blue`, `dark_green`, `dark_aqua`, `dark_red`, `dark_purple`, `gold`, `gray`, `dark_gray`, `blue`, `green`, `aqua`, `red`, `light_purple`, `yellow`, `white`")
+        Tip("A colour name it doesn't recognise turns into gray.")
+        await
+
+    node gradients: Page
+        title = "🏳️‍🌈 Pronouns · Gradients"
+        Command("/pronouns set gradient <preset> <pronouns>", "Use a preset, for example `/pronouns set gradient transgender she/her`.", permission: "pronouns.gradient")
+        Command("/pronouns set gradient <colour> <colour> [colour…] <pronouns>", "Use your own colours: 2 to 7 hex codes or colour names, for example `/pronouns set gradient #ff0000 #0000ff he/him`.", permission: "pronouns.gradient")
+        Section("Presets", "`progress`, `transgender`, `bisexual`, `pansexual`, `lesbian`, `asexual`, `nonbinary`, `genderqueer`, `genderfluid`, `agender`, `aromantic`, `polysexual`, `intersex`, `queer`, `demisexual`, `demiromantic`, `omnisexual`, `polyamorous`, `neutrois`, `bigender`, `wlw`, `mlm`")
+        await
+
+    node allowed: Page
+        title = "🏳️‍🌈 Pronouns · What's allowed"
+        Para("Pronouns are checked against a list. They have to contain `any`, `ask`, `he`, `him`, `she`, `her`, `they` or `them`, or be written as `word/word`, such as `xe/xem` or `fae/faer`.")
+        Para("They can be at most 20 characters long.")
+        Warning("If you get \"Those pronouns are not allowed\", try writing them as `word/word`. If they still don't work, ask a staff member.")
+        await
+
+    node staff: Page
+        title = "🏳️‍🌈 Pronouns · Staff"
+        Command("/pronouns remove <player>", "Remove an online player's pronouns. Needs server operator.", permission: "pronouns.remove.others")
+        Para("Admins skip the pronoun filter and the 7-colour gradient limit.")
+        await

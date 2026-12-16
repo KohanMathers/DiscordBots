@@ -1,0 +1,18 @@
+module plugins.afk
+
+import help.ui.{Page, Para, Section, Command, Tip, back, home}
+
+pub map afk
+    on back -> back
+    on home -> end
+
+    node overview: Page
+        title = "💤 AFK"
+        description = "Lets everyone know when you're away from your keyboard."
+        color = "#95a5a6"
+        Command("/afk [reason]", "Mark yourself as AFK, for example `/afk dinner`. Everyone sees \"Steve is now AFK, because dinner.\"")
+        Section("Automatic", "After **5 minutes** without moving or chatting you're marked AFK anyway.", inline: true)
+        Section("Coming back", "Move to another block or send a chat message.", inline: true)
+        Para("While you're AFK your name shows in gray with **[AFK]** in front of it in the tab list.")
+        Tip("Turning on the spot doesn't count as moving. You have to walk to another block.")
+        await

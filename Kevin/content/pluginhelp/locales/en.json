@@ -1,0 +1,2820 @@
+{
+  "locale": "en",
+  "strings": {
+    "help.menu.pluginhelp.menu.1": {
+      "text": "Plugin help",
+      "source_hash": "7672c4",
+      "status": "source"
+    },
+    "help.menu.pluginhelp.menu.10": {
+      "text": "GSit",
+      "source_hash": "9b6319",
+      "status": "source"
+    },
+    "help.menu.pluginhelp.menu.11": {
+      "text": "Sit, lay, crawl and sit on other players",
+      "source_hash": "91fa3e",
+      "status": "source"
+    },
+    "help.menu.pluginhelp.menu.12": {
+      "text": "VeinMiner",
+      "source_hash": "205699",
+      "status": "source"
+    },
+    "help.menu.pluginhelp.menu.13": {
+      "text": "Mine whole veins and trees at once",
+      "source_hash": "a4fdd2",
+      "status": "source"
+    },
+    "help.menu.pluginhelp.menu.14": {
+      "text": "SkinsRestorer",
+      "source_hash": "eaf44d",
+      "status": "source"
+    },
+    "help.menu.pluginhelp.menu.15": {
+      "text": "Change your skin in-game",
+      "source_hash": "1c3f19",
+      "status": "source"
+    },
+    "help.menu.pluginhelp.menu.16": {
+      "text": "Attune",
+      "source_hash": "f12d9d",
+      "status": "source"
+    },
+    "help.menu.pluginhelp.menu.17": {
+      "text": "Craftable traits, mastery and evolutions",
+      "source_hash": "32c1c1",
+      "status": "source"
+    },
+    "help.menu.pluginhelp.menu.18": {
+      "text": "PentaraPlugin",
+      "source_hash": "99ef63",
+      "status": "source"
+    },
+    "help.menu.pluginhelp.menu.19": {
+      "text": "Double doors and other server features",
+      "source_hash": "9d99ee",
+      "status": "source"
+    },
+    "help.menu.pluginhelp.menu.2": {
+      "text": "Pick a plugin to see what it does and how to use it.",
+      "source_hash": "518000",
+      "status": "source"
+    },
+    "help.menu.pluginhelp.menu.20": {
+      "text": "AFK",
+      "source_hash": "875e05",
+      "status": "source"
+    },
+    "help.menu.pluginhelp.menu.21": {
+      "text": "Mark yourself as away",
+      "source_hash": "afa72d",
+      "status": "source"
+    },
+    "help.menu.pluginhelp.menu.22": {
+      "text": "BoxBox",
+      "source_hash": "66906e",
+      "status": "source"
+    },
+    "help.menu.pluginhelp.menu.23": {
+      "text": "Ice boat racing",
+      "source_hash": "4b3e6a",
+      "status": "source"
+    },
+    "help.menu.pluginhelp.menu.3": {
+      "text": "You can come back here any time with the 🏠 button.",
+      "source_hash": "5414f0",
+      "status": "source"
+    },
+    "help.menu.pluginhelp.menu.4": {
+      "text": "SlashHome",
+      "source_hash": "fbb041",
+      "status": "source"
+    },
+    "help.menu.pluginhelp.menu.5": {
+      "text": "Set homes, teleport to them and share them",
+      "source_hash": "56c000",
+      "status": "source"
+    },
+    "help.menu.pluginhelp.menu.6": {
+      "text": "Pronouns",
+      "source_hash": "28104b",
+      "status": "source"
+    },
+    "help.menu.pluginhelp.menu.7": {
+      "text": "Show your pronouns next to your name",
+      "source_hash": "dddb98",
+      "status": "source"
+    },
+    "help.menu.pluginhelp.menu.8": {
+      "text": "ChatDesign",
+      "source_hash": "c2f65e",
+      "status": "source"
+    },
+    "help.menu.pluginhelp.menu.9": {
+      "text": "How chat looks, nicknames, locked chat",
+      "source_hash": "91f4ce",
+      "status": "source"
+    },
+    "plugins.afk.afk.overview.1": {
+      "text": "💤 AFK",
+      "source_hash": "c0722c",
+      "status": "source"
+    },
+    "plugins.afk.afk.overview.2": {
+      "text": "Lets everyone know when you're away from your keyboard.",
+      "source_hash": "db1d1d",
+      "status": "source"
+    },
+    "plugins.afk.afk.overview.3": {
+      "text": "Mark yourself as AFK, for example `/afk dinner`. Everyone sees \"Steve is now AFK, because dinner.\"",
+      "source_hash": "9cd23a",
+      "status": "source"
+    },
+    "plugins.afk.afk.overview.4": {
+      "text": "Automatic",
+      "source_hash": "d461a4",
+      "status": "source"
+    },
+    "plugins.afk.afk.overview.5": {
+      "text": "After **5 minutes** without moving or chatting you're marked AFK anyway.",
+      "source_hash": "b860bd",
+      "status": "source"
+    },
+    "plugins.afk.afk.overview.6": {
+      "text": "Coming back",
+      "source_hash": "a93136",
+      "status": "source"
+    },
+    "plugins.afk.afk.overview.7": {
+      "text": "Move to another block or send a chat message.",
+      "source_hash": "bb839b",
+      "status": "source"
+    },
+    "plugins.afk.afk.overview.8": {
+      "text": "While you're AFK your name shows in gray with **[AFK]** in front of it in the tab list.",
+      "source_hash": "b6ff27",
+      "status": "source"
+    },
+    "plugins.afk.afk.overview.9": {
+      "text": "Turning on the spot doesn't count as moving. You have to walk to another block.",
+      "source_hash": "e83a5f",
+      "status": "source"
+    },
+    "plugins.attune.attune.altar.1": {
+      "text": "✨ Attune · The altar",
+      "source_hash": "248dc3",
+      "status": "source"
+    },
+    "plugins.attune.attune.altar.2": {
+      "text": "Recipe",
+      "source_hash": "aec693",
+      "status": "source"
+    },
+    "plugins.attune.attune.altar.3": {
+      "text": "Top row: amethyst shard, gold ingot, amethyst shard. Middle: gold ingot, ender pearl, gold ingot. Bottom: 3 obsidian.",
+      "source_hash": "a6513d",
+      "status": "source"
+    },
+    "plugins.attune.attune.altar.4": {
+      "text": "Right-click an altar to:\n• **neutralize** a trait to free its slot. It costs that trait's essence, and it's free once you've mastered it.\n• **re-equip** a trait you've mastered, at any power you've reached before.\n• take on **burdens**.\n• manage **loadouts**.",
+      "source_hash": "3a2eb5",
+      "status": "source"
+    },
+    "plugins.attune.attune.altar.5": {
+      "text": "Swapping traits at the altar has a **10 minute** cooldown.",
+      "source_hash": "d36cbf",
+      "status": "source"
+    },
+    "plugins.attune.attune.altar.6": {
+      "text": "Altars can't be blown up or moved by pistons.",
+      "source_hash": "f0d398",
+      "status": "source"
+    },
+    "plugins.attune.attune.attunement.1": {
+      "text": "✨ Attune · Attunement and unlocks",
+      "source_hash": "ccca21",
+      "status": "source"
+    },
+    "plugins.attune.attune.attunement.10": {
+      "text": "Loadouts (2 slots)",
+      "source_hash": "eb778b",
+      "status": "source"
+    },
+    "plugins.attune.attune.attunement.11": {
+      "text": "8",
+      "source_hash": "2c6242",
+      "status": "source"
+    },
+    "plugins.attune.attune.attunement.12": {
+      "text": "Embers aura",
+      "source_hash": "8b8849",
+      "status": "source"
+    },
+    "plugins.attune.attune.attunement.13": {
+      "text": "12",
+      "source_hash": "6b51d4",
+      "status": "source"
+    },
+    "plugins.attune.attune.attunement.14": {
+      "text": "+1 loadout slot",
+      "source_hash": "1cffb2",
+      "status": "source"
+    },
+    "plugins.attune.attune.attunement.15": {
+      "text": "16",
+      "source_hash": "b17ef6",
+      "status": "source"
+    },
+    "plugins.attune.attune.attunement.16": {
+      "text": "Enchanted aura",
+      "source_hash": "120942",
+      "status": "source"
+    },
+    "plugins.attune.attune.attunement.17": {
+      "text": "20",
+      "source_hash": "f5ca38",
+      "status": "source"
+    },
+    "plugins.attune.attune.attunement.18": {
+      "text": "Starlight aura",
+      "source_hash": "57a2fe",
+      "status": "source"
+    },
+    "plugins.attune.attune.attunement.19": {
+      "text": "27",
+      "source_hash": "670671",
+      "status": "source"
+    },
+    "plugins.attune.attune.attunement.2": {
+      "text": "Your attunement level goes up by 1 for every mastery tier you reach and by 2 for every evolution.",
+      "source_hash": "763f24",
+      "status": "source"
+    },
+    "plugins.attune.attune.attunement.20": {
+      "text": "Cherry and Spore auras",
+      "source_hash": "ed2b81",
+      "status": "source"
+    },
+    "plugins.attune.attune.attunement.21": {
+      "text": "30",
+      "source_hash": "624b60",
+      "status": "source"
+    },
+    "plugins.attune.attune.attunement.22": {
+      "text": "+1 loadout slot, Soulfire aura",
+      "source_hash": "f027bc",
+      "status": "source"
+    },
+    "plugins.attune.attune.attunement.23": {
+      "text": "60",
+      "source_hash": "39fa9e",
+      "status": "source"
+    },
+    "plugins.attune.attune.attunement.24": {
+      "text": "Void aura, +1 effect and +1 modifier slot",
+      "source_hash": "dc83ca",
+      "status": "source"
+    },
+    "plugins.attune.attune.attunement.25": {
+      "text": "100",
+      "source_hash": "ad5736",
+      "status": "source"
+    },
+    "plugins.attune.attune.attunement.26": {
+      "text": "Attuned aura, +1 effect and +1 modifier slot",
+      "source_hash": "5451e4",
+      "status": "source"
+    },
+    "plugins.attune.attune.attunement.27": {
+      "text": "Pick your aura from **Cosmetics** in `/attune`.",
+      "source_hash": "07cfb6",
+      "status": "source"
+    },
+    "plugins.attune.attune.attunement.3": {
+      "text": "1",
+      "source_hash": "6b86b2",
+      "status": "source"
+    },
+    "plugins.attune.attune.attunement.4": {
+      "text": "+1 effect slot",
+      "source_hash": "51efd6",
+      "status": "source"
+    },
+    "plugins.attune.attune.attunement.5": {
+      "text": "2",
+      "source_hash": "d4735e",
+      "status": "source"
+    },
+    "plugins.attune.attune.attunement.6": {
+      "text": "+1 modifier slot",
+      "source_hash": "219da5",
+      "status": "source"
+    },
+    "plugins.attune.attune.attunement.7": {
+      "text": "3",
+      "source_hash": "4e0740",
+      "status": "source"
+    },
+    "plugins.attune.attune.attunement.8": {
+      "text": "Burdens",
+      "source_hash": "07da64",
+      "status": "source"
+    },
+    "plugins.attune.attune.attunement.9": {
+      "text": "5",
+      "source_hash": "ef2d12",
+      "status": "source"
+    },
+    "plugins.attune.attune.burdens.1": {
+      "text": "✨ Attune · Burdens",
+      "source_hash": "27cb7f",
+      "status": "source"
+    },
+    "plugins.attune.attune.burdens.10": {
+      "text": "10% slower. +20%",
+      "source_hash": "8f1569",
+      "status": "source"
+    },
+    "plugins.attune.attune.burdens.11": {
+      "text": "Glass Bones",
+      "source_hash": "352180",
+      "status": "source"
+    },
+    "plugins.attune.attune.burdens.12": {
+      "text": "+50% fall damage, +15% damage taken. +25%",
+      "source_hash": "4e297f",
+      "status": "source"
+    },
+    "plugins.attune.attune.burdens.13": {
+      "text": "Photophobic",
+      "source_hash": "b2e216",
+      "status": "source"
+    },
+    "plugins.attune.attune.burdens.14": {
+      "text": "Sunlight sets you on fire without a helmet. +30%",
+      "source_hash": "43dbcb",
+      "status": "source"
+    },
+    "plugins.attune.attune.burdens.15": {
+      "text": "Hydrophobic",
+      "source_hash": "7be257",
+      "status": "source"
+    },
+    "plugins.attune.attune.burdens.16": {
+      "text": "Water and rain hurt you. +30%",
+      "source_hash": "57d815",
+      "status": "source"
+    },
+    "plugins.attune.attune.burdens.17": {
+      "text": "Clumsy",
+      "source_hash": "c70f17",
+      "status": "source"
+    },
+    "plugins.attune.attune.burdens.18": {
+      "text": "Slower swings and digging. +20%",
+      "source_hash": "6b58ee",
+      "status": "source"
+    },
+    "plugins.attune.attune.burdens.19": {
+      "text": "You can carry at most **3** burdens, and each has to stay on for at least **60 minutes** before you can lift it.",
+      "source_hash": "0d55bb",
+      "status": "source"
+    },
+    "plugins.attune.attune.burdens.2": {
+      "text": "Optional curses you take on at an altar. Each one makes all your traits earn mastery faster, and has its own mastery. Unlocks at Attunement 3.",
+      "source_hash": "5758a4",
+      "status": "source"
+    },
+    "plugins.attune.attune.burdens.3": {
+      "text": "Frail",
+      "source_hash": "be2a7b",
+      "status": "source"
+    },
+    "plugins.attune.attune.burdens.4": {
+      "text": "Two fewer hearts. +25%",
+      "source_hash": "e6da5c",
+      "status": "source"
+    },
+    "plugins.attune.attune.burdens.5": {
+      "text": "Famished",
+      "source_hash": "a95d39",
+      "status": "source"
+    },
+    "plugins.attune.attune.burdens.6": {
+      "text": "Get hungry much faster. +20%",
+      "source_hash": "3bf8a7",
+      "status": "source"
+    },
+    "plugins.attune.attune.burdens.7": {
+      "text": "Outlaw",
+      "source_hash": "2b2740",
+      "status": "source"
+    },
+    "plugins.attune.attune.burdens.8": {
+      "text": "Iron golems attack you. +15%",
+      "source_hash": "6973ae",
+      "status": "source"
+    },
+    "plugins.attune.attune.burdens.9": {
+      "text": "Sluggish",
+      "source_hash": "5b96a4",
+      "status": "source"
+    },
+    "plugins.attune.attune.commands.1": {
+      "text": "✨ Attune · Commands",
+      "source_hash": "d8c97c",
+      "status": "source"
+    },
+    "plugins.attune.attune.commands.2": {
+      "text": "Open your Attune menu: your slots, attunement level, burdens, codex, cosmetics and the leaderboard.",
+      "source_hash": "3fe74f",
+      "status": "source"
+    },
+    "plugins.attune.attune.commands.3": {
+      "text": "Turn all your traits off or on at once. You don't earn mastery while they're off.",
+      "source_hash": "fe7554",
+      "status": "source"
+    },
+    "plugins.attune.attune.commands.4": {
+      "text": "Every trait, your mastery of it and what it evolves into.",
+      "source_hash": "906aa6",
+      "status": "source"
+    },
+    "plugins.attune.attune.commands.5": {
+      "text": "The leaderboard for attunement level or codex completion.",
+      "source_hash": "f036fd",
+      "status": "source"
+    },
+    "plugins.attune.attune.commands.6": {
+      "text": "There's a 5 second cooldown on `/attune toggle`.",
+      "source_hash": "2aa8ae",
+      "status": "source"
+    },
+    "plugins.attune.attune.discovery.1": {
+      "text": "✨ Attune · Discovering locked traits",
+      "source_hash": "972804",
+      "status": "source"
+    },
+    "plugins.attune.attune.discovery.2": {
+      "text": "Some traits start locked. Find **recipe fragments** (paper) in structure chests and from bosses, then right-click them to study. Once you have enough, the recipe unlocks.",
+      "source_hash": "5bd51a",
+      "status": "source"
+    },
+    "plugins.attune.attune.discovery.3": {
+      "text": "Where to look",
+      "source_hash": "2ae4d5",
+      "status": "source"
+    },
+    "plugins.attune.attune.discovery.4": {
+      "text": "Mineshafts, dungeons, desert and jungle temples, shipwrecks, buried treasure, ocean ruins, pillager outposts, trial chambers, stronghold libraries, woodland mansions, bastions, ancient cities and end cities.",
+      "source_hash": "a86167",
+      "status": "source"
+    },
+    "plugins.attune.attune.discovery.5": {
+      "text": "Bosses always drop some",
+      "source_hash": "409f5e",
+      "status": "source"
+    },
+    "plugins.attune.attune.discovery.6": {
+      "text": "Elder Guardian, Warden, Wither and Ender Dragon. Breezes sometimes drop Double Jump fragments.",
+      "source_hash": "e9b081",
+      "status": "source"
+    },
+    "plugins.attune.attune.discovery.7": {
+      "text": "A fragment for a trait you've already discovered turns into mastery XP.",
+      "source_hash": "7a0c74",
+      "status": "source"
+    },
+    "plugins.attune.attune.effects.1": {
+      "text": "✨ Attune · Effects",
+      "source_hash": "ca95c5",
+      "status": "source"
+    },
+    "plugins.attune.attune.effects.10": {
+      "text": "Dig and swing faster. Locked.",
+      "source_hash": "4ddb39",
+      "status": "source"
+    },
+    "plugins.attune.attune.effects.11": {
+      "text": "Dolphin's Grace",
+      "source_hash": "7a0cd2",
+      "status": "source"
+    },
+    "plugins.attune.attune.effects.12": {
+      "text": "Glide through water. Locked.",
+      "source_hash": "9017e3",
+      "status": "source"
+    },
+    "plugins.attune.attune.effects.13": {
+      "text": "Featherfall",
+      "source_hash": "30b523",
+      "status": "source"
+    },
+    "plugins.attune.attune.effects.14": {
+      "text": "Drift down. Sneak to drop normally. Locked.",
+      "source_hash": "8d020c",
+      "status": "source"
+    },
+    "plugins.attune.attune.effects.15": {
+      "text": "Fortune's Favour (I–II)",
+      "source_hash": "3e5611",
+      "status": "source"
+    },
+    "plugins.attune.attune.effects.16": {
+      "text": "Better chest and fishing loot. Locked.",
+      "source_hash": "68e99c",
+      "status": "source"
+    },
+    "plugins.attune.attune.effects.17": {
+      "text": "Conduit's Blessing",
+      "source_hash": "bc490f",
+      "status": "source"
+    },
+    "plugins.attune.attune.effects.18": {
+      "text": "Underwater sight, breath and mining. Locked.",
+      "source_hash": "8d8150",
+      "status": "source"
+    },
+    "plugins.attune.attune.effects.19": {
+      "text": "Double Jump",
+      "source_hash": "40614e",
+      "status": "source"
+    },
+    "plugins.attune.attune.effects.2": {
+      "text": "Effects are permanent potion-like powers. Haste, Fortune's Favour and Magnetism come in tiers.",
+      "source_hash": "241e63",
+      "status": "source"
+    },
+    "plugins.attune.attune.effects.20": {
+      "text": "Jump again in mid-air. Evolves into **Sky Dancer**. Locked.",
+      "source_hash": "61ba94",
+      "status": "source"
+    },
+    "plugins.attune.attune.effects.21": {
+      "text": "Wall Climb",
+      "source_hash": "7c57a8",
+      "status": "source"
+    },
+    "plugins.attune.attune.effects.22": {
+      "text": "Hold jump against a wall to climb, sneak to cling. Locked.",
+      "source_hash": "d18f29",
+      "status": "source"
+    },
+    "plugins.attune.attune.effects.23": {
+      "text": "Magnetism (I–III)",
+      "source_hash": "1fbde3",
+      "status": "source"
+    },
+    "plugins.attune.attune.effects.24": {
+      "text": "Pull nearby items and XP to you. Sneak to stop. Locked.",
+      "source_hash": "7f4294",
+      "status": "source"
+    },
+    "plugins.attune.attune.effects.25": {
+      "text": "\"Locked\" traits need recipe fragments first. See **Discovering locked traits**.",
+      "source_hash": "251094",
+      "status": "source"
+    },
+    "plugins.attune.attune.effects.3": {
+      "text": "Water Breathing",
+      "source_hash": "4fa023",
+      "status": "source"
+    },
+    "plugins.attune.attune.effects.4": {
+      "text": "Evolves into **Aquatic**.",
+      "source_hash": "2299c5",
+      "status": "source"
+    },
+    "plugins.attune.attune.effects.5": {
+      "text": "Night Vision",
+      "source_hash": "4cbe4a",
+      "status": "source"
+    },
+    "plugins.attune.attune.effects.6": {
+      "text": "Evolves into **Nocturnal**.",
+      "source_hash": "992151",
+      "status": "source"
+    },
+    "plugins.attune.attune.effects.7": {
+      "text": "Fire Resistance",
+      "source_hash": "e23621",
+      "status": "source"
+    },
+    "plugins.attune.attune.effects.8": {
+      "text": "Evolves into **Infernal**.",
+      "source_hash": "1fdb8d",
+      "status": "source"
+    },
+    "plugins.attune.attune.effects.9": {
+      "text": "Haste (I–II)",
+      "source_hash": "df450c",
+      "status": "source"
+    },
+    "plugins.attune.attune.mastery.1": {
+      "text": "✨ Attune · Mastery and evolution",
+      "source_hash": "7bb2b6",
+      "status": "source"
+    },
+    "plugins.attune.attune.mastery.2": {
+      "text": "Traits earn mastery XP while they're active, for example from time spent with them on, swimming, mining or fighting, depending on the trait.",
+      "source_hash": "47ade0",
+      "status": "source"
+    },
+    "plugins.attune.attune.mastery.3": {
+      "text": "Mastery tiers",
+      "source_hash": "939e38",
+      "status": "source"
+    },
+    "plugins.attune.attune.mastery.4": {
+      "text": "Each trait has tiers I, II and III. They're permanent, and some remove a trait's drawbacks.",
+      "source_hash": "4134fe",
+      "status": "source"
+    },
+    "plugins.attune.attune.mastery.5": {
+      "text": "Evolution",
+      "source_hash": "160a7e",
+      "status": "source"
+    },
+    "plugins.attune.attune.mastery.6": {
+      "text": "At mastery III some traits evolve into a stronger version that still takes one slot.",
+      "source_hash": "acef74",
+      "status": "source"
+    },
+    "plugins.attune.attune.mastery.7": {
+      "text": "Evolutions",
+      "source_hash": "5f2590",
+      "status": "source"
+    },
+    "plugins.attune.attune.mastery.8": {
+      "text": "Water Breathing → **Aquatic** · Night Vision → **Nocturnal** · Fire Resistance → **Infernal** · Double Jump → **Sky Dancer** · Might → **Berserker**",
+      "source_hash": "2e24c6",
+      "status": "source"
+    },
+    "plugins.attune.attune.mastery.9": {
+      "text": "Mastered traits are free to neutralize and can be re-equipped at the altar any time.",
+      "source_hash": "632705",
+      "status": "source"
+    },
+    "plugins.attune.attune.modifiers.1": {
+      "text": "✨ Attune · Modifiers",
+      "source_hash": "f1918f",
+      "status": "source"
+    },
+    "plugins.attune.attune.modifiers.10": {
+      "text": "One extra heart per power.",
+      "source_hash": "7490b6",
+      "status": "source"
+    },
+    "plugins.attune.attune.modifiers.11": {
+      "text": "Reach (0–3)",
+      "source_hash": "2aaa39",
+      "status": "source"
+    },
+    "plugins.attune.attune.modifiers.12": {
+      "text": "Reach blocks and mobs from further away. Locked.",
+      "source_hash": "7719bc",
+      "status": "source"
+    },
+    "plugins.attune.attune.modifiers.13": {
+      "text": "Leap (0–4)",
+      "source_hash": "749820",
+      "status": "source"
+    },
+    "plugins.attune.attune.modifiers.14": {
+      "text": "Jump higher and land softer.",
+      "source_hash": "b98f69",
+      "status": "source"
+    },
+    "plugins.attune.attune.modifiers.15": {
+      "text": "Stride (0–2)",
+      "source_hash": "73943b",
+      "status": "source"
+    },
+    "plugins.attune.attune.modifiers.16": {
+      "text": "Walk up full blocks without jumping.",
+      "source_hash": "06a51f",
+      "status": "source"
+    },
+    "plugins.attune.attune.modifiers.17": {
+      "text": "Gravity (−3 to +3)",
+      "source_hash": "9241d4",
+      "status": "source"
+    },
+    "plugins.attune.attune.modifiers.18": {
+      "text": "Feather or Anchor Draught. Fall slower or faster.",
+      "source_hash": "662610",
+      "status": "source"
+    },
+    "plugins.attune.attune.modifiers.19": {
+      "text": "Delving (0–5)",
+      "source_hash": "caca8a",
+      "status": "source"
+    },
+    "plugins.attune.attune.modifiers.2": {
+      "text": "Modifiers have a power you raise by drinking more draughts. Tier I draughts take most of them to power 2; add a **Nether Infusion** (Tier II) or **Void Infusion** (Tier III) to go higher.",
+      "source_hash": "a44f98",
+      "status": "source"
+    },
+    "plugins.attune.attune.modifiers.20": {
+      "text": "Break blocks faster.",
+      "source_hash": "2f2040",
+      "status": "source"
+    },
+    "plugins.attune.attune.modifiers.21": {
+      "text": "Hide (0–4)",
+      "source_hash": "fb74ac",
+      "status": "source"
+    },
+    "plugins.attune.attune.modifiers.22": {
+      "text": "Natural armour. Slightly slower until mastered.",
+      "source_hash": "788a5a",
+      "status": "source"
+    },
+    "plugins.attune.attune.modifiers.23": {
+      "text": "Steadfast (0–4)",
+      "source_hash": "779959",
+      "status": "source"
+    },
+    "plugins.attune.attune.modifiers.24": {
+      "text": "Resist knockback.",
+      "source_hash": "744e79",
+      "status": "source"
+    },
+    "plugins.attune.attune.modifiers.25": {
+      "text": "Fins (0–4)",
+      "source_hash": "bbfe7e",
+      "status": "source"
+    },
+    "plugins.attune.attune.modifiers.26": {
+      "text": "Swim faster, hold your breath longer.",
+      "source_hash": "392636",
+      "status": "source"
+    },
+    "plugins.attune.attune.modifiers.3": {
+      "text": "Size (−5 to +5)",
+      "source_hash": "906f70",
+      "status": "source"
+    },
+    "plugins.attune.attune.modifiers.4": {
+      "text": "Shrinking or Growth Draught. Small means fewer hearts, big means harder landings, until mastered.",
+      "source_hash": "edab8c",
+      "status": "source"
+    },
+    "plugins.attune.attune.modifiers.5": {
+      "text": "Swiftness (0–5)",
+      "source_hash": "1e4cc8",
+      "status": "source"
+    },
+    "plugins.attune.attune.modifiers.6": {
+      "text": "Move faster.",
+      "source_hash": "f3955a",
+      "status": "source"
+    },
+    "plugins.attune.attune.modifiers.7": {
+      "text": "Might (0–5)",
+      "source_hash": "b3fe09",
+      "status": "source"
+    },
+    "plugins.attune.attune.modifiers.8": {
+      "text": "Hit harder. Evolves into **Berserker**.",
+      "source_hash": "ceb69a",
+      "status": "source"
+    },
+    "plugins.attune.attune.modifiers.9": {
+      "text": "Vitality (0–5)",
+      "source_hash": "276091",
+      "status": "source"
+    },
+    "plugins.attune.attune.overview.1": {
+      "text": "✨ Attune",
+      "source_hash": "834ad5",
+      "status": "source"
+    },
+    "plugins.attune.attune.overview.10": {
+      "text": "Modifiers",
+      "source_hash": "072da5",
+      "status": "source"
+    },
+    "plugins.attune.attune.overview.11": {
+      "text": "Effects",
+      "source_hash": "358511",
+      "status": "source"
+    },
+    "plugins.attune.attune.overview.12": {
+      "text": "The altar",
+      "source_hash": "c288ad",
+      "status": "source"
+    },
+    "plugins.attune.attune.overview.13": {
+      "text": "Mastery and evolution",
+      "source_hash": "af21b6",
+      "status": "source"
+    },
+    "plugins.attune.attune.overview.14": {
+      "text": "Discovering locked traits",
+      "source_hash": "d0117d",
+      "status": "source"
+    },
+    "plugins.attune.attune.overview.15": {
+      "text": "Burdens",
+      "source_hash": "07da64",
+      "status": "source"
+    },
+    "plugins.attune.attune.overview.16": {
+      "text": "Attunement and unlocks",
+      "source_hash": "18dccc",
+      "status": "source"
+    },
+    "plugins.attune.attune.overview.2": {
+      "text": "Craft and drink draughts to gain traits: bigger or smaller, faster, stronger, water breathing, double jump and more. Master them to make them permanent and evolve them.",
+      "source_hash": "499dad",
+      "status": "source"
+    },
+    "plugins.attune.attune.overview.3": {
+      "text": "Start with",
+      "source_hash": "a78c1d",
+      "status": "source"
+    },
+    "plugins.attune.attune.overview.4": {
+      "text": "**1** modifier slot and **1** effect slot",
+      "source_hash": "2d6921",
+      "status": "source"
+    },
+    "plugins.attune.attune.overview.5": {
+      "text": "Up to",
+      "source_hash": "3e2884",
+      "status": "source"
+    },
+    "plugins.attune.attune.overview.6": {
+      "text": "**4** of each",
+      "source_hash": "c3b971",
+      "status": "source"
+    },
+    "plugins.attune.attune.overview.7": {
+      "text": "Your traits stay with you when you die.",
+      "source_hash": "e6faea",
+      "status": "source"
+    },
+    "plugins.attune.attune.overview.8": {
+      "text": "Getting started",
+      "source_hash": "831d0f",
+      "status": "source"
+    },
+    "plugins.attune.attune.overview.9": {
+      "text": "Commands",
+      "source_hash": "b269dc",
+      "status": "source"
+    },
+    "plugins.attune.attune.start.1": {
+      "text": "✨ Attune · Getting started",
+      "source_hash": "e393f7",
+      "status": "source"
+    },
+    "plugins.attune.attune.start.10": {
+      "text": "Check your recipe book: draught recipes show up there. Locked traits' recipes stay hidden until you discover them.",
+      "source_hash": "d6d9a5",
+      "status": "source"
+    },
+    "plugins.attune.attune.start.2": {
+      "text": "1. Craft an essence",
+      "source_hash": "587668",
+      "status": "source"
+    },
+    "plugins.attune.attune.start.3": {
+      "text": "Each essence is 4 of one item around 4 of another, with an **amethyst shard** in the middle. Makes 2. For example, Essence of Motion is sugar and feathers.",
+      "source_hash": "f67f8c",
+      "status": "source"
+    },
+    "plugins.attune.attune.start.4": {
+      "text": "2. Craft a draught",
+      "source_hash": "fcdc7b",
+      "status": "source"
+    },
+    "plugins.attune.attune.start.5": {
+      "text": "A **glass bottle**, an essence and a couple of ingredients, shapeless. For example, a Swiftness Draught is a bottle, Essence of Motion and 2 sugar.",
+      "source_hash": "ab39d6",
+      "status": "source"
+    },
+    "plugins.attune.attune.start.6": {
+      "text": "3. Drink it",
+      "source_hash": "ee9004",
+      "status": "source"
+    },
+    "plugins.attune.attune.start.7": {
+      "text": "It fills a modifier or effect slot, or raises a modifier you already have.",
+      "source_hash": "9ac7b3",
+      "status": "source"
+    },
+    "plugins.attune.attune.start.8": {
+      "text": "4. Build an altar",
+      "source_hash": "c1c944",
+      "status": "source"
+    },
+    "plugins.attune.attune.start.9": {
+      "text": "Amethyst, gold and an ender pearl on top of 3 obsidian. See **The altar**.",
+      "source_hash": "000e55",
+      "status": "source"
+    },
+    "plugins.boxbox.boxbox.commands.1": {
+      "text": "🏁 BoxBox · Racing commands",
+      "source_hash": "2c2ab2",
+      "status": "source"
+    },
+    "plugins.boxbox.boxbox.commands.10": {
+      "text": "List upcoming events, with **[register]** buttons.",
+      "source_hash": "935ecb",
+      "status": "source"
+    },
+    "plugins.boxbox.boxbox.commands.11": {
+      "text": "Register for an event.",
+      "source_hash": "0b2660",
+      "status": "source"
+    },
+    "plugins.boxbox.boxbox.commands.12": {
+      "text": "See a championship's standings.",
+      "source_hash": "336e5b",
+      "status": "source"
+    },
+    "plugins.boxbox.boxbox.commands.13": {
+      "text": "Change your race HUD.",
+      "source_hash": "634010",
+      "status": "source"
+    },
+    "plugins.boxbox.boxbox.commands.14": {
+      "text": "Get the BoxBox resource pack for the enhanced HUD.",
+      "source_hash": "caa478",
+      "status": "source"
+    },
+    "plugins.boxbox.boxbox.commands.2": {
+      "text": "Start a time trial on a track, or the nearest one.",
+      "source_hash": "53ec43",
+      "status": "source"
+    },
+    "plugins.boxbox.boxbox.commands.3": {
+      "text": "List running sessions, with **[join]** and **[watch]** buttons.",
+      "source_hash": "43e3d8",
+      "status": "source"
+    },
+    "plugins.boxbox.boxbox.commands.4": {
+      "text": "Join a session. Add a partner for driver-swap modes.",
+      "source_hash": "69a494",
+      "status": "source"
+    },
+    "plugins.boxbox.boxbox.commands.5": {
+      "text": "Leave your session, queue or build.",
+      "source_hash": "1fde6f",
+      "status": "source"
+    },
+    "plugins.boxbox.boxbox.commands.6": {
+      "text": "List public queues.",
+      "source_hash": "1ba13a",
+      "status": "source"
+    },
+    "plugins.boxbox.boxbox.commands.7": {
+      "text": "Join a queue.",
+      "source_hash": "53151a",
+      "status": "source"
+    },
+    "plugins.boxbox.boxbox.commands.8": {
+      "text": "Leave a queue.",
+      "source_hash": "57a64a",
+      "status": "source"
+    },
+    "plugins.boxbox.boxbox.commands.9": {
+      "text": "Watch a session.",
+      "source_hash": "fc4787",
+      "status": "source"
+    },
+    "plugins.boxbox.boxbox.engineer.1": {
+      "text": "🏁 BoxBox · Race engineers and radio",
+      "source_hash": "bbe8ef",
+      "status": "source"
+    },
+    "plugins.boxbox.boxbox.engineer.2": {
+      "text": "An engineer watches a driver's race from the pit wall and talks to them over team radio.",
+      "source_hash": "c7639f",
+      "status": "source"
+    },
+    "plugins.boxbox.boxbox.engineer.3": {
+      "text": "Become the race engineer of a player who's driving in a session.",
+      "source_hash": "dff66f",
+      "status": "source"
+    },
+    "plugins.boxbox.boxbox.engineer.4": {
+      "text": "Send a team radio message to your driver or engineer.",
+      "source_hash": "34cb52",
+      "status": "source"
+    },
+    "plugins.boxbox.boxbox.engineer.5": {
+      "text": "Drivers have a **Radio** note block in their hotbar with quick replies.",
+      "source_hash": "cdffe1",
+      "status": "source"
+    },
+    "plugins.boxbox.boxbox.engineer.6": {
+      "text": "Stewards can read team radio, so keep it clean.",
+      "source_hash": "39f14c",
+      "status": "source"
+    },
+    "plugins.boxbox.boxbox.faq.1": {
+      "text": "🏁 BoxBox · FAQ",
+      "source_hash": "464406",
+      "status": "source"
+    },
+    "plugins.boxbox.boxbox.faq.2": {
+      "text": "Where did my inventory go?",
+      "source_hash": "225002",
+      "status": "source"
+    },
+    "plugins.boxbox.boxbox.faq.3": {
+      "text": "\"I can't use /home\" in a race",
+      "source_hash": "fc480d",
+      "status": "source"
+    },
+    "plugins.boxbox.boxbox.faq.4": {
+      "text": "\"That track is closed for time trials\"",
+      "source_hash": "f72c33",
+      "status": "source"
+    },
+    "plugins.boxbox.boxbox.faq.5": {
+      "text": "I disconnected mid-race",
+      "source_hash": "5c71f1",
+      "status": "source"
+    },
+    "plugins.boxbox.boxbox.faq.6": {
+      "text": "How do I restart a lap?",
+      "source_hash": "6ec263",
+      "status": "source"
+    },
+    "plugins.boxbox.boxbox.faq_closed.1": {
+      "text": "\"That track is closed for time trials\"",
+      "source_hash": "f72c33",
+      "status": "source"
+    },
+    "plugins.boxbox.boxbox.faq_closed.2": {
+      "text": "Some tracks are only for organised races. If a race is running on a track you'll see \"A race is running on that track\" instead. Watch it with `/bb spectate <session>`.",
+      "source_hash": "50bcae",
+      "status": "source"
+    },
+    "plugins.boxbox.boxbox.faq_commands.1": {
+      "text": "Commands in a session",
+      "source_hash": "222545",
+      "status": "source"
+    },
+    "plugins.boxbox.boxbox.faq_commands.2": {
+      "text": "While you're in a session, only `/bb`, `/radio` and chat commands like `/msg`, `/r` and `/me` work. Other commands ask you to leave the session first.",
+      "source_hash": "412f78",
+      "status": "source"
+    },
+    "plugins.boxbox.boxbox.faq_disconnect.1": {
+      "text": "Disconnected mid-race?",
+      "source_hash": "69270e",
+      "status": "source"
+    },
+    "plugins.boxbox.boxbox.faq_disconnect.2": {
+      "text": "Rejoin within **60 seconds** to keep your place.",
+      "source_hash": "b57f62",
+      "status": "source"
+    },
+    "plugins.boxbox.boxbox.faq_inventory.1": {
+      "text": "Where did my inventory go?",
+      "source_hash": "225002",
+      "status": "source"
+    },
+    "plugins.boxbox.boxbox.faq_inventory.2": {
+      "text": "BoxBox puts your inventory away while you're in a session and gives you a driver hotbar instead. You get everything back when you leave.",
+      "source_hash": "821649",
+      "status": "source"
+    },
+    "plugins.boxbox.boxbox.faq_restart.1": {
+      "text": "Restarting a lap",
+      "source_hash": "cfd04d",
+      "status": "source"
+    },
+    "plugins.boxbox.boxbox.faq_restart.2": {
+      "text": "In time trials, use the clock in your hotbar or press **F** (swap hands) to go back to the start of your out-lap.",
+      "source_hash": "264525",
+      "status": "source"
+    },
+    "plugins.boxbox.boxbox.modes.1": {
+      "text": "🏁 BoxBox · Race modes",
+      "source_hash": "ffa5f7",
+      "status": "source"
+    },
+    "plugins.boxbox.boxbox.modes.10": {
+      "text": "Sprint",
+      "source_hash": "fd0478",
+      "status": "source"
+    },
+    "plugins.boxbox.boxbox.modes.11": {
+      "text": "A 5-lap Grand Prix.",
+      "source_hash": "cf8bc4",
+      "status": "source"
+    },
+    "plugins.boxbox.boxbox.modes.12": {
+      "text": "Changeover",
+      "source_hash": "b29783",
+      "status": "source"
+    },
+    "plugins.boxbox.boxbox.modes.13": {
+      "text": "A Grand Prix with 2 drivers per car and an engineer.",
+      "source_hash": "9898e5",
+      "status": "source"
+    },
+    "plugins.boxbox.boxbox.modes.14": {
+      "text": "Endurance",
+      "source_hash": "98c8ab",
+      "status": "source"
+    },
+    "plugins.boxbox.boxbox.modes.15": {
+      "text": "30 minutes, 3 drivers per car, 2 mandatory pit stops.",
+      "source_hash": "694686",
+      "status": "source"
+    },
+    "plugins.boxbox.boxbox.modes.16": {
+      "text": "Elimination",
+      "source_hash": "8a7c31",
+      "status": "source"
+    },
+    "plugins.boxbox.boxbox.modes.17": {
+      "text": "Last place is knocked out every lap. No resets.",
+      "source_hash": "03eb79",
+      "status": "source"
+    },
+    "plugins.boxbox.boxbox.modes.18": {
+      "text": "Duel",
+      "source_hash": "15ea5c",
+      "status": "source"
+    },
+    "plugins.boxbox.boxbox.modes.19": {
+      "text": "Head-to-head, 2 boats, best of 3 heats.",
+      "source_hash": "72b009",
+      "status": "source"
+    },
+    "plugins.boxbox.boxbox.modes.2": {
+      "text": "Time Trial",
+      "source_hash": "c08a58",
+      "status": "source"
+    },
+    "plugins.boxbox.boxbox.modes.20": {
+      "text": "Rally Stage",
+      "source_hash": "09f247",
+      "status": "source"
+    },
+    "plugins.boxbox.boxbox.modes.21": {
+      "text": "Staggered starts 15 seconds apart. No collisions.",
+      "source_hash": "52f736",
+      "status": "source"
+    },
+    "plugins.boxbox.boxbox.modes.3": {
+      "text": "Solo laps against the clock and ghosts. No collisions.",
+      "source_hash": "ed0f4b",
+      "status": "source"
+    },
+    "plugins.boxbox.boxbox.modes.4": {
+      "text": "Free Practice",
+      "source_hash": "30e7a9",
+      "status": "source"
+    },
+    "plugins.boxbox.boxbox.modes.5": {
+      "text": "15 minutes, starting from the pit lane.",
+      "source_hash": "eb3db1",
+      "status": "source"
+    },
+    "plugins.boxbox.boxbox.modes.6": {
+      "text": "Qualifying",
+      "source_hash": "fdc516",
+      "status": "source"
+    },
+    "plugins.boxbox.boxbox.modes.7": {
+      "text": "Set a lap to decide the grid.",
+      "source_hash": "b88b5d",
+      "status": "source"
+    },
+    "plugins.boxbox.boxbox.modes.8": {
+      "text": "Grand Prix",
+      "source_hash": "731d9b",
+      "status": "source"
+    },
+    "plugins.boxbox.boxbox.modes.9": {
+      "text": "10 laps, standing start, grid from qualifying.",
+      "source_hash": "09fb26",
+      "status": "source"
+    },
+    "plugins.boxbox.boxbox.overview.1": {
+      "text": "🏁 BoxBox",
+      "source_hash": "7e2175",
+      "status": "source"
+    },
+    "plugins.boxbox.boxbox.overview.10": {
+      "text": "Race engineers and radio",
+      "source_hash": "453b91",
+      "status": "source"
+    },
+    "plugins.boxbox.boxbox.overview.11": {
+      "text": "Teams",
+      "source_hash": "1e1a1c",
+      "status": "source"
+    },
+    "plugins.boxbox.boxbox.overview.12": {
+      "text": "Your driver profile",
+      "source_hash": "8dd806",
+      "status": "source"
+    },
+    "plugins.boxbox.boxbox.overview.13": {
+      "text": "Rules and penalties",
+      "source_hash": "1b5361",
+      "status": "source"
+    },
+    "plugins.boxbox.boxbox.overview.14": {
+      "text": "Replays and leaderboards",
+      "source_hash": "c2138c",
+      "status": "source"
+    },
+    "plugins.boxbox.boxbox.overview.15": {
+      "text": "FAQ",
+      "source_hash": "dbc468",
+      "status": "source"
+    },
+    "plugins.boxbox.boxbox.overview.16": {
+      "text": "Staff commands",
+      "source_hash": "f2ec52",
+      "status": "source"
+    },
+    "plugins.boxbox.boxbox.overview.2": {
+      "text": "Ice boat racing: time trials, races with qualifying and pit stops, race engineers, stewards, replays and leaderboards.",
+      "source_hash": "b6e5ca",
+      "status": "source"
+    },
+    "plugins.boxbox.boxbox.overview.3": {
+      "text": "Quickest start",
+      "source_hash": "704415",
+      "status": "source"
+    },
+    "plugins.boxbox.boxbox.overview.4": {
+      "text": "Stand near a track and run `/bb tt` for a time trial.",
+      "source_hash": "e0aa89",
+      "status": "source"
+    },
+    "plugins.boxbox.boxbox.overview.5": {
+      "text": "Help in-game",
+      "source_hash": "fcff6b",
+      "status": "source"
+    },
+    "plugins.boxbox.boxbox.overview.6": {
+      "text": "`/bb help`",
+      "source_hash": "79f09f",
+      "status": "source"
+    },
+    "plugins.boxbox.boxbox.overview.7": {
+      "text": "Getting started",
+      "source_hash": "831d0f",
+      "status": "source"
+    },
+    "plugins.boxbox.boxbox.overview.8": {
+      "text": "Racing commands",
+      "source_hash": "76965f",
+      "status": "source"
+    },
+    "plugins.boxbox.boxbox.overview.9": {
+      "text": "Race modes",
+      "source_hash": "806691",
+      "status": "source"
+    },
+    "plugins.boxbox.boxbox.profile.1": {
+      "text": "🏁 BoxBox · Your driver profile",
+      "source_hash": "6d50bc",
+      "status": "source"
+    },
+    "plugins.boxbox.boxbox.profile.2": {
+      "text": "Races, wins, podiums, poles, fastest laps and rating.",
+      "source_hash": "bbea02",
+      "status": "source"
+    },
+    "plugins.boxbox.boxbox.profile.3": {
+      "text": "Your 3-letter timing code.",
+      "source_hash": "22af39",
+      "status": "source"
+    },
+    "plugins.boxbox.boxbox.profile.4": {
+      "text": "Your race number.",
+      "source_hash": "3502a4",
+      "status": "source"
+    },
+    "plugins.boxbox.boxbox.profile.5": {
+      "text": "Your colour on the timing screens.",
+      "source_hash": "02918d",
+      "status": "source"
+    },
+    "plugins.boxbox.boxbox.profile.6": {
+      "text": "Your country code.",
+      "source_hash": "11984f",
+      "status": "source"
+    },
+    "plugins.boxbox.boxbox.replays.1": {
+      "text": "🏁 BoxBox · Replays and leaderboards",
+      "source_hash": "d295cc",
+      "status": "source"
+    },
+    "plugins.boxbox.boxbox.replays.2": {
+      "text": "A track's fastest laps.",
+      "source_hash": "30fe65",
+      "status": "source"
+    },
+    "plugins.boxbox.boxbox.replays.3": {
+      "text": "The latest saved replays. Click one to watch.",
+      "source_hash": "eb6d32",
+      "status": "source"
+    },
+    "plugins.boxbox.boxbox.replays.4": {
+      "text": "Watch a replay.",
+      "source_hash": "b34e6b",
+      "status": "source"
+    },
+    "plugins.boxbox.boxbox.replays.5": {
+      "text": "Stop watching.",
+      "source_hash": "d727c9",
+      "status": "source"
+    },
+    "plugins.boxbox.boxbox.replays.6": {
+      "text": "Replays are kept for 30 days. The top 100 time-trial laps on each track are kept for ghosts.",
+      "source_hash": "802ed9",
+      "status": "source"
+    },
+    "plugins.boxbox.boxbox.replays.7": {
+      "text": "In a time trial, the phantom membrane in your hotbar picks which ghosts you race.",
+      "source_hash": "ded8ab",
+      "status": "source"
+    },
+    "plugins.boxbox.boxbox.rules.1": {
+      "text": "🏁 BoxBox · Rules and penalties",
+      "source_hash": "24e969",
+      "status": "source"
+    },
+    "plugins.boxbox.boxbox.rules.10": {
+      "text": "Yellow flags",
+      "source_hash": "521fb8",
+      "status": "source"
+    },
+    "plugins.boxbox.boxbox.rules.11": {
+      "text": "Not slowing under yellow: **5 seconds**.",
+      "source_hash": "da997f",
+      "status": "source"
+    },
+    "plugins.boxbox.boxbox.rules.12": {
+      "text": "Pit lane speeding",
+      "source_hash": "81a1dc",
+      "status": "source"
+    },
+    "plugins.boxbox.boxbox.rules.13": {
+      "text": "Warning, then 5 seconds, then a drive-through.",
+      "source_hash": "07f099",
+      "status": "source"
+    },
+    "plugins.boxbox.boxbox.rules.14": {
+      "text": "Resets",
+      "source_hash": "7816b9",
+      "status": "source"
+    },
+    "plugins.boxbox.boxbox.rules.15": {
+      "text": "The feather resets you to the track. It's free in practice and time trials, and a **5 second** penalty in other sessions. Elimination has no resets.",
+      "source_hash": "81dd91",
+      "status": "source"
+    },
+    "plugins.boxbox.boxbox.rules.16": {
+      "text": "Wrong way",
+      "source_hash": "684b08",
+      "status": "source"
+    },
+    "plugins.boxbox.boxbox.rules.17": {
+      "text": "Warning.",
+      "source_hash": "fd4209",
+      "status": "source"
+    },
+    "plugins.boxbox.boxbox.rules.18": {
+      "text": "Unserved drive-throughs and stop-go penalties lead to disqualification.",
+      "source_hash": "fe61ce",
+      "status": "source"
+    },
+    "plugins.boxbox.boxbox.rules.19": {
+      "text": "Report an incident in your session to the stewards.",
+      "source_hash": "5fb82f",
+      "status": "source"
+    },
+    "plugins.boxbox.boxbox.rules.2": {
+      "text": "Track limits",
+      "source_hash": "7dad97",
+      "status": "source"
+    },
+    "plugins.boxbox.boxbox.rules.20": {
+      "text": "Appeal a steward decision.",
+      "source_hash": "7490fb",
+      "status": "source"
+    },
+    "plugins.boxbox.boxbox.rules.3": {
+      "text": "Warnings for the first 2, a black-and-white flag on the 3rd, then **5 seconds** each time. Gaining time off track means giving it back.",
+      "source_hash": "7a32b7",
+      "status": "source"
+    },
+    "plugins.boxbox.boxbox.rules.4": {
+      "text": "Collisions",
+      "source_hash": "38a015",
+      "status": "source"
+    },
+    "plugins.boxbox.boxbox.rules.5": {
+      "text": "Hitting someone from behind and costing them a place, or rejoining unsafely: **5 seconds**. Side contact: warning.",
+      "source_hash": "d5b6f5",
+      "status": "source"
+    },
+    "plugins.boxbox.boxbox.rules.6": {
+      "text": "Jump start",
+      "source_hash": "709e1a",
+      "status": "source"
+    },
+    "plugins.boxbox.boxbox.rules.7": {
+      "text": "**5 seconds**.",
+      "source_hash": "0e4d81",
+      "status": "source"
+    },
+    "plugins.boxbox.boxbox.rules.8": {
+      "text": "Ignoring blue flags",
+      "source_hash": "224d3d",
+      "status": "source"
+    },
+    "plugins.boxbox.boxbox.rules.9": {
+      "text": "**5 seconds**.",
+      "source_hash": "0e4d81",
+      "status": "source"
+    },
+    "plugins.boxbox.boxbox.staff.1": {
+      "text": "🏁 BoxBox · Staff",
+      "source_hash": "cdbe88",
+      "status": "source"
+    },
+    "plugins.boxbox.boxbox.staff.10": {
+      "text": "Events and championships.",
+      "source_hash": "054534",
+      "status": "source"
+    },
+    "plugins.boxbox.boxbox.staff.11": {
+      "text": "Create a team.",
+      "source_hash": "d9f082",
+      "status": "source"
+    },
+    "plugins.boxbox.boxbox.staff.12": {
+      "text": "Admin tools.",
+      "source_hash": "f98934",
+      "status": "source"
+    },
+    "plugins.boxbox.boxbox.staff.2": {
+      "text": "Set up a session and announce it.",
+      "source_hash": "962bd9",
+      "status": "source"
+    },
+    "plugins.boxbox.boxbox.staff.3": {
+      "text": "Run a session.",
+      "source_hash": "6d12e4",
+      "status": "source"
+    },
+    "plugins.boxbox.boxbox.staff.4": {
+      "text": "Make and manage tracks.",
+      "source_hash": "0d5c95",
+      "status": "source"
+    },
+    "plugins.boxbox.boxbox.staff.5": {
+      "text": "Track builder tools.",
+      "source_hash": "eb3a05",
+      "status": "source"
+    },
+    "plugins.boxbox.boxbox.staff.6": {
+      "text": "Steward a session.",
+      "source_hash": "1ec2dc",
+      "status": "source"
+    },
+    "plugins.boxbox.boxbox.staff.7": {
+      "text": "Review appeals.",
+      "source_hash": "54508a",
+      "status": "source"
+    },
+    "plugins.boxbox.boxbox.staff.8": {
+      "text": "Race control.",
+      "source_hash": "53a615",
+      "status": "source"
+    },
+    "plugins.boxbox.boxbox.staff.9": {
+      "text": "Show flags.",
+      "source_hash": "d31c57",
+      "status": "source"
+    },
+    "plugins.boxbox.boxbox.start.1": {
+      "text": "🏁 BoxBox · Getting started",
+      "source_hash": "3486c4",
+      "status": "source"
+    },
+    "plugins.boxbox.boxbox.start.10": {
+      "text": "Join a race someone has set up with `/bb sessions`, then click **[join]**.",
+      "source_hash": "d08d77",
+      "status": "source"
+    },
+    "plugins.boxbox.boxbox.start.2": {
+      "text": "1. Find a track",
+      "source_hash": "4ff05c",
+      "status": "source"
+    },
+    "plugins.boxbox.boxbox.start.3": {
+      "text": "`/bb track list` lists every track. Click **[tt]** next to one, or stand within 64 blocks of it.",
+      "source_hash": "517e34",
+      "status": "source"
+    },
+    "plugins.boxbox.boxbox.start.4": {
+      "text": "2. Start a time trial",
+      "source_hash": "b438d2",
+      "status": "source"
+    },
+    "plugins.boxbox.boxbox.start.5": {
+      "text": "`/bb tt` uses the nearest track. `/bb tt <track>` picks one.",
+      "source_hash": "ed17cf",
+      "status": "source"
+    },
+    "plugins.boxbox.boxbox.start.6": {
+      "text": "3. Drive",
+      "source_hash": "226ca4",
+      "status": "source"
+    },
+    "plugins.boxbox.boxbox.start.7": {
+      "text": "You get a boat and a driver hotbar. Cross the start line to start your lap.",
+      "source_hash": "38f9d5",
+      "status": "source"
+    },
+    "plugins.boxbox.boxbox.start.8": {
+      "text": "4. Leave",
+      "source_hash": "0dacb9",
+      "status": "source"
+    },
+    "plugins.boxbox.boxbox.start.9": {
+      "text": "`/bb leave` or the red dye in slot 9. Your inventory comes back and you return to where you were.",
+      "source_hash": "d15466",
+      "status": "source"
+    },
+    "plugins.boxbox.boxbox.teams.1": {
+      "text": "🏁 BoxBox · Teams",
+      "source_hash": "e51d1a",
+      "status": "source"
+    },
+    "plugins.boxbox.boxbox.teams.2": {
+      "text": "Show your team.",
+      "source_hash": "f1afec",
+      "status": "source"
+    },
+    "plugins.boxbox.boxbox.teams.3": {
+      "text": "List every team.",
+      "source_hash": "559718",
+      "status": "source"
+    },
+    "plugins.boxbox.boxbox.teams.4": {
+      "text": "Accept a team invite. You join as a driver unless you give another role.",
+      "source_hash": "0a8d56",
+      "status": "source"
+    },
+    "plugins.boxbox.boxbox.teams.5": {
+      "text": "Leave your team.",
+      "source_hash": "62e345",
+      "status": "source"
+    },
+    "plugins.boxbox.boxbox.teams.6": {
+      "text": "Team principals",
+      "source_hash": "47bd65",
+      "status": "source"
+    },
+    "plugins.boxbox.boxbox.teams.7": {
+      "text": "The player who created a team can `invite <player>`, `kick <player>`, set `colour <#hex> [#hex]` and `livery <boat wood>`, and `disband` it.",
+      "source_hash": "1c2e2a",
+      "status": "source"
+    },
+    "plugins.boxbox.boxbox.teams.8": {
+      "text": "Creating a new team (`/bb team create <id> <name>`) is limited to admins.",
+      "source_hash": "09ebf3",
+      "status": "source"
+    },
+    "plugins.chatdesign.chatdesign.faq_locked.1": {
+      "text": "Locked or muted?",
+      "source_hash": "9b2afc",
+      "status": "source"
+    },
+    "plugins.chatdesign.chatdesign.faq_locked.2": {
+      "text": "**\"Chat is currently locked!\"** means a staff member has paused chat for everyone. Wait for them to unlock it.",
+      "source_hash": "9a34e7",
+      "status": "source"
+    },
+    "plugins.chatdesign.chatdesign.faq_locked.3": {
+      "text": "**\"You are muted!\"** means a staff member has muted you. Ask them about it on Discord.",
+      "source_hash": "0b11c0",
+      "status": "source"
+    },
+    "plugins.chatdesign.chatdesign.faq_nick.1": {
+      "text": "Nicknames",
+      "source_hash": "3a5b6a",
+      "status": "source"
+    },
+    "plugins.chatdesign.chatdesign.faq_nick.2": {
+      "text": "Not at the moment: nicknames are turned off on this server, so `/nick` replies \"Invalid nickname!\" whatever you type.",
+      "source_hash": "8f5f17",
+      "status": "source"
+    },
+    "plugins.chatdesign.chatdesign.faq_nick.3": {
+      "text": "You can still show your pronouns next to your name with `/pronouns set`.",
+      "source_hash": "c39cab",
+      "status": "source"
+    },
+    "plugins.chatdesign.chatdesign.overview.1": {
+      "text": "💬 ChatDesign",
+      "source_hash": "d4460d",
+      "status": "source"
+    },
+    "plugins.chatdesign.chatdesign.overview.2": {
+      "text": "Formats the in-game chat: your pronouns, your rank and your name in front of every message.",
+      "source_hash": "6b1c81",
+      "status": "source"
+    },
+    "plugins.chatdesign.chatdesign.overview.3": {
+      "text": "Your messages look like",
+      "source_hash": "a5226c",
+      "status": "source"
+    },
+    "plugins.chatdesign.chatdesign.overview.4": {
+      "text": "`<[they/them] Steve> hello!`",
+      "source_hash": "f3adfc",
+      "status": "source"
+    },
+    "plugins.chatdesign.chatdesign.overview.5": {
+      "text": "Pronouns come from the Pronouns plugin. Set them with `/pronouns set`.",
+      "source_hash": "01d3c1",
+      "status": "source"
+    },
+    "plugins.chatdesign.chatdesign.overview.6": {
+      "text": "Can I change my nickname?",
+      "source_hash": "c7de04",
+      "status": "source"
+    },
+    "plugins.chatdesign.chatdesign.overview.7": {
+      "text": "\"Chat is currently locked!\"",
+      "source_hash": "1e160b",
+      "status": "source"
+    },
+    "plugins.chatdesign.chatdesign.overview.8": {
+      "text": "Staff commands",
+      "source_hash": "f2ec52",
+      "status": "source"
+    },
+    "plugins.chatdesign.chatdesign.staff.1": {
+      "text": "💬 ChatDesign · Staff",
+      "source_hash": "b835ec",
+      "status": "source"
+    },
+    "plugins.chatdesign.chatdesign.staff.2": {
+      "text": "Stop a player from chatting.",
+      "source_hash": "373cfd",
+      "status": "source"
+    },
+    "plugins.chatdesign.chatdesign.staff.3": {
+      "text": "Let them chat again.",
+      "source_hash": "e4b1ed",
+      "status": "source"
+    },
+    "plugins.chatdesign.chatdesign.staff.4": {
+      "text": "Lock chat for everyone without the bypass.",
+      "source_hash": "689ced",
+      "status": "source"
+    },
+    "plugins.chatdesign.chatdesign.staff.5": {
+      "text": "Unlock chat.",
+      "source_hash": "9483e2",
+      "status": "source"
+    },
+    "plugins.gsit.gsit.commands.1": {
+      "text": "🪑 GSit · Commands",
+      "source_hash": "8ddc32",
+      "status": "source"
+    },
+    "plugins.gsit.gsit.commands.2": {
+      "text": "Sit down where you are.",
+      "source_hash": "eb4066",
+      "status": "source"
+    },
+    "plugins.gsit.gsit.commands.3": {
+      "text": "Lay down on your back.",
+      "source_hash": "77a6ef",
+      "status": "source"
+    },
+    "plugins.gsit.gsit.commands.4": {
+      "text": "Lay on your front.",
+      "source_hash": "ae1090",
+      "status": "source"
+    },
+    "plugins.gsit.gsit.commands.5": {
+      "text": "Lay down with your legs up.",
+      "source_hash": "1d14ae",
+      "status": "source"
+    },
+    "plugins.gsit.gsit.commands.6": {
+      "text": "Spin around on the spot.",
+      "source_hash": "edd6f9",
+      "status": "source"
+    },
+    "plugins.gsit.gsit.commands.7": {
+      "text": "Start or stop crawling.",
+      "source_hash": "8c1de3",
+      "status": "source"
+    },
+    "plugins.gsit.gsit.commands.8": {
+      "text": "While you're laying down you don't count towards sleeping, so everyone else can still skip the night, and your phantom timer resets.",
+      "source_hash": "cb801c",
+      "status": "source"
+    },
+    "plugins.gsit.gsit.crawling.1": {
+      "text": "🪑 GSit · Crawling",
+      "source_hash": "7ac69f",
+      "status": "source"
+    },
+    "plugins.gsit.gsit.crawling.2": {
+      "text": "Use `/crawl`, or **sneak** in front of a 1-block-high gap to crawl into it.",
+      "source_hash": "ca3590",
+      "status": "source"
+    },
+    "plugins.gsit.gsit.crawling.3": {
+      "text": "Sneak again, or run `/crawl`, to stand up.",
+      "source_hash": "881142",
+      "status": "source"
+    },
+    "plugins.gsit.gsit.crawling.4": {
+      "text": "Turn sneak-to-crawl off or on for yourself.",
+      "source_hash": "4f42fb",
+      "status": "source"
+    },
+    "plugins.gsit.gsit.faq_cant.1": {
+      "text": "\"You can't sit here!\"",
+      "source_hash": "abbffc",
+      "status": "source"
+    },
+    "plugins.gsit.gsit.faq_cant.2": {
+      "text": "Some things to check:",
+      "source_hash": "f786e0",
+      "status": "source"
+    },
+    "plugins.gsit.gsit.faq_cant.3": {
+      "text": "• Your hand has to be empty.\n• Slabs have to be bottom slabs, and stairs the right way up.\n• Someone else might already be sitting there.\n• The spot has to be safe to sit in.",
+      "source_hash": "4f5f5c",
+      "status": "source"
+    },
+    "plugins.gsit.gsit.faq_cant.4": {
+      "text": "Some commands, like `/skin`, are blocked while you're sitting. Get up first.",
+      "source_hash": "aadb45",
+      "status": "source"
+    },
+    "plugins.gsit.gsit.overview.1": {
+      "text": "🪑 GSit",
+      "source_hash": "159e38",
+      "status": "source"
+    },
+    "plugins.gsit.gsit.overview.10": {
+      "text": "Turning click-sitting off",
+      "source_hash": "77b5b6",
+      "status": "source"
+    },
+    "plugins.gsit.gsit.overview.11": {
+      "text": "\"You can't sit here!\"",
+      "source_hash": "abbffc",
+      "status": "source"
+    },
+    "plugins.gsit.gsit.overview.2": {
+      "text": "Sit on stairs, slabs and carpets, sit on other players, lay down, crawl and pose.",
+      "source_hash": "a13b66",
+      "status": "source"
+    },
+    "plugins.gsit.gsit.overview.3": {
+      "text": "Get up",
+      "source_hash": "08326f",
+      "status": "source"
+    },
+    "plugins.gsit.gsit.overview.4": {
+      "text": "**Sneak** to get up from anything.",
+      "source_hash": "b48f50",
+      "status": "source"
+    },
+    "plugins.gsit.gsit.overview.5": {
+      "text": "Sit by clicking",
+      "source_hash": "48d318",
+      "status": "source"
+    },
+    "plugins.gsit.gsit.overview.6": {
+      "text": "Right-click a stair, slab, carpet or snow layer **with an empty hand**.",
+      "source_hash": "2bd61e",
+      "status": "source"
+    },
+    "plugins.gsit.gsit.overview.7": {
+      "text": "Commands",
+      "source_hash": "b269dc",
+      "status": "source"
+    },
+    "plugins.gsit.gsit.overview.8": {
+      "text": "Sitting on players",
+      "source_hash": "6e5147",
+      "status": "source"
+    },
+    "plugins.gsit.gsit.overview.9": {
+      "text": "Crawling",
+      "source_hash": "808332",
+      "status": "source"
+    },
+    "plugins.gsit.gsit.playersit.1": {
+      "text": "🪑 GSit · Sitting on players",
+      "source_hash": "cac6c3",
+      "status": "source"
+    },
+    "plugins.gsit.gsit.playersit.2": {
+      "text": "Right-click another player **with an empty hand** to sit on their head. People can stack up on top of each other.",
+      "source_hash": "6fa268",
+      "status": "source"
+    },
+    "plugins.gsit.gsit.playersit.3": {
+      "text": "If someone is sitting on you, **sneak** to throw them off.",
+      "source_hash": "1d065b",
+      "status": "source"
+    },
+    "plugins.gsit.gsit.playersit.4": {
+      "text": "Stop people sitting on you, and stop yourself sitting on people by clicking. Run it again to turn it back on.",
+      "source_hash": "442d6d",
+      "status": "source"
+    },
+    "plugins.gsit.gsit.toggles.1": {
+      "text": "🪑 GSit · Turning click-sitting off",
+      "source_hash": "5d9853",
+      "status": "source"
+    },
+    "plugins.gsit.gsit.toggles.2": {
+      "text": "Stop right-clicking stairs, slabs and carpets from sitting you down. Run it again to turn it back on.",
+      "source_hash": "797a6b",
+      "status": "source"
+    },
+    "plugins.gsit.gsit.toggles.3": {
+      "text": "The same for sitting on players.",
+      "source_hash": "bcd989",
+      "status": "source"
+    },
+    "plugins.gsit.gsit.toggles.4": {
+      "text": "The same for sneak-to-crawl.",
+      "source_hash": "2e7ff6",
+      "status": "source"
+    },
+    "plugins.gsit.gsit.toggles.5": {
+      "text": "`/sit toggle off` and `/sit toggle on` set it directly instead of flipping it.",
+      "source_hash": "a24797",
+      "status": "source"
+    },
+    "plugins.pentara.pentara.faq_doors.1": {
+      "text": "Double door not working?",
+      "source_hash": "e6f170",
+      "status": "source"
+    },
+    "plugins.pentara.pentara.faq_doors.2": {
+      "text": "Both doors have to be:\n• the same kind of door,\n• facing the same way,\n• hinged on opposite sides, so they meet in the middle,\n• both open or both closed to start with.",
+      "source_hash": "1e062e",
+      "status": "source"
+    },
+    "plugins.pentara.pentara.faq_doors.3": {
+      "text": "Iron doors still need redstone. Clicking them does nothing, as normal.",
+      "source_hash": "a3211a",
+      "status": "source"
+    },
+    "plugins.pentara.pentara.overview.1": {
+      "text": "🏰 PentaraPlugin",
+      "source_hash": "76ca9c",
+      "status": "source"
+    },
+    "plugins.pentara.pentara.overview.2": {
+      "text": "PentaraSMP's own plugin. Most of it works behind the scenes. The part you'll notice is double doors.",
+      "source_hash": "f66d46",
+      "status": "source"
+    },
+    "plugins.pentara.pentara.overview.3": {
+      "text": "🚪 Double doors",
+      "source_hash": "e9d47a",
+      "status": "source"
+    },
+    "plugins.pentara.pentara.overview.4": {
+      "text": "Open or close one door of a double door and the other one follows.",
+      "source_hash": "4ed436",
+      "status": "source"
+    },
+    "plugins.pentara.pentara.overview.5": {
+      "text": "**Sneak** while you right-click to open just one side.",
+      "source_hash": "785c48",
+      "status": "source"
+    },
+    "plugins.pentara.pentara.overview.6": {
+      "text": "My double door doesn't open together",
+      "source_hash": "75eb55",
+      "status": "source"
+    },
+    "plugins.pentara.pentara.overview.7": {
+      "text": "Staff: event dimensions",
+      "source_hash": "749669",
+      "status": "source"
+    },
+    "plugins.pentara.pentara.staff.1": {
+      "text": "🏰 PentaraPlugin · Event dimensions",
+      "source_hash": "6692c8",
+      "status": "source"
+    },
+    "plugins.pentara.pentara.staff.2": {
+      "text": "Empty void worlds for events.",
+      "source_hash": "0de3d2",
+      "status": "source"
+    },
+    "plugins.pentara.pentara.staff.3": {
+      "text": "Create an event world. IDs are lowercase letters, numbers and `_`, up to 32 characters.",
+      "source_hash": "a146e3",
+      "status": "source"
+    },
+    "plugins.pentara.pentara.staff.4": {
+      "text": "Delete an event world. Anyone inside is sent to the main world spawn.",
+      "source_hash": "4a9b89",
+      "status": "source"
+    },
+    "plugins.pentara.pentara.staff.5": {
+      "text": "List the event worlds.",
+      "source_hash": "e02617",
+      "status": "source"
+    },
+    "plugins.pentara.pentara.staff.6": {
+      "text": "Only owners have this permission.",
+      "source_hash": "ff6bc1",
+      "status": "source"
+    },
+    "plugins.pronouns.pronouns.allowed.1": {
+      "text": "🏳️‍🌈 Pronouns · What's allowed",
+      "source_hash": "9a1136",
+      "status": "source"
+    },
+    "plugins.pronouns.pronouns.allowed.2": {
+      "text": "Pronouns are checked against a list. They have to contain `any`, `ask`, `he`, `him`, `she`, `her`, `they` or `them`, or be written as `word/word`, such as `xe/xem` or `fae/faer`.",
+      "source_hash": "3de74f",
+      "status": "source"
+    },
+    "plugins.pronouns.pronouns.allowed.3": {
+      "text": "They can be at most 20 characters long.",
+      "source_hash": "aaa584",
+      "status": "source"
+    },
+    "plugins.pronouns.pronouns.allowed.4": {
+      "text": "If you get \"Those pronouns are not allowed\", try writing them as `word/word`. If they still don't work, ask a staff member.",
+      "source_hash": "20dcef",
+      "status": "source"
+    },
+    "plugins.pronouns.pronouns.commands.1": {
+      "text": "🏳️‍🌈 Pronouns · Commands",
+      "source_hash": "7bd75e",
+      "status": "source"
+    },
+    "plugins.pronouns.pronouns.commands.2": {
+      "text": "Set your pronouns in one colour, for example `/pronouns set aqua they/them`.",
+      "source_hash": "4d3b01",
+      "status": "source"
+    },
+    "plugins.pronouns.pronouns.commands.3": {
+      "text": "Set your pronouns in a gradient. See **Gradients**.",
+      "source_hash": "bc8029",
+      "status": "source"
+    },
+    "plugins.pronouns.pronouns.commands.4": {
+      "text": "Remove your pronouns.",
+      "source_hash": "28302d",
+      "status": "source"
+    },
+    "plugins.pronouns.pronouns.commands.5": {
+      "text": "Colours",
+      "source_hash": "88f202",
+      "status": "source"
+    },
+    "plugins.pronouns.pronouns.commands.6": {
+      "text": "`black`, `dark_blue`, `dark_green`, `dark_aqua`, `dark_red`, `dark_purple`, `gold`, `gray`, `dark_gray`, `blue`, `green`, `aqua`, `red`, `light_purple`, `yellow`, `white`",
+      "source_hash": "b78b5c",
+      "status": "source"
+    },
+    "plugins.pronouns.pronouns.commands.7": {
+      "text": "A colour name it doesn't recognise turns into gray.",
+      "source_hash": "5ebeac",
+      "status": "source"
+    },
+    "plugins.pronouns.pronouns.gradients.1": {
+      "text": "🏳️‍🌈 Pronouns · Gradients",
+      "source_hash": "67885f",
+      "status": "source"
+    },
+    "plugins.pronouns.pronouns.gradients.2": {
+      "text": "Use a preset, for example `/pronouns set gradient transgender she/her`.",
+      "source_hash": "42db46",
+      "status": "source"
+    },
+    "plugins.pronouns.pronouns.gradients.3": {
+      "text": "Use your own colours: 2 to 7 hex codes or colour names, for example `/pronouns set gradient #ff0000 #0000ff he/him`.",
+      "source_hash": "08c34a",
+      "status": "source"
+    },
+    "plugins.pronouns.pronouns.gradients.4": {
+      "text": "Presets",
+      "source_hash": "954f93",
+      "status": "source"
+    },
+    "plugins.pronouns.pronouns.gradients.5": {
+      "text": "`progress`, `transgender`, `bisexual`, `pansexual`, `lesbian`, `asexual`, `nonbinary`, `genderqueer`, `genderfluid`, `agender`, `aromantic`, `polysexual`, `intersex`, `queer`, `demisexual`, `demiromantic`, `omnisexual`, `polyamorous`, `neutrois`, `bigender`, `wlw`, `mlm`",
+      "source_hash": "ffba50",
+      "status": "source"
+    },
+    "plugins.pronouns.pronouns.overview.1": {
+      "text": "🏳️‍🌈 Pronouns",
+      "source_hash": "759364",
+      "status": "source"
+    },
+    "plugins.pronouns.pronouns.overview.10": {
+      "text": "Staff commands",
+      "source_hash": "f2ec52",
+      "status": "source"
+    },
+    "plugins.pronouns.pronouns.overview.2": {
+      "text": "Show your pronouns next to your name in chat and the tab list, in a colour or a gradient.",
+      "source_hash": "5ac8b1",
+      "status": "source"
+    },
+    "plugins.pronouns.pronouns.overview.3": {
+      "text": "Max length",
+      "source_hash": "49be2a",
+      "status": "source"
+    },
+    "plugins.pronouns.pronouns.overview.4": {
+      "text": "**20** characters",
+      "source_hash": "e59304",
+      "status": "source"
+    },
+    "plugins.pronouns.pronouns.overview.5": {
+      "text": "Gradient colours",
+      "source_hash": "973385",
+      "status": "source"
+    },
+    "plugins.pronouns.pronouns.overview.6": {
+      "text": "Up to **7**",
+      "source_hash": "9fcf2a",
+      "status": "source"
+    },
+    "plugins.pronouns.pronouns.overview.7": {
+      "text": "Commands",
+      "source_hash": "b269dc",
+      "status": "source"
+    },
+    "plugins.pronouns.pronouns.overview.8": {
+      "text": "Gradients",
+      "source_hash": "ab6461",
+      "status": "source"
+    },
+    "plugins.pronouns.pronouns.overview.9": {
+      "text": "What's allowed",
+      "source_hash": "64944e",
+      "status": "source"
+    },
+    "plugins.pronouns.pronouns.staff.1": {
+      "text": "🏳️‍🌈 Pronouns · Staff",
+      "source_hash": "2b41d0",
+      "status": "source"
+    },
+    "plugins.pronouns.pronouns.staff.2": {
+      "text": "Remove an online player's pronouns. Needs server operator.",
+      "source_hash": "2792dc",
+      "status": "source"
+    },
+    "plugins.pronouns.pronouns.staff.3": {
+      "text": "Admins skip the pronoun filter and the 7-colour gradient limit.",
+      "source_hash": "90cf1f",
+      "status": "source"
+    },
+    "plugins.skinsrestorer.skinsrestorer.commands.1": {
+      "text": "👕 SkinsRestorer · Commands",
+      "source_hash": "691833",
+      "status": "source"
+    },
+    "plugins.skinsrestorer.skinsrestorer.commands.10": {
+      "text": "Get a link to edit your current skin online.",
+      "source_hash": "1f9071",
+      "status": "source"
+    },
+    "plugins.skinsrestorer.skinsrestorer.commands.2": {
+      "text": "Use that player's skin.",
+      "source_hash": "d2738d",
+      "status": "source"
+    },
+    "plugins.skinsrestorer.skinsrestorer.commands.3": {
+      "text": "Use a skin from an image link.",
+      "source_hash": "fbcd45",
+      "status": "source"
+    },
+    "plugins.skinsrestorer.skinsrestorer.commands.4": {
+      "text": "Open the skin menu and pick one.",
+      "source_hash": "a94eea",
+      "status": "source"
+    },
+    "plugins.skinsrestorer.skinsrestorer.commands.5": {
+      "text": "Get a random skin.",
+      "source_hash": "dbe0a4",
+      "status": "source"
+    },
+    "plugins.skinsrestorer.skinsrestorer.commands.6": {
+      "text": "Get a link to skins with a tag, such as `knight`.",
+      "source_hash": "cc1290",
+      "status": "source"
+    },
+    "plugins.skinsrestorer.skinsrestorer.commands.7": {
+      "text": "Go back to your previous skin.",
+      "source_hash": "da41d0",
+      "status": "source"
+    },
+    "plugins.skinsrestorer.skinsrestorer.commands.8": {
+      "text": "Remove your custom skin and go back to your own.",
+      "source_hash": "2d1923",
+      "status": "source"
+    },
+    "plugins.skinsrestorer.skinsrestorer.commands.9": {
+      "text": "Reload your skin, for example after changing it on minecraft.net.",
+      "source_hash": "654e8f",
+      "status": "source"
+    },
+    "plugins.skinsrestorer.skinsrestorer.faq.1": {
+      "text": "My skin didn't change",
+      "source_hash": "b35c49",
+      "status": "source"
+    },
+    "plugins.skinsrestorer.skinsrestorer.faq.2": {
+      "text": "• **\"You can change your skin again in…\"**: wait for the 30 second cooldown.\n• **Sitting down?** `/skin` doesn't work while you're sitting or laying. Sneak to get up first.\n• **Wrong arms?** Use `/skin url <link> slim` or `classic`.\n• **Still your old skin?** Try `/skin update`.",
+      "source_hash": "4e50ff",
+      "status": "source"
+    },
+    "plugins.skinsrestorer.skinsrestorer.favourites.1": {
+      "text": "👕 SkinsRestorer · Favourites and history",
+      "source_hash": "1e46ca",
+      "status": "source"
+    },
+    "plugins.skinsrestorer.skinsrestorer.favourites.2": {
+      "text": "Save the skin you're wearing to your favourites.",
+      "source_hash": "6d6c8d",
+      "status": "source"
+    },
+    "plugins.skinsrestorer.skinsrestorer.favourites.3": {
+      "text": "List your favourite skins.",
+      "source_hash": "e24f46",
+      "status": "source"
+    },
+    "plugins.skinsrestorer.skinsrestorer.favourites.4": {
+      "text": "List skins you've worn before.",
+      "source_hash": "811c4a",
+      "status": "source"
+    },
+    "plugins.skinsrestorer.skinsrestorer.favourites.5": {
+      "text": "Go back to your previous skin.",
+      "source_hash": "da41d0",
+      "status": "source"
+    },
+    "plugins.skinsrestorer.skinsrestorer.overview.1": {
+      "text": "👕 SkinsRestorer",
+      "source_hash": "fc5abd",
+      "status": "source"
+    },
+    "plugins.skinsrestorer.skinsrestorer.overview.10": {
+      "text": "My skin didn't change",
+      "source_hash": "b35c49",
+      "status": "source"
+    },
+    "plugins.skinsrestorer.skinsrestorer.overview.2": {
+      "text": "Change your skin on the server to any player's skin, a skin from a link, or a random one.",
+      "source_hash": "716ac1",
+      "status": "source"
+    },
+    "plugins.skinsrestorer.skinsrestorer.overview.3": {
+      "text": "Cooldown",
+      "source_hash": "0924a6",
+      "status": "source"
+    },
+    "plugins.skinsrestorer.skinsrestorer.overview.4": {
+      "text": "**30 seconds** between skin changes.",
+      "source_hash": "107b7f",
+      "status": "source"
+    },
+    "plugins.skinsrestorer.skinsrestorer.overview.5": {
+      "text": "Quickest way",
+      "source_hash": "1d44ac",
+      "status": "source"
+    },
+    "plugins.skinsrestorer.skinsrestorer.overview.6": {
+      "text": "`/skin <player name>`",
+      "source_hash": "d2b490",
+      "status": "source"
+    },
+    "plugins.skinsrestorer.skinsrestorer.overview.7": {
+      "text": "Commands",
+      "source_hash": "b269dc",
+      "status": "source"
+    },
+    "plugins.skinsrestorer.skinsrestorer.overview.8": {
+      "text": "Using a skin from a link",
+      "source_hash": "209818",
+      "status": "source"
+    },
+    "plugins.skinsrestorer.skinsrestorer.overview.9": {
+      "text": "Favourites and history",
+      "source_hash": "6621b5",
+      "status": "source"
+    },
+    "plugins.skinsrestorer.skinsrestorer.url.1": {
+      "text": "👕 SkinsRestorer · Skins from a link",
+      "source_hash": "1fbee5",
+      "status": "source"
+    },
+    "plugins.skinsrestorer.skinsrestorer.url.2": {
+      "text": "Use a skin image from a link. Add `slim` for skins with thin arms.",
+      "source_hash": "47a0b4",
+      "status": "source"
+    },
+    "plugins.skinsrestorer.skinsrestorer.url.3": {
+      "text": "The link has to go straight to the skin's PNG file. A NameMC skin page link works with `/skin <link>` too.",
+      "source_hash": "0acc40",
+      "status": "source"
+    },
+    "plugins.skinsrestorer.skinsrestorer.url.4": {
+      "text": "Run `/skin search <tag>` to get a NameMC link to browse skins.",
+      "source_hash": "d88f0c",
+      "status": "source"
+    },
+    "plugins.skinsrestorer.skinsrestorer.url.5": {
+      "text": "Browse skins on NameMC",
+      "source_hash": "189e9f",
+      "status": "source"
+    },
+    "plugins.slashhome.slashhome.commands.1": {
+      "text": "🏡 SlashHome · Commands",
+      "source_hash": "0737db",
+      "status": "source"
+    },
+    "plugins.slashhome.slashhome.commands.2": {
+      "text": "Save a home where you're standing. With no name it sets your default home, `home`.",
+      "source_hash": "5d97da",
+      "status": "source"
+    },
+    "plugins.slashhome.slashhome.commands.3": {
+      "text": "Teleport to one of your homes. With no name it goes to `home`.",
+      "source_hash": "928950",
+      "status": "source"
+    },
+    "plugins.slashhome.slashhome.commands.4": {
+      "text": "Teleport to a home someone has shared with you.",
+      "source_hash": "83e78c",
+      "status": "source"
+    },
+    "plugins.slashhome.slashhome.commands.5": {
+      "text": "List your homes, or only the ones with a tag.",
+      "source_hash": "47e3bc",
+      "status": "source"
+    },
+    "plugins.slashhome.slashhome.commands.6": {
+      "text": "Show a home's coordinates, world, visits, tags and who it's shared with.",
+      "source_hash": "347851",
+      "status": "source"
+    },
+    "plugins.slashhome.slashhome.commands.7": {
+      "text": "Delete a home.",
+      "source_hash": "56d100",
+      "status": "source"
+    },
+    "plugins.slashhome.slashhome.commands.8": {
+      "text": "Home names aren't case-sensitive: `Farm` and `farm` are the same home.",
+      "source_hash": "90e364",
+      "status": "source"
+    },
+    "plugins.slashhome.slashhome.faq.1": {
+      "text": "🏡 SlashHome · FAQ",
+      "source_hash": "7c66ef",
+      "status": "source"
+    },
+    "plugins.slashhome.slashhome.faq.2": {
+      "text": "\"You already have a default home\"",
+      "source_hash": "2f4c8d",
+      "status": "source"
+    },
+    "plugins.slashhome.slashhome.faq.3": {
+      "text": "\"Home may be unsafe\"",
+      "source_hash": "0548ef",
+      "status": "source"
+    },
+    "plugins.slashhome.slashhome.faq.4": {
+      "text": "\"Teleport cancelled because you moved\"",
+      "source_hash": "634960",
+      "status": "source"
+    },
+    "plugins.slashhome.slashhome.faq.5": {
+      "text": "\"You can only set a max of 10 homes\"",
+      "source_hash": "2f7741",
+      "status": "source"
+    },
+    "plugins.slashhome.slashhome.faq.6": {
+      "text": "I want to move a home",
+      "source_hash": "50aada",
+      "status": "source"
+    },
+    "plugins.slashhome.slashhome.faq_default.1": {
+      "text": "\"You already have a default home\"",
+      "source_hash": "2f4c8d",
+      "status": "source"
+    },
+    "plugins.slashhome.slashhome.faq_default.2": {
+      "text": "`/sethome` with no name replaces your default home, so it asks first. Run `/sethome` again to confirm.",
+      "source_hash": "a3ad40",
+      "status": "source"
+    },
+    "plugins.slashhome.slashhome.faq_limit.1": {
+      "text": "Out of homes?",
+      "source_hash": "11109e",
+      "status": "source"
+    },
+    "plugins.slashhome.slashhome.faq_limit.2": {
+      "text": "You can have 10 homes. Delete one you don't use with `/delhome <name>`, then set the new one.",
+      "source_hash": "818f5a",
+      "status": "source"
+    },
+    "plugins.slashhome.slashhome.faq_move.1": {
+      "text": "Moving a home",
+      "source_hash": "e56e66",
+      "status": "source"
+    },
+    "plugins.slashhome.slashhome.faq_move.2": {
+      "text": "For a named home, `/delhome <name>`, then stand in the new spot and `/sethome <name>`.",
+      "source_hash": "c85a43",
+      "status": "source"
+    },
+    "plugins.slashhome.slashhome.faq_move.3": {
+      "text": "For your default home, just `/sethome` in the new spot and run it again to confirm.",
+      "source_hash": "5dd640",
+      "status": "source"
+    },
+    "plugins.slashhome.slashhome.faq_moved.1": {
+      "text": "\"Teleport cancelled because you moved\"",
+      "source_hash": "634960",
+      "status": "source"
+    },
+    "plugins.slashhome.slashhome.faq_moved.2": {
+      "text": "There's a 3 second warmup. Stand still until it finishes. Turning your head is fine; moving to another block isn't.",
+      "source_hash": "c9f61a",
+      "status": "source"
+    },
+    "plugins.slashhome.slashhome.faq_unsafe.1": {
+      "text": "\"Home may be unsafe\"",
+      "source_hash": "0548ef",
+      "status": "source"
+    },
+    "plugins.slashhome.slashhome.faq_unsafe.2": {
+      "text": "SlashHome checks where you'd land: no ground, lava, or blocks where your feet or head would be.",
+      "source_hash": "0e9859",
+      "status": "source"
+    },
+    "plugins.slashhome.slashhome.faq_unsafe.3": {
+      "text": "Run the same `/home` command again to teleport anyway.",
+      "source_hash": "d60966",
+      "status": "source"
+    },
+    "plugins.slashhome.slashhome.overview.1": {
+      "text": "🏡 SlashHome",
+      "source_hash": "608686",
+      "status": "source"
+    },
+    "plugins.slashhome.slashhome.overview.10": {
+      "text": "Commands",
+      "source_hash": "b269dc",
+      "status": "source"
+    },
+    "plugins.slashhome.slashhome.overview.11": {
+      "text": "Sharing homes",
+      "source_hash": "3e1540",
+      "status": "source"
+    },
+    "plugins.slashhome.slashhome.overview.12": {
+      "text": "Tags",
+      "source_hash": "133127",
+      "status": "source"
+    },
+    "plugins.slashhome.slashhome.overview.13": {
+      "text": "FAQ",
+      "source_hash": "dbc468",
+      "status": "source"
+    },
+    "plugins.slashhome.slashhome.overview.14": {
+      "text": "Staff commands",
+      "source_hash": "f2ec52",
+      "status": "source"
+    },
+    "plugins.slashhome.slashhome.overview.2": {
+      "text": "Save places in the world, teleport back to them, and share them with friends.",
+      "source_hash": "6cd29f",
+      "status": "source"
+    },
+    "plugins.slashhome.slashhome.overview.3": {
+      "text": "Homes",
+      "source_hash": "a42d39",
+      "status": "source"
+    },
+    "plugins.slashhome.slashhome.overview.4": {
+      "text": "You can have up to **10** homes.",
+      "source_hash": "6261ab",
+      "status": "source"
+    },
+    "plugins.slashhome.slashhome.overview.5": {
+      "text": "Warmup",
+      "source_hash": "111a4d",
+      "status": "source"
+    },
+    "plugins.slashhome.slashhome.overview.6": {
+      "text": "**3 seconds**. Moving cancels it.",
+      "source_hash": "c538b3",
+      "status": "source"
+    },
+    "plugins.slashhome.slashhome.overview.7": {
+      "text": "Cooldown",
+      "source_hash": "0924a6",
+      "status": "source"
+    },
+    "plugins.slashhome.slashhome.overview.8": {
+      "text": "**5 seconds** between teleports.",
+      "source_hash": "b21858",
+      "status": "source"
+    },
+    "plugins.slashhome.slashhome.overview.9": {
+      "text": "Your home called `home` is your default: `/home` and `/sethome` with no name use it, and you respawn there.",
+      "source_hash": "57b358",
+      "status": "source"
+    },
+    "plugins.slashhome.slashhome.sharing.1": {
+      "text": "🏡 SlashHome · Sharing",
+      "source_hash": "6e7c12",
+      "status": "source"
+    },
+    "plugins.slashhome.slashhome.sharing.2": {
+      "text": "Let friends teleport to one of your homes.",
+      "source_hash": "8e953d",
+      "status": "source"
+    },
+    "plugins.slashhome.slashhome.sharing.3": {
+      "text": "Share a home. Add a duration such as `30m`, `2h`, `7d`, `1mo` or `1y` to make it temporary.",
+      "source_hash": "c34fc9",
+      "status": "source"
+    },
+    "plugins.slashhome.slashhome.sharing.4": {
+      "text": "Take back someone's access to a home.",
+      "source_hash": "785366",
+      "status": "source"
+    },
+    "plugins.slashhome.slashhome.sharing.5": {
+      "text": "The other player then uses `/home <your name> <home name>`. They don't need to be online when you share it.",
+      "source_hash": "20fdbd",
+      "status": "source"
+    },
+    "plugins.slashhome.slashhome.sharing.6": {
+      "text": "Duration units: `s`, `m`, `h`, `d`, `mo` (30 days) and `y`.",
+      "source_hash": "b9c838",
+      "status": "source"
+    },
+    "plugins.slashhome.slashhome.staff.1": {
+      "text": "🏡 SlashHome · Staff",
+      "source_hash": "292402",
+      "status": "source"
+    },
+    "plugins.slashhome.slashhome.staff.2": {
+      "text": "Staff can work with anyone's homes.",
+      "source_hash": "81d541",
+      "status": "source"
+    },
+    "plugins.slashhome.slashhome.staff.3": {
+      "text": "Teleport to any player's home, shared or not.",
+      "source_hash": "dd65b9",
+      "status": "source"
+    },
+    "plugins.slashhome.slashhome.staff.4": {
+      "text": "List a player's homes.",
+      "source_hash": "ffa7e5",
+      "status": "source"
+    },
+    "plugins.slashhome.slashhome.staff.5": {
+      "text": "Show info on a player's home.",
+      "source_hash": "427166",
+      "status": "source"
+    },
+    "plugins.slashhome.slashhome.staff.6": {
+      "text": "Delete a player's home.",
+      "source_hash": "39a216",
+      "status": "source"
+    },
+    "plugins.slashhome.slashhome.staff.7": {
+      "text": "Remove a tag from a player's home.",
+      "source_hash": "8da4b6",
+      "status": "source"
+    },
+    "plugins.slashhome.slashhome.staff.8": {
+      "text": "Remove someone's access to another player's home.",
+      "source_hash": "2ba8f3",
+      "status": "source"
+    },
+    "plugins.slashhome.slashhome.staff.9": {
+      "text": "Staff also skip the warmup and cooldown.",
+      "source_hash": "978655",
+      "status": "source"
+    },
+    "plugins.slashhome.slashhome.tags.1": {
+      "text": "🏡 SlashHome · Tags",
+      "source_hash": "fdb3ae",
+      "status": "source"
+    },
+    "plugins.slashhome.slashhome.tags.2": {
+      "text": "Group your homes, for example `farm` or `base`.",
+      "source_hash": "422d05",
+      "status": "source"
+    },
+    "plugins.slashhome.slashhome.tags.3": {
+      "text": "Add a tag to a home. With only a tag, it tags `home`.",
+      "source_hash": "8b6d72",
+      "status": "source"
+    },
+    "plugins.slashhome.slashhome.tags.4": {
+      "text": "Remove a tag from a home.",
+      "source_hash": "d5e863",
+      "status": "source"
+    },
+    "plugins.slashhome.slashhome.tags.5": {
+      "text": "List only the homes with that tag.",
+      "source_hash": "85e32b",
+      "status": "source"
+    },
+    "plugins.veinminer.veinminer.commands.1": {
+      "text": "⛏️ VeinMiner · Commands",
+      "source_hash": "55c4a3",
+      "status": "source"
+    },
+    "plugins.veinminer.veinminer.commands.2": {
+      "text": "Turn vein mining off or on, for every tool or just one category (`axe`, `hoe`, `pickaxe`, `shears`, `shovel`).",
+      "source_hash": "bc8c09",
+      "status": "source"
+    },
+    "plugins.veinminer.veinminer.commands.3": {
+      "text": "Choose how you start vein mining. See **Activation modes**.",
+      "source_hash": "cb1852",
+      "status": "source"
+    },
+    "plugins.veinminer.veinminer.commands.4": {
+      "text": "Choose what shape gets mined. See **Patterns**.",
+      "source_hash": "aea9a4",
+      "status": "source"
+    },
+    "plugins.veinminer.veinminer.modes.1": {
+      "text": "⛏️ VeinMiner · Activation modes",
+      "source_hash": "ab66bd",
+      "status": "source"
+    },
+    "plugins.veinminer.veinminer.modes.10": {
+      "text": "`none`",
+      "source_hash": "2fe3c2",
+      "status": "source"
+    },
+    "plugins.veinminer.veinminer.modes.11": {
+      "text": "Never vein mine.",
+      "source_hash": "83a90b",
+      "status": "source"
+    },
+    "plugins.veinminer.veinminer.modes.12": {
+      "text": "Change it with `/vm mode <name>`, for example `/vm mode stand`.",
+      "source_hash": "493898",
+      "status": "source"
+    },
+    "plugins.veinminer.veinminer.modes.13": {
+      "text": "VeinMiner Companion mod",
+      "source_hash": "a84c2a",
+      "status": "source"
+    },
+    "plugins.veinminer.veinminer.modes.2": {
+      "text": "`sneak`",
+      "source_hash": "d0dfbf",
+      "status": "source"
+    },
+    "plugins.veinminer.veinminer.modes.3": {
+      "text": "Vein mine while sneaking. This is the default.",
+      "source_hash": "fe87ec",
+      "status": "source"
+    },
+    "plugins.veinminer.veinminer.modes.4": {
+      "text": "`stand`",
+      "source_hash": "de6e71",
+      "status": "source"
+    },
+    "plugins.veinminer.veinminer.modes.5": {
+      "text": "Vein mine while **not** sneaking. Sneak to break one block.",
+      "source_hash": "3eadae",
+      "status": "source"
+    },
+    "plugins.veinminer.veinminer.modes.6": {
+      "text": "`always`",
+      "source_hash": "f92878",
+      "status": "source"
+    },
+    "plugins.veinminer.veinminer.modes.7": {
+      "text": "Always vein mine.",
+      "source_hash": "06887c",
+      "status": "source"
+    },
+    "plugins.veinminer.veinminer.modes.8": {
+      "text": "`client`",
+      "source_hash": "53ae13",
+      "status": "source"
+    },
+    "plugins.veinminer.veinminer.modes.9": {
+      "text": "Use a key bind. Needs the VeinMiner Companion mod.",
+      "source_hash": "53586a",
+      "status": "source"
+    },
+    "plugins.veinminer.veinminer.overview.1": {
+      "text": "⛏️ VeinMiner",
+      "source_hash": "a69b44",
+      "status": "source"
+    },
+    "plugins.veinminer.veinminer.overview.10": {
+      "text": "What each tool mines",
+      "source_hash": "efe90a",
+      "status": "source"
+    },
+    "plugins.veinminer.veinminer.overview.11": {
+      "text": "Patterns",
+      "source_hash": "160a13",
+      "status": "source"
+    },
+    "plugins.veinminer.veinminer.overview.12": {
+      "text": "Activation modes",
+      "source_hash": "d8e94a",
+      "status": "source"
+    },
+    "plugins.veinminer.veinminer.overview.2": {
+      "text": "Break a whole vein of ore, a whole tree or a field of crops in one go.",
+      "source_hash": "0c5edc",
+      "status": "source"
+    },
+    "plugins.veinminer.veinminer.overview.3": {
+      "text": "How",
+      "source_hash": "7470bd",
+      "status": "source"
+    },
+    "plugins.veinminer.veinminer.overview.4": {
+      "text": "Hold **sneak** and break a block with the right tool.",
+      "source_hash": "30d285",
+      "status": "source"
+    },
+    "plugins.veinminer.veinminer.overview.5": {
+      "text": "Max blocks",
+      "source_hash": "9b3b79",
+      "status": "source"
+    },
+    "plugins.veinminer.veinminer.overview.6": {
+      "text": "**64** at a time",
+      "source_hash": "f257fe",
+      "status": "source"
+    },
+    "plugins.veinminer.veinminer.overview.7": {
+      "text": "Drops and XP all land where you broke the first block.",
+      "source_hash": "54e328",
+      "status": "source"
+    },
+    "plugins.veinminer.veinminer.overview.8": {
+      "text": "It costs extra hunger, and your tool takes damage for every block.",
+      "source_hash": "672118",
+      "status": "source"
+    },
+    "plugins.veinminer.veinminer.overview.9": {
+      "text": "Commands",
+      "source_hash": "b269dc",
+      "status": "source"
+    },
+    "plugins.veinminer.veinminer.patterns.1": {
+      "text": "⛏️ VeinMiner · Patterns",
+      "source_hash": "f94771",
+      "status": "source"
+    },
+    "plugins.veinminer.veinminer.patterns.2": {
+      "text": "`default`",
+      "source_hash": "c3d51b",
+      "status": "source"
+    },
+    "plugins.veinminer.veinminer.patterns.3": {
+      "text": "Mines every connected block of the same type: a whole vein or tree.",
+      "source_hash": "2c2523",
+      "status": "source"
+    },
+    "plugins.veinminer.veinminer.patterns.4": {
+      "text": "`tunnel`",
+      "source_hash": "ee197e",
+      "status": "source"
+    },
+    "plugins.veinminer.veinminer.patterns.5": {
+      "text": "Digs a 3×3 tunnel straight ahead.",
+      "source_hash": "5de30e",
+      "status": "source"
+    },
+    "plugins.veinminer.veinminer.patterns.6": {
+      "text": "`staircase_up` / `staircase_down`",
+      "source_hash": "1f6e24",
+      "status": "source"
+    },
+    "plugins.veinminer.veinminer.patterns.7": {
+      "text": "Digs a staircase up or down.",
+      "source_hash": "57ffba",
+      "status": "source"
+    },
+    "plugins.veinminer.veinminer.patterns.8": {
+      "text": "Every pattern only breaks blocks of the same type as the first one, up to 64 blocks.",
+      "source_hash": "88e8bf",
+      "status": "source"
+    },
+    "plugins.veinminer.veinminer.patterns.9": {
+      "text": "Change it with `/vm pattern <name>`, for example `/vm pattern tunnel`.",
+      "source_hash": "236d55",
+      "status": "source"
+    },
+    "plugins.veinminer.veinminer.tools.1": {
+      "text": "⛏️ VeinMiner · What each tool mines",
+      "source_hash": "d0fb23",
+      "status": "source"
+    },
+    "plugins.veinminer.veinminer.tools.10": {
+      "text": "✂️ Shears",
+      "source_hash": "01bf40",
+      "status": "source"
+    },
+    "plugins.veinminer.veinminer.tools.11": {
+      "text": "Leaves, wool, cobwebs and glow lichen.",
+      "source_hash": "899713",
+      "status": "source"
+    },
+    "plugins.veinminer.veinminer.tools.12": {
+      "text": "🧰 Any of the tools above",
+      "source_hash": "86109e",
+      "status": "source"
+    },
+    "plugins.veinminer.veinminer.tools.13": {
+      "text": "Ice, packed ice and blue ice.",
+      "source_hash": "698eb7",
+      "status": "source"
+    },
+    "plugins.veinminer.veinminer.tools.14": {
+      "text": "Crops only vein-mine when they're fully grown, so you won't flatten a half-grown field.",
+      "source_hash": "acd558",
+      "status": "source"
+    },
+    "plugins.veinminer.veinminer.tools.2": {
+      "text": "⛏️ Pickaxe",
+      "source_hash": "d24e6c",
+      "status": "source"
+    },
+    "plugins.veinminer.veinminer.tools.3": {
+      "text": "Every ore (coal, copper, iron, gold, nether gold, lapis, redstone, diamond, emerald and quartz), ancient debris, raw ore blocks, amethyst clusters, glowstone, magma blocks, obsidian and observers.",
+      "source_hash": "d4ef42",
+      "status": "source"
+    },
+    "plugins.veinminer.veinminer.tools.4": {
+      "text": "🪓 Axe",
+      "source_hash": "099119",
+      "status": "source"
+    },
+    "plugins.veinminer.veinminer.tools.5": {
+      "text": "Logs and wood of every tree, mushroom blocks, mangrove roots, melons, pumpkins and creaking hearts.",
+      "source_hash": "6a702e",
+      "status": "source"
+    },
+    "plugins.veinminer.veinminer.tools.6": {
+      "text": "🌾 Hoe",
+      "source_hash": "f04853",
+      "status": "source"
+    },
+    "plugins.veinminer.veinminer.tools.7": {
+      "text": "Fully grown wheat, carrots, potatoes and beetroots, mushrooms, moss and sculk.",
+      "source_hash": "be3f33",
+      "status": "source"
+    },
+    "plugins.veinminer.veinminer.tools.8": {
+      "text": "🪣 Shovel",
+      "source_hash": "1866ce",
+      "status": "source"
+    },
+    "plugins.veinminer.veinminer.tools.9": {
+      "text": "Sand, red sand, gravel, clay, mud, soul sand, soul soil and snow.",
+      "source_hash": "c13efc",
+      "status": "source"
+    }
+  }
+}

@@ -1,0 +1,46 @@
+module help.ui
+
+pub type Page
+    title: Text
+    description: Text?
+    color: String?
+    thumbnail: String?
+
+pub type Para
+    text: Text
+
+pub type Section
+    heading: Text
+    text: Text
+    inline: Bool = false
+
+pub type Command
+    usage: String
+    text: Text
+    permission: String?
+    aliases: List<String> = []
+
+pub type Tip
+    text: Text
+
+pub type Warning
+    text: Text
+
+pub type Link
+    label: Text
+    url: String
+
+pub type Image
+    url: String
+
+@choice(label)
+pub type Option
+    label: Text
+    emoji: String?
+    description: Text?
+
+pub event back
+pub event home
+
+@explore(false, true)
+pub extern query has_permission(name: String) -> Bool
