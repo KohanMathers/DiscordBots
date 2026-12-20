@@ -1,0 +1,4 @@
+plugins/
+logs/
+*.jar
+.env

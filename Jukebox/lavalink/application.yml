@@ -1,0 +1,133 @@
+# Lavalink 4 config for Jukebox. Drop this next to Lavalink.jar (or mount it in Docker, see docker-compose.yml).
+# Any value can be overridden by an environment variable, e.g. LAVALINK_SERVER_PASSWORD or PLUGINS_LAVASRC_SPOTIFY_CLIENTID, so secrets don't need to live in this file.
+
+server:
+  port: 2333
+  address: 0.0.0.0
+
+lavalink:
+  plugins:
+    # YouTube (the built-in source is deprecated and disabled below)
+    - dependency: "dev.lavalink.youtube:youtube-plugin:1.18.2"
+      snapshot: false
+    # Spotify / Apple Music / Deezer links, mirrored to YouTube for playback, plus lyrics
+    - dependency: "com.github.topi314.lavasrc:lavasrc-plugin:4.8.3"
+      snapshot: false
+    # /lyrics from Lavalink
+    - dependency: "com.github.topi314.lavalyrics:lavalyrics-plugin:1.1.0"
+      snapshot: false
+  server:
+    password: "youshallnotpass" # change this, and set LAVALINK_PASSWORD in the bot's .env to match
+    sources:
+      youtube: false # handled by the youtube plugin
+      bandcamp: true
+      soundcloud: true
+      twitch: true
+      vimeo: true
+      nico: false
+      http: true
+      local: false
+    filters:
+      volume: true
+      equalizer: true
+      karaoke: true
+      timescale: true
+      tremolo: true
+      vibrato: true
+      distortion: true
+      rotation: true
+      channelMix: true
+      lowPass: true
+    bufferDurationMs: 400
+    frameBufferDurationMs: 5000
+    opusEncodingQuality: 10
+    resamplingQuality: MEDIUM
+    trackStuckThresholdMs: 10000
+    useSeekGhosting: true
+    youtubePlaylistLoadLimit: 10
+    playerUpdateInterval: 1
+    youtubeSearchEnabled: true
+    soundcloudSearchEnabled: true
+    gc-warnings: true
+
+plugins:
+  youtube:
+    enabled: true
+    allowSearch: true
+    allowDirectVideoIds: true
+    allowDirectPlaylistIds: true
+    # Tried in order. If YouTube starts failing ("sign in to confirm you're not a bot"), see the README.
+    clients:
+      - MUSIC
+      - ANDROID_VR
+      - WEB
+      - WEBEMBEDDED
+      - TVHTML5_SIMPLY
+    # oauth:
+    #   enabled: true
+    #   tv:
+    #     refreshToken: "paste here after the first sign-in"
+    #     skipInitialization: true
+    # remoteCipher:
+    #   url: "http://localhost:8001"
+    #   password: "your_secret_password"
+
+  lavasrc:
+    providers:
+      - "ytmsearch:\"%ISRC%\""
+      - "ytmsearch:%QUERY%"
+      - "ytsearch:%QUERY%"
+    sources:
+      spotify: true
+      applemusic: true
+      deezer: false # needs a Deezer arl + decryption key to stream; Deezer *links* still won't load without it
+      yandexmusic: false
+      flowerytts: false
+      youtube: true
+      vkmusic: false
+      tidal: false
+      qobuz: false
+      ytdlp: false
+      jiosaavn: false
+    lyrics-sources:
+      spotify: false
+      deezer: false
+      youtube: true
+      yandexmusic: false
+      vkmusic: false
+      lrcLib: true
+    spotify:
+      # Needed for Spotify links and search. Free at https://developer.spotify.com/dashboard (or set PLUGINS_LAVASRC_SPOTIFY_CLIENTID / PLUGINS_LAVASRC_SPOTIFY_CLIENTSECRET)
+      clientId: ""
+      clientSecret: ""
+      countryCode: "GB"
+      playlistLoadLimit: 10 # pages of 100
+      albumLoadLimit: 6
+      resolveArtistsInSearch: true
+      localFiles: false
+    applemusic:
+      countryCode: "GB"
+      playlistLoadLimit: 6
+      albumLoadLimit: 6
+    youtube:
+      countryCode: "GB"
+      language: "en"
+
+metrics:
+  prometheus:
+    enabled: false
+    endpoint: /metrics
+
+logging:
+  file:
+    path: ./logs/
+  level:
+    root: INFO
+    lavalink: INFO
+    dev.lavalink.youtube.http.YoutubeOauth2Handler: INFO
+  request:
+    enabled: false
+  logback:
+    rollingpolicy:
+      max-file-size: 50MB
+      max-history: 7

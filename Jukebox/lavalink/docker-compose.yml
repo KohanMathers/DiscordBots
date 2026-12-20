@@ -1,0 +1,17 @@
+# Runs Lavalink with Jukebox's config. `docker compose up -d` from this folder.
+# The bot then uses LAVALINK_HOST=localhost (or the machine's address).
+services:
+  lavalink:
+    image: ghcr.io/lavalink-devs/lavalink:4.3.0
+    container_name: jukebox-lavalink
+    restart: unless-stopped
+    environment:
+      _JAVA_OPTIONS: -Xmx1G
+      LAVALINK_SERVER_PASSWORD: ${LAVALINK_PASSWORD:-youshallnotpass}
+      PLUGINS_LAVASRC_SPOTIFY_CLIENTID: ${SPOTIFY_CLIENT_ID:-}
+      PLUGINS_LAVASRC_SPOTIFY_CLIENTSECRET: ${SPOTIFY_CLIENT_SECRET:-}
+    volumes:
+      - ./application.yml:/opt/Lavalink/application.yml:ro
+      - ./plugins:/opt/Lavalink/plugins
+    ports:
+      - "2333:2333"
