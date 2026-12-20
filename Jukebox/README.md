@@ -87,13 +87,17 @@ Then:
 
 - Change the password in `application.yml` (or `LAVALINK_SERVER_PASSWORD`), and set the same value as `LAVALINK_PASSWORD` for the bot.
 - **Spotify**: create an app at https://developer.spotify.com/dashboard and put its client ID and secret under `plugins.lavasrc.spotify`. **The Spotify account that owns the app must have Premium.** Otherwise every request fails with "Active premium subscription required for the owner of the app" in the Lavalink log. If you've just upgraded, it can take a few hours to start working. Without working keys, Spotify links won't load (the keyless fallback no longer works either). Everything else still works. Spotify **artist** links don't work: Spotify blocks that endpoint for development-mode apps.
-- **Apple Music**: needs a media API token, and you can get one for free without an Apple developer account:
+- **Apple Music**: needs a media API token, which you can get for free without an Apple developer account. The easy way is the included script (Node 18 or newer, no install needed):
+  ```bash
+  node lavalink/apple-music-token.mjs
+  ```
+  It downloads music.apple.com, tries every token in the page against Apple's API and prints the one that works, with its expiry date. Put it in `application.yml` under `plugins.lavasrc.applemusic` as `mediaAPIToken: "ey…"` (or set `PLUGINS_LAVASRC_APPLEMUSIC_MEDIAAPITOKEN`), then restart Lavalink. Tokens last about 70 days: when Apple Music links stop loading, run the script again.
+
+  To do it by hand instead:
   1. Open https://music.apple.com in Chrome, Edge or Firefox, press F12 to open DevTools, then reload the page so all its scripts load.
   2. Open the **Debugger** tab (Firefox) or **Sources** tab (Chrome/Edge), click once inside it so it has focus, then press **Ctrl+Shift+F** (Cmd+Option+F on a Mac) to search every loaded file. If DevTools isn't focused, Firefox opens its own window for that shortcut instead. In Firefox you can also click the **Search** tab at the top of the Debugger's left sidebar.
-  3. Turn on regex search (the `.*` button next to the search box) and search for `"(ey[\w-]+)\.([\w-]+)\.([\w-]+)"`. The match is in an `index-….js` file.
-  4. Copy the long string starting with `ey` (without the quotes), and put it in `application.yml` under `plugins.lavasrc.applemusic` as `mediaAPIToken: "ey…"` (or set `PLUGINS_LAVASRC_APPLEMUSIC_MEDIAAPITOKEN`). Then restart Lavalink.
-
-  These tokens expire eventually. When Apple Music links stop loading, get a new one the same way.
+  3. Turn on regex search (the `.*` button next to the search box) and search for `"(ey[\w-]+)\.([\w-]+)\.([\w-]+)"`. The matches are in an `index-….js` file.
+  4. The page has several tokens and only one works with the API: the one whose middle part decodes to issuer `AMPWebPlay`. If a token gives 401 errors in the Lavalink log, try the next match. This is why the script is easier.
 - **SoundCloud**: as of Lavalink 4.3.0, SoundCloud search and links fail with "Did not detect any supported formats". The bug is in Lavalink, not the bot. It should come back once Lavalink ships a fix, so update Lavalink when a new release comes out.
 
 #### YouTube sign-in and cipher (required)
