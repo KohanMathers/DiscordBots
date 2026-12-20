@@ -4,7 +4,7 @@
   "name": "pluginhelp",
   "version": "0.1.0"
  },
- "hash": "sha256:a812dcb8346c31e16d5742433c4fd86b89035a6949f7c26566fc51fa54a3e778",
+ "hash": "sha256:3a521f7550a1d6e8e23bef50b4dbda429f95d1e165aae1eaf35341ba2fe1de1c",
  "types": {
   "help.ui.Command": {
    "kind": "record",
@@ -498,6 +498,45 @@
         },
         {
          "label": {
+          "text": "help.menu.pluginhelp.menu.24",
+          "args": {}
+         },
+         "payload": {
+          "rec": "help.ui.Option",
+          "fields": {
+           "label": {
+            "text": "help.menu.pluginhelp.menu.24",
+            "args": {}
+           },
+           "emoji": {
+            "lit": "🛒"
+           },
+           "description": {
+            "text": "help.menu.pluginhelp.menu.19",
+            "args": {}
+           }
+          }
+         },
+         "tags": [],
+         "meta": {},
+         "body": [
+          {
+           "op": "call",
+           "map": "plugins.shops.shops",
+           "args": {}
+          },
+          {
+           "op": "goto",
+           "target": {
+            "self": true
+           },
+           "via": "help.menu.pluginhelp.menu.opt.8"
+          }
+         ],
+         "key": "help.menu.pluginhelp.menu.opt.8"
+        },
+        {
+         "label": {
           "text": "help.menu.pluginhelp.menu.18",
           "args": {}
          },
@@ -512,7 +551,7 @@
             "lit": "🏰"
            },
            "description": {
-            "text": "help.menu.pluginhelp.menu.19",
+            "text": "help.menu.pluginhelp.menu.25",
             "args": {}
            }
           }
@@ -530,10 +569,10 @@
            "target": {
             "self": true
            },
-           "via": "help.menu.pluginhelp.menu.opt.8"
+           "via": "help.menu.pluginhelp.menu.opt.9"
           }
          ],
-         "key": "help.menu.pluginhelp.menu.opt.8"
+         "key": "help.menu.pluginhelp.menu.opt.9"
         },
         {
          "label": {
@@ -569,10 +608,10 @@
            "target": {
             "self": true
            },
-           "via": "help.menu.pluginhelp.menu.opt.9"
+           "via": "help.menu.pluginhelp.menu.opt.10"
           }
          ],
-         "key": "help.menu.pluginhelp.menu.opt.9"
+         "key": "help.menu.pluginhelp.menu.opt.10"
         },
         {
          "label": {
@@ -608,15 +647,15 @@
            "target": {
             "self": true
            },
-           "via": "help.menu.pluginhelp.menu.opt.10"
+           "via": "help.menu.pluginhelp.menu.opt.11"
           }
          ],
-         "key": "help.menu.pluginhelp.menu.opt.10"
+         "key": "help.menu.pluginhelp.menu.opt.11"
         }
        ]
       }
      ],
-     "op_hash": "072bd7da6e611274",
+     "op_hash": "967cf4e6a999a960",
      "ownHandlers": false
     }
    },
@@ -772,7 +811,7 @@
        "op": "await"
       }
      ],
-     "op_hash": "f7f8fb1607f9c3b4",
+     "op_hash": "a1d04e5362a186f1",
      "ownHandlers": false
     }
    },
@@ -1204,7 +1243,7 @@
        ]
       }
      ],
-     "op_hash": "13baf8f42cf0bb98",
+     "op_hash": "662f844e797d9ee6",
      "ownHandlers": false
     },
     "start": {
@@ -1351,7 +1390,7 @@
        "op": "await"
       }
      ],
-     "op_hash": "2b015907c15aef28",
+     "op_hash": "c000389f999330f0",
      "ownHandlers": false
     },
     "commands": {
@@ -1510,7 +1549,7 @@
        "op": "await"
       }
      ],
-     "op_hash": "0968c765220e5cab",
+     "op_hash": "687eef5034083b0f",
      "ownHandlers": false
     },
     "modifiers": {
@@ -1798,7 +1837,7 @@
        "op": "await"
       }
      ],
-     "op_hash": "6130f33bb6cba32b",
+     "op_hash": "0fc0dceb5c065fca",
      "ownHandlers": false
     },
     "effects": {
@@ -2079,7 +2118,7 @@
        "op": "await"
       }
      ],
-     "op_hash": "93f091c4c64f04dc",
+     "op_hash": "c5290711d575a826",
      "ownHandlers": false
     },
     "altar": {
@@ -2193,7 +2232,7 @@
        "op": "await"
       }
      ],
-     "op_hash": "021896b81eb7fd9d",
+     "op_hash": "19cb17a5712b65da",
      "ownHandlers": false
     },
     "mastery": {
@@ -2333,7 +2372,7 @@
        "op": "await"
       }
      ],
-     "op_hash": "6dde5e73e31a5e0c",
+     "op_hash": "7d5041e34288c734",
      "ownHandlers": false
     },
     "discovery": {
@@ -2454,7 +2493,7 @@
        "op": "await"
       }
      ],
-     "op_hash": "f8c83115d37e945b",
+     "op_hash": "9247a1ec9a40532a",
      "ownHandlers": false
     },
     "burdens": {
@@ -2678,7 +2717,7 @@
        "op": "await"
       }
      ],
-     "op_hash": "d3dbbd9d8c1ed51c",
+     "op_hash": "e4482f845372f8d3",
      "ownHandlers": false
     },
     "attunement": {
@@ -2989,7 +3028,7 @@
        "op": "await"
       }
      ],
-     "op_hash": "dd098f1c7dcb25a9",
+     "op_hash": "c6de74e8548cc1a5",
      "ownHandlers": false
     }
    },
@@ -3458,7 +3497,7 @@
        ]
       }
      ],
-     "op_hash": "fbe131dccbfb7077",
+     "op_hash": "000ba2320c50bc06",
      "ownHandlers": false
     },
     "start": {
@@ -3605,7 +3644,7 @@
        "op": "await"
       }
      ],
-     "op_hash": "0190e2408a3dcd67",
+     "op_hash": "e5589b835733e1b2",
      "ownHandlers": false
     },
     "commands": {
@@ -3949,7 +3988,7 @@
        "op": "await"
       }
      ],
-     "op_hash": "4d42020fb975710f",
+     "op_hash": "8ccade7c2c72dfb1",
      "ownHandlers": false
     },
     "modes": {
@@ -4198,7 +4237,7 @@
        "op": "await"
       }
      ],
-     "op_hash": "0ed07349a9ab9030",
+     "op_hash": "266a5fa6a1b73550",
      "ownHandlers": false
     },
     "engineer": {
@@ -4328,7 +4367,7 @@
        "op": "await"
       }
      ],
-     "op_hash": "0bd7e17bd4e1c5e6",
+     "op_hash": "d7eb263da0c729f3",
      "ownHandlers": false
     },
     "teams": {
@@ -4506,7 +4545,7 @@
        "op": "await"
       }
      ],
-     "op_hash": "0bf92bab037d8f8e",
+     "op_hash": "29bbd56ceb7614ca",
      "ownHandlers": false
     },
     "profile": {
@@ -4670,7 +4709,7 @@
        "op": "await"
       }
      ],
-     "op_hash": "69c1c71b923280ed",
+     "op_hash": "e54b700e3d17d314",
      "ownHandlers": false
     },
     "rules": {
@@ -4935,7 +4974,7 @@
        "op": "await"
       }
      ],
-     "op_hash": "2916b95201202fd9",
+     "op_hash": "0ec199be34f942fa",
      "ownHandlers": false
     },
     "replays": {
@@ -5106,7 +5145,7 @@
        "op": "await"
       }
      ],
-     "op_hash": "91134410ddf266e5",
+     "op_hash": "fd6eada753642499",
      "ownHandlers": false
     },
     "faq": {
@@ -5332,7 +5371,7 @@
        ]
       }
      ],
-     "op_hash": "a9548efe9f93357c",
+     "op_hash": "fc1e874b35375941",
      "ownHandlers": false
     },
     "faq_inventory": {
@@ -5403,7 +5442,7 @@
        "op": "await"
       }
      ],
-     "op_hash": "4dd1186a7eb03d04",
+     "op_hash": "3763bf3bc8ec749c",
      "ownHandlers": false
     },
     "faq_commands": {
@@ -5474,7 +5513,7 @@
        "op": "await"
       }
      ],
-     "op_hash": "3763bf3bc8ec749c",
+     "op_hash": "00bd8bce99db663d",
      "ownHandlers": false
     },
     "faq_closed": {
@@ -5545,7 +5584,7 @@
        "op": "await"
       }
      ],
-     "op_hash": "00bd8bce99db663d",
+     "op_hash": "d39f6d42e2a5e8b7",
      "ownHandlers": false
     },
     "faq_disconnect": {
@@ -5616,7 +5655,7 @@
        "op": "await"
       }
      ],
-     "op_hash": "d39f6d42e2a5e8b7",
+     "op_hash": "28644a8cad384b6e",
      "ownHandlers": false
     },
     "faq_restart": {
@@ -5687,7 +5726,7 @@
        "op": "await"
       }
      ],
-     "op_hash": "28644a8cad384b6e",
+     "op_hash": "b6286af8f5b5337c",
      "ownHandlers": false
     },
     "staff": {
@@ -5977,7 +6016,7 @@
        "op": "await"
       }
      ],
-     "op_hash": "05eb78be945211a3",
+     "op_hash": "2e0ebc0536b15a4e",
      "ownHandlers": false
     }
    },
@@ -6194,7 +6233,7 @@
        ]
       }
      ],
-     "op_hash": "ace4c71cdf50dfe3",
+     "op_hash": "ca38b30cac4e3421",
      "ownHandlers": false
     },
     "faq_nick": {
@@ -6277,7 +6316,7 @@
        "op": "await"
       }
      ],
-     "op_hash": "7f8a6bac7eb35a56",
+     "op_hash": "153580bfb923ace9",
      "ownHandlers": false
     },
     "faq_locked": {
@@ -6360,7 +6399,7 @@
        "op": "await"
       }
      ],
-     "op_hash": "1f424d3544a7b13c",
+     "op_hash": "5351cd1841e9dfee",
      "ownHandlers": false
     },
     "staff": {
@@ -6503,7 +6542,7 @@
        "op": "await"
       }
      ],
-     "op_hash": "e49971dcaa486d83",
+     "op_hash": "2ef8b0646bd267cc",
      "ownHandlers": false
     }
    },
@@ -6787,7 +6826,7 @@
        ]
       }
      ],
-     "op_hash": "b1cce892ff7aa802",
+     "op_hash": "341d917bba8ab1e7",
      "ownHandlers": false
     },
     "commands": {
@@ -7011,7 +7050,7 @@
        "op": "await"
       }
      ],
-     "op_hash": "bec039b0d2161b6f",
+     "op_hash": "99847d4e635732f8",
      "ownHandlers": false
     },
     "playersit": {
@@ -7115,7 +7154,7 @@
        "op": "await"
       }
      ],
-     "op_hash": "9db77ac161ef264c",
+     "op_hash": "53f20bf531ef8378",
      "ownHandlers": false
     },
     "crawling": {
@@ -7219,7 +7258,7 @@
        "op": "await"
       }
      ],
-     "op_hash": "14cd8b860568d7de",
+     "op_hash": "b83cc2a6e3eb3207",
      "ownHandlers": false
     },
     "toggles": {
@@ -7353,7 +7392,7 @@
        "op": "await"
       }
      ],
-     "op_hash": "28fc9ccc1eb85911",
+     "op_hash": "23448077136fd416",
      "ownHandlers": false
     },
     "faq_cant": {
@@ -7448,7 +7487,7 @@
        "op": "await"
       }
      ],
-     "op_hash": "e33bb5d8058fa1c6",
+     "op_hash": "8e0623e3d9f5c21a",
      "ownHandlers": false
     }
    },
@@ -7550,6 +7589,25 @@
        "meta": {}
       },
       {
+       "op": "beat",
+       "type": "help.ui.Section",
+       "fields": {
+        "heading": {
+         "text": "plugins.pentara.pentara.overview.8",
+         "args": {}
+        },
+        "text": {
+         "text": "plugins.pentara.pentara.overview.9",
+         "args": {}
+        },
+        "inline": {
+         "lit": false
+        }
+       },
+       "tags": [],
+       "meta": {}
+      },
+      {
        "op": "choice",
        "options": [
         {
@@ -7584,6 +7642,44 @@
           }
          ],
          "key": "plugins.pentara.pentara.overview.opt.1"
+        },
+        {
+         "label": {
+          "text": "plugins.pentara.pentara.overview.10",
+          "args": {}
+         },
+         "payload": {
+          "rec": "help.ui.Option",
+          "fields": {
+           "label": {
+            "text": "plugins.pentara.pentara.overview.10",
+            "args": {}
+           },
+           "emoji": {
+            "lit": "🛒"
+           },
+           "description": {
+            "lit": null
+           }
+          }
+         },
+         "tags": [],
+         "meta": {},
+         "body": [
+          {
+           "op": "call",
+           "map": "plugins.shops.shops",
+           "args": {}
+          },
+          {
+           "op": "goto",
+           "target": {
+            "self": true
+           },
+           "via": "plugins.pentara.pentara.overview.opt.2"
+          }
+         ],
+         "key": "plugins.pentara.pentara.overview.opt.2"
         },
         {
          "label": {
@@ -7623,15 +7719,15 @@
            "target": {
             "node": "staff"
            },
-           "via": "plugins.pentara.pentara.overview.opt.2"
+           "via": "plugins.pentara.pentara.overview.opt.3"
           }
          ],
-         "key": "plugins.pentara.pentara.overview.opt.2"
+         "key": "plugins.pentara.pentara.overview.opt.3"
         }
        ]
       }
      ],
-     "op_hash": "31c905bfbaa625d7",
+     "op_hash": "53c01b71a7849617",
      "ownHandlers": false
     },
     "faq_doors": {
@@ -7714,7 +7810,7 @@
        "op": "await"
       }
      ],
-     "op_hash": "07dfc78da7647ea6",
+     "op_hash": "aff0c87fe5a5b9fc",
      "ownHandlers": false
     },
     "staff": {
@@ -7849,7 +7945,7 @@
        "op": "await"
       }
      ],
-     "op_hash": "d13a215d10b330c1",
+     "op_hash": "5f382f329edc60c5",
      "ownHandlers": false
     }
    },
@@ -8109,7 +8205,7 @@
        ]
       }
      ],
-     "op_hash": "c1cc6eb6d45a8aef",
+     "op_hash": "6982580af2bb9fa0",
      "ownHandlers": false
     },
     "commands": {
@@ -8269,7 +8365,7 @@
        "op": "await"
       }
      ],
-     "op_hash": "df8c42edc5df5ea5",
+     "op_hash": "9e9049b8ef386999",
      "ownHandlers": false
     },
     "gradients": {
@@ -8389,7 +8485,7 @@
        "op": "await"
       }
      ],
-     "op_hash": "c2c7a00d20f1e4fd",
+     "op_hash": "721a750d6bb252df",
      "ownHandlers": false
     },
     "allowed": {
@@ -8484,7 +8580,7 @@
        "op": "await"
       }
      ],
-     "op_hash": "0fed4acebbc4b512",
+     "op_hash": "987a684304dc424e",
      "ownHandlers": false
     },
     "staff": {
@@ -8576,7 +8672,1590 @@
        "op": "await"
       }
      ],
-     "op_hash": "acba520fca49b9c6",
+     "op_hash": "5034a4edbcda6dac",
+     "ownHandlers": false
+    }
+   },
+   "bubble": []
+  },
+  "plugins.shops.shops": {
+   "params": [],
+   "returns": null,
+   "locals": [],
+   "entry": "overview",
+   "order": [
+    "overview",
+    "setup",
+    "buying",
+    "commands",
+    "faq",
+    "faq_safe",
+    "faq_price",
+    "faq_close",
+    "faq_sales",
+    "faq_multiple",
+    "faq_placed",
+    "staff"
+   ],
+   "nodes": {
+    "overview": {
+     "kind": "help.ui.Page",
+     "payload": {
+      "title": {
+       "text": "plugins.shops.shops.overview.1",
+       "args": {}
+      },
+      "description": {
+       "text": "plugins.shops.shops.overview.2",
+       "args": {}
+      },
+      "color": {
+       "lit": "#00a19b"
+      },
+      "thumbnail": {
+       "lit": null
+      }
+     },
+     "tags": [],
+     "meta": {},
+     "handlers": [
+      {
+       "on": "help.ui.back",
+       "bind": null,
+       "guard": null,
+       "body": [
+        {
+         "op": "goto",
+         "target": {
+          "back": true
+         }
+        }
+       ],
+       "origin": "map",
+       "id": "plugins.shops.shops.h1"
+      },
+      {
+       "on": "help.ui.home",
+       "bind": null,
+       "guard": null,
+       "body": [
+        {
+         "op": "goto",
+         "target": {
+          "end": null
+         }
+        }
+       ],
+       "origin": "map",
+       "id": "plugins.shops.shops.h2"
+      }
+     ],
+     "body": [
+      {
+       "op": "beat",
+       "type": "help.ui.Section",
+       "fields": {
+        "heading": {
+         "text": "plugins.shops.shops.overview.3",
+         "args": {}
+        },
+        "text": {
+         "text": "plugins.shops.shops.overview.4",
+         "args": {}
+        },
+        "inline": {
+         "lit": true
+        }
+       },
+       "tags": [],
+       "meta": {}
+      },
+      {
+       "op": "beat",
+       "type": "help.ui.Section",
+       "fields": {
+        "heading": {
+         "text": "plugins.shops.shops.overview.5",
+         "args": {}
+        },
+        "text": {
+         "text": "plugins.shops.shops.overview.6",
+         "args": {}
+        },
+        "inline": {
+         "lit": true
+        }
+       },
+       "tags": [],
+       "meta": {}
+      },
+      {
+       "op": "beat",
+       "type": "help.ui.Section",
+       "fields": {
+        "heading": {
+         "text": "plugins.shops.shops.overview.7",
+         "args": {}
+        },
+        "text": {
+         "text": "plugins.shops.shops.overview.8",
+         "args": {}
+        },
+        "inline": {
+         "lit": true
+        }
+       },
+       "tags": [],
+       "meta": {}
+      },
+      {
+       "op": "choice",
+       "options": [
+        {
+         "label": {
+          "text": "plugins.shops.shops.overview.9",
+          "args": {}
+         },
+         "payload": {
+          "rec": "help.ui.Option",
+          "fields": {
+           "label": {
+            "text": "plugins.shops.shops.overview.9",
+            "args": {}
+           },
+           "emoji": {
+            "lit": "🏗️"
+           },
+           "description": {
+            "lit": null
+           }
+          }
+         },
+         "tags": [
+          "primary"
+         ],
+         "meta": {},
+         "body": [
+          {
+           "op": "goto",
+           "target": {
+            "node": "setup"
+           },
+           "via": "plugins.shops.shops.overview.opt.1"
+          }
+         ],
+         "key": "plugins.shops.shops.overview.opt.1"
+        },
+        {
+         "label": {
+          "text": "plugins.shops.shops.overview.10",
+          "args": {}
+         },
+         "payload": {
+          "rec": "help.ui.Option",
+          "fields": {
+           "label": {
+            "text": "plugins.shops.shops.overview.10",
+            "args": {}
+           },
+           "emoji": {
+            "lit": "🛍️"
+           },
+           "description": {
+            "lit": null
+           }
+          }
+         },
+         "tags": [],
+         "meta": {},
+         "body": [
+          {
+           "op": "goto",
+           "target": {
+            "node": "buying"
+           },
+           "via": "plugins.shops.shops.overview.opt.2"
+          }
+         ],
+         "key": "plugins.shops.shops.overview.opt.2"
+        },
+        {
+         "label": {
+          "text": "plugins.shops.shops.overview.11",
+          "args": {}
+         },
+         "payload": {
+          "rec": "help.ui.Option",
+          "fields": {
+           "label": {
+            "text": "plugins.shops.shops.overview.11",
+            "args": {}
+           },
+           "emoji": {
+            "lit": "📜"
+           },
+           "description": {
+            "lit": null
+           }
+          }
+         },
+         "tags": [],
+         "meta": {},
+         "body": [
+          {
+           "op": "goto",
+           "target": {
+            "node": "commands"
+           },
+           "via": "plugins.shops.shops.overview.opt.3"
+          }
+         ],
+         "key": "plugins.shops.shops.overview.opt.3"
+        },
+        {
+         "label": {
+          "text": "plugins.shops.shops.overview.12",
+          "args": {}
+         },
+         "payload": {
+          "rec": "help.ui.Option",
+          "fields": {
+           "label": {
+            "text": "plugins.shops.shops.overview.12",
+            "args": {}
+           },
+           "emoji": {
+            "lit": "❓"
+           },
+           "description": {
+            "lit": null
+           }
+          }
+         },
+         "tags": [],
+         "meta": {},
+         "body": [
+          {
+           "op": "goto",
+           "target": {
+            "node": "faq"
+           },
+           "via": "plugins.shops.shops.overview.opt.4"
+          }
+         ],
+         "key": "plugins.shops.shops.overview.opt.4"
+        },
+        {
+         "label": {
+          "text": "plugins.shops.shops.overview.13",
+          "args": {}
+         },
+         "payload": {
+          "rec": "help.ui.Option",
+          "fields": {
+           "label": {
+            "text": "plugins.shops.shops.overview.13",
+            "args": {}
+           },
+           "emoji": {
+            "lit": "🛡️"
+           },
+           "description": {
+            "lit": null
+           }
+          }
+         },
+         "visible": {
+          "query": "help.ui.has_permission",
+          "args": [
+           {
+            "lit": "ManageMessages"
+           }
+          ]
+         },
+         "tags": [
+          "danger"
+         ],
+         "meta": {},
+         "body": [
+          {
+           "op": "goto",
+           "target": {
+            "node": "staff"
+           },
+           "via": "plugins.shops.shops.overview.opt.5"
+          }
+         ],
+         "key": "plugins.shops.shops.overview.opt.5"
+        }
+       ]
+      }
+     ],
+     "op_hash": "c1f280398b0af9e9",
+     "ownHandlers": false
+    },
+    "setup": {
+     "kind": "help.ui.Page",
+     "payload": {
+      "title": {
+       "text": "plugins.shops.shops.setup.1",
+       "args": {}
+      },
+      "description": {
+       "lit": null
+      },
+      "color": {
+       "lit": null
+      },
+      "thumbnail": {
+       "lit": null
+      }
+     },
+     "tags": [],
+     "meta": {},
+     "handlers": [
+      {
+       "on": "help.ui.back",
+       "bind": null,
+       "guard": null,
+       "body": [
+        {
+         "op": "goto",
+         "target": {
+          "back": true
+         }
+        }
+       ],
+       "origin": "map",
+       "id": "plugins.shops.shops.h1"
+      },
+      {
+       "on": "help.ui.home",
+       "bind": null,
+       "guard": null,
+       "body": [
+        {
+         "op": "goto",
+         "target": {
+          "end": null
+         }
+        }
+       ],
+       "origin": "map",
+       "id": "plugins.shops.shops.h2"
+      }
+     ],
+     "body": [
+      {
+       "op": "beat",
+       "type": "help.ui.Section",
+       "fields": {
+        "heading": {
+         "text": "plugins.shops.shops.setup.2",
+         "args": {}
+        },
+        "text": {
+         "text": "plugins.shops.shops.setup.3",
+         "args": {}
+        },
+        "inline": {
+         "lit": false
+        }
+       },
+       "tags": [],
+       "meta": {}
+      },
+      {
+       "op": "beat",
+       "type": "help.ui.Section",
+       "fields": {
+        "heading": {
+         "text": "plugins.shops.shops.setup.4",
+         "args": {}
+        },
+        "text": {
+         "text": "plugins.shops.shops.setup.5",
+         "args": {}
+        },
+        "inline": {
+         "lit": false
+        }
+       },
+       "tags": [],
+       "meta": {}
+      },
+      {
+       "op": "beat",
+       "type": "help.ui.Section",
+       "fields": {
+        "heading": {
+         "text": "plugins.shops.shops.setup.6",
+         "args": {}
+        },
+        "text": {
+         "text": "plugins.shops.shops.setup.7",
+         "args": {}
+        },
+        "inline": {
+         "lit": false
+        }
+       },
+       "tags": [],
+       "meta": {}
+      },
+      {
+       "op": "beat",
+       "type": "help.ui.Section",
+       "fields": {
+        "heading": {
+         "text": "plugins.shops.shops.setup.8",
+         "args": {}
+        },
+        "text": {
+         "text": "plugins.shops.shops.setup.9",
+         "args": {}
+        },
+        "inline": {
+         "lit": false
+        }
+       },
+       "tags": [],
+       "meta": {}
+      },
+      {
+       "op": "beat",
+       "type": "help.ui.Para",
+       "fields": {
+        "text": {
+         "text": "plugins.shops.shops.setup.10",
+         "args": {}
+        }
+       },
+       "tags": [],
+       "meta": {}
+      },
+      {
+       "op": "beat",
+       "type": "help.ui.Tip",
+       "fields": {
+        "text": {
+         "text": "plugins.shops.shops.setup.11",
+         "args": {}
+        }
+       },
+       "tags": [],
+       "meta": {}
+      },
+      {
+       "op": "beat",
+       "type": "help.ui.Warning",
+       "fields": {
+        "text": {
+         "text": "plugins.shops.shops.setup.12",
+         "args": {}
+        }
+       },
+       "tags": [],
+       "meta": {}
+      },
+      {
+       "op": "await"
+      }
+     ],
+     "op_hash": "e46bf14d10a2c1c2",
+     "ownHandlers": false
+    },
+    "buying": {
+     "kind": "help.ui.Page",
+     "payload": {
+      "title": {
+       "text": "plugins.shops.shops.buying.1",
+       "args": {}
+      },
+      "description": {
+       "lit": null
+      },
+      "color": {
+       "lit": null
+      },
+      "thumbnail": {
+       "lit": null
+      }
+     },
+     "tags": [],
+     "meta": {},
+     "handlers": [
+      {
+       "on": "help.ui.back",
+       "bind": null,
+       "guard": null,
+       "body": [
+        {
+         "op": "goto",
+         "target": {
+          "back": true
+         }
+        }
+       ],
+       "origin": "map",
+       "id": "plugins.shops.shops.h1"
+      },
+      {
+       "on": "help.ui.home",
+       "bind": null,
+       "guard": null,
+       "body": [
+        {
+         "op": "goto",
+         "target": {
+          "end": null
+         }
+        }
+       ],
+       "origin": "map",
+       "id": "plugins.shops.shops.h2"
+      }
+     ],
+     "body": [
+      {
+       "op": "beat",
+       "type": "help.ui.Para",
+       "fields": {
+        "text": {
+         "text": "plugins.shops.shops.buying.2",
+         "args": {}
+        }
+       },
+       "tags": [],
+       "meta": {}
+      },
+      {
+       "op": "beat",
+       "type": "help.ui.Para",
+       "fields": {
+        "text": {
+         "text": "plugins.shops.shops.buying.3",
+         "args": {}
+        }
+       },
+       "tags": [],
+       "meta": {}
+      },
+      {
+       "op": "beat",
+       "type": "help.ui.Section",
+       "fields": {
+        "heading": {
+         "text": "plugins.shops.shops.buying.4",
+         "args": {}
+        },
+        "text": {
+         "text": "plugins.shops.shops.buying.5",
+         "args": {}
+        },
+        "inline": {
+         "lit": true
+        }
+       },
+       "tags": [],
+       "meta": {}
+      },
+      {
+       "op": "beat",
+       "type": "help.ui.Section",
+       "fields": {
+        "heading": {
+         "text": "plugins.shops.shops.buying.6",
+         "args": {}
+        },
+        "text": {
+         "text": "plugins.shops.shops.buying.7",
+         "args": {}
+        },
+        "inline": {
+         "lit": true
+        }
+       },
+       "tags": [],
+       "meta": {}
+      },
+      {
+       "op": "beat",
+       "type": "help.ui.Tip",
+       "fields": {
+        "text": {
+         "text": "plugins.shops.shops.buying.8",
+         "args": {}
+        }
+       },
+       "tags": [],
+       "meta": {}
+      },
+      {
+       "op": "await"
+      }
+     ],
+     "op_hash": "8d505d1a0d77f44f",
+     "ownHandlers": false
+    },
+    "commands": {
+     "kind": "help.ui.Page",
+     "payload": {
+      "title": {
+       "text": "plugins.shops.shops.commands.1",
+       "args": {}
+      },
+      "description": {
+       "lit": null
+      },
+      "color": {
+       "lit": null
+      },
+      "thumbnail": {
+       "lit": null
+      }
+     },
+     "tags": [],
+     "meta": {},
+     "handlers": [
+      {
+       "on": "help.ui.back",
+       "bind": null,
+       "guard": null,
+       "body": [
+        {
+         "op": "goto",
+         "target": {
+          "back": true
+         }
+        }
+       ],
+       "origin": "map",
+       "id": "plugins.shops.shops.h1"
+      },
+      {
+       "on": "help.ui.home",
+       "bind": null,
+       "guard": null,
+       "body": [
+        {
+         "op": "goto",
+         "target": {
+          "end": null
+         }
+        }
+       ],
+       "origin": "map",
+       "id": "plugins.shops.shops.h2"
+      }
+     ],
+     "body": [
+      {
+       "op": "beat",
+       "type": "help.ui.Command",
+       "fields": {
+        "usage": {
+         "lit": "/shop"
+        },
+        "text": {
+         "text": "plugins.shops.shops.commands.2",
+         "args": {}
+        },
+        "permission": {
+         "lit": "pentara.shop"
+        },
+        "aliases": {
+         "lit": []
+        }
+       },
+       "tags": [],
+       "meta": {}
+      },
+      {
+       "op": "beat",
+       "type": "help.ui.Command",
+       "fields": {
+        "usage": {
+         "lit": "/shop create <price item> <price amount> <item> <amount>"
+        },
+        "text": {
+         "text": "plugins.shops.shops.commands.3",
+         "args": {}
+        },
+        "permission": {
+         "lit": "pentara.shop"
+        },
+        "aliases": {
+         "lit": []
+        }
+       },
+       "tags": [],
+       "meta": {}
+      },
+      {
+       "op": "beat",
+       "type": "help.ui.Command",
+       "fields": {
+        "usage": {
+         "lit": "/shop cancel"
+        },
+        "text": {
+         "text": "plugins.shops.shops.commands.4",
+         "args": {}
+        },
+        "permission": {
+         "lit": "pentara.shop"
+        },
+        "aliases": {
+         "lit": []
+        }
+       },
+       "tags": [],
+       "meta": {}
+      },
+      {
+       "op": "beat",
+       "type": "help.ui.Command",
+       "fields": {
+        "usage": {
+         "lit": "/shop list"
+        },
+        "text": {
+         "text": "plugins.shops.shops.commands.5",
+         "args": {}
+        },
+        "permission": {
+         "lit": "pentara.shop"
+        },
+        "aliases": {
+         "lit": []
+        }
+       },
+       "tags": [],
+       "meta": {}
+      },
+      {
+       "op": "beat",
+       "type": "help.ui.Tip",
+       "fields": {
+        "text": {
+         "text": "plugins.shops.shops.commands.6",
+         "args": {}
+        }
+       },
+       "tags": [],
+       "meta": {}
+      },
+      {
+       "op": "await"
+      }
+     ],
+     "op_hash": "6226540e0fab9661",
+     "ownHandlers": false
+    },
+    "faq": {
+     "kind": "help.ui.Page",
+     "payload": {
+      "title": {
+       "text": "plugins.shops.shops.faq.1",
+       "args": {}
+      },
+      "description": {
+       "lit": null
+      },
+      "color": {
+       "lit": null
+      },
+      "thumbnail": {
+       "lit": null
+      }
+     },
+     "tags": [],
+     "meta": {},
+     "handlers": [
+      {
+       "on": "help.ui.back",
+       "bind": null,
+       "guard": null,
+       "body": [
+        {
+         "op": "goto",
+         "target": {
+          "back": true
+         }
+        }
+       ],
+       "origin": "map",
+       "id": "plugins.shops.shops.h1"
+      },
+      {
+       "on": "help.ui.home",
+       "bind": null,
+       "guard": null,
+       "body": [
+        {
+         "op": "goto",
+         "target": {
+          "end": null
+         }
+        }
+       ],
+       "origin": "map",
+       "id": "plugins.shops.shops.h2"
+      }
+     ],
+     "body": [
+      {
+       "op": "choice",
+       "options": [
+        {
+         "label": {
+          "text": "plugins.shops.shops.faq.2",
+          "args": {}
+         },
+         "payload": {
+          "rec": "help.ui.Option",
+          "fields": {
+           "label": {
+            "text": "plugins.shops.shops.faq.2",
+            "args": {}
+           },
+           "emoji": {
+            "lit": null
+           },
+           "description": {
+            "lit": null
+           }
+          }
+         },
+         "tags": [],
+         "meta": {},
+         "body": [
+          {
+           "op": "goto",
+           "target": {
+            "node": "faq_safe"
+           },
+           "via": "plugins.shops.shops.faq.opt.1"
+          }
+         ],
+         "key": "plugins.shops.shops.faq.opt.1"
+        },
+        {
+         "label": {
+          "text": "plugins.shops.shops.faq.3",
+          "args": {}
+         },
+         "payload": {
+          "rec": "help.ui.Option",
+          "fields": {
+           "label": {
+            "text": "plugins.shops.shops.faq.3",
+            "args": {}
+           },
+           "emoji": {
+            "lit": null
+           },
+           "description": {
+            "lit": null
+           }
+          }
+         },
+         "tags": [],
+         "meta": {},
+         "body": [
+          {
+           "op": "goto",
+           "target": {
+            "node": "faq_price"
+           },
+           "via": "plugins.shops.shops.faq.opt.2"
+          }
+         ],
+         "key": "plugins.shops.shops.faq.opt.2"
+        },
+        {
+         "label": {
+          "text": "plugins.shops.shops.faq.4",
+          "args": {}
+         },
+         "payload": {
+          "rec": "help.ui.Option",
+          "fields": {
+           "label": {
+            "text": "plugins.shops.shops.faq.4",
+            "args": {}
+           },
+           "emoji": {
+            "lit": null
+           },
+           "description": {
+            "lit": null
+           }
+          }
+         },
+         "tags": [],
+         "meta": {},
+         "body": [
+          {
+           "op": "goto",
+           "target": {
+            "node": "faq_close"
+           },
+           "via": "plugins.shops.shops.faq.opt.3"
+          }
+         ],
+         "key": "plugins.shops.shops.faq.opt.3"
+        },
+        {
+         "label": {
+          "text": "plugins.shops.shops.faq.5",
+          "args": {}
+         },
+         "payload": {
+          "rec": "help.ui.Option",
+          "fields": {
+           "label": {
+            "text": "plugins.shops.shops.faq.5",
+            "args": {}
+           },
+           "emoji": {
+            "lit": null
+           },
+           "description": {
+            "lit": null
+           }
+          }
+         },
+         "tags": [],
+         "meta": {},
+         "body": [
+          {
+           "op": "goto",
+           "target": {
+            "node": "faq_sales"
+           },
+           "via": "plugins.shops.shops.faq.opt.4"
+          }
+         ],
+         "key": "plugins.shops.shops.faq.opt.4"
+        },
+        {
+         "label": {
+          "text": "plugins.shops.shops.faq.6",
+          "args": {}
+         },
+         "payload": {
+          "rec": "help.ui.Option",
+          "fields": {
+           "label": {
+            "text": "plugins.shops.shops.faq.6",
+            "args": {}
+           },
+           "emoji": {
+            "lit": null
+           },
+           "description": {
+            "lit": null
+           }
+          }
+         },
+         "tags": [],
+         "meta": {},
+         "body": [
+          {
+           "op": "goto",
+           "target": {
+            "node": "faq_multiple"
+           },
+           "via": "plugins.shops.shops.faq.opt.5"
+          }
+         ],
+         "key": "plugins.shops.shops.faq.opt.5"
+        },
+        {
+         "label": {
+          "text": "plugins.shops.shops.faq.7",
+          "args": {}
+         },
+         "payload": {
+          "rec": "help.ui.Option",
+          "fields": {
+           "label": {
+            "text": "plugins.shops.shops.faq.7",
+            "args": {}
+           },
+           "emoji": {
+            "lit": null
+           },
+           "description": {
+            "lit": null
+           }
+          }
+         },
+         "tags": [],
+         "meta": {},
+         "body": [
+          {
+           "op": "goto",
+           "target": {
+            "node": "faq_placed"
+           },
+           "via": "plugins.shops.shops.faq.opt.6"
+          }
+         ],
+         "key": "plugins.shops.shops.faq.opt.6"
+        }
+       ]
+      }
+     ],
+     "op_hash": "17d3307270ce663c",
+     "ownHandlers": false
+    },
+    "faq_safe": {
+     "kind": "help.ui.Page",
+     "payload": {
+      "title": {
+       "text": "plugins.shops.shops.faq_safe.1",
+       "args": {}
+      },
+      "description": {
+       "lit": null
+      },
+      "color": {
+       "lit": null
+      },
+      "thumbnail": {
+       "lit": null
+      }
+     },
+     "tags": [],
+     "meta": {},
+     "handlers": [
+      {
+       "on": "help.ui.back",
+       "bind": null,
+       "guard": null,
+       "body": [
+        {
+         "op": "goto",
+         "target": {
+          "back": true
+         }
+        }
+       ],
+       "origin": "map",
+       "id": "plugins.shops.shops.h1"
+      },
+      {
+       "on": "help.ui.home",
+       "bind": null,
+       "guard": null,
+       "body": [
+        {
+         "op": "goto",
+         "target": {
+          "end": null
+         }
+        }
+       ],
+       "origin": "map",
+       "id": "plugins.shops.shops.h2"
+      }
+     ],
+     "body": [
+      {
+       "op": "beat",
+       "type": "help.ui.Para",
+       "fields": {
+        "text": {
+         "text": "plugins.shops.shops.faq_safe.2",
+         "args": {}
+        }
+       },
+       "tags": [],
+       "meta": {}
+      },
+      {
+       "op": "beat",
+       "type": "help.ui.Para",
+       "fields": {
+        "text": {
+         "text": "plugins.shops.shops.faq_safe.3",
+         "args": {}
+        }
+       },
+       "tags": [],
+       "meta": {}
+      },
+      {
+       "op": "await"
+      }
+     ],
+     "op_hash": "a3ae6c346aaf7d4a",
+     "ownHandlers": false
+    },
+    "faq_price": {
+     "kind": "help.ui.Page",
+     "payload": {
+      "title": {
+       "text": "plugins.shops.shops.faq_price.1",
+       "args": {}
+      },
+      "description": {
+       "lit": null
+      },
+      "color": {
+       "lit": null
+      },
+      "thumbnail": {
+       "lit": null
+      }
+     },
+     "tags": [],
+     "meta": {},
+     "handlers": [
+      {
+       "on": "help.ui.back",
+       "bind": null,
+       "guard": null,
+       "body": [
+        {
+         "op": "goto",
+         "target": {
+          "back": true
+         }
+        }
+       ],
+       "origin": "map",
+       "id": "plugins.shops.shops.h1"
+      },
+      {
+       "on": "help.ui.home",
+       "bind": null,
+       "guard": null,
+       "body": [
+        {
+         "op": "goto",
+         "target": {
+          "end": null
+         }
+        }
+       ],
+       "origin": "map",
+       "id": "plugins.shops.shops.h2"
+      }
+     ],
+     "body": [
+      {
+       "op": "beat",
+       "type": "help.ui.Para",
+       "fields": {
+        "text": {
+         "text": "plugins.shops.shops.faq_price.2",
+         "args": {}
+        }
+       },
+       "tags": [],
+       "meta": {}
+      },
+      {
+       "op": "await"
+      }
+     ],
+     "op_hash": "bd798ea2cf60f859",
+     "ownHandlers": false
+    },
+    "faq_close": {
+     "kind": "help.ui.Page",
+     "payload": {
+      "title": {
+       "text": "plugins.shops.shops.faq_close.1",
+       "args": {}
+      },
+      "description": {
+       "lit": null
+      },
+      "color": {
+       "lit": null
+      },
+      "thumbnail": {
+       "lit": null
+      }
+     },
+     "tags": [],
+     "meta": {},
+     "handlers": [
+      {
+       "on": "help.ui.back",
+       "bind": null,
+       "guard": null,
+       "body": [
+        {
+         "op": "goto",
+         "target": {
+          "back": true
+         }
+        }
+       ],
+       "origin": "map",
+       "id": "plugins.shops.shops.h1"
+      },
+      {
+       "on": "help.ui.home",
+       "bind": null,
+       "guard": null,
+       "body": [
+        {
+         "op": "goto",
+         "target": {
+          "end": null
+         }
+        }
+       ],
+       "origin": "map",
+       "id": "plugins.shops.shops.h2"
+      }
+     ],
+     "body": [
+      {
+       "op": "beat",
+       "type": "help.ui.Para",
+       "fields": {
+        "text": {
+         "text": "plugins.shops.shops.faq_close.2",
+         "args": {}
+        }
+       },
+       "tags": [],
+       "meta": {}
+      },
+      {
+       "op": "beat",
+       "type": "help.ui.Warning",
+       "fields": {
+        "text": {
+         "text": "plugins.shops.shops.faq_close.3",
+         "args": {}
+        }
+       },
+       "tags": [],
+       "meta": {}
+      },
+      {
+       "op": "await"
+      }
+     ],
+     "op_hash": "8452b45a956a508c",
+     "ownHandlers": false
+    },
+    "faq_sales": {
+     "kind": "help.ui.Page",
+     "payload": {
+      "title": {
+       "text": "plugins.shops.shops.faq_sales.1",
+       "args": {}
+      },
+      "description": {
+       "lit": null
+      },
+      "color": {
+       "lit": null
+      },
+      "thumbnail": {
+       "lit": null
+      }
+     },
+     "tags": [],
+     "meta": {},
+     "handlers": [
+      {
+       "on": "help.ui.back",
+       "bind": null,
+       "guard": null,
+       "body": [
+        {
+         "op": "goto",
+         "target": {
+          "back": true
+         }
+        }
+       ],
+       "origin": "map",
+       "id": "plugins.shops.shops.h1"
+      },
+      {
+       "on": "help.ui.home",
+       "bind": null,
+       "guard": null,
+       "body": [
+        {
+         "op": "goto",
+         "target": {
+          "end": null
+         }
+        }
+       ],
+       "origin": "map",
+       "id": "plugins.shops.shops.h2"
+      }
+     ],
+     "body": [
+      {
+       "op": "beat",
+       "type": "help.ui.Para",
+       "fields": {
+        "text": {
+         "text": "plugins.shops.shops.faq_sales.2",
+         "args": {}
+        }
+       },
+       "tags": [],
+       "meta": {}
+      },
+      {
+       "op": "beat",
+       "type": "help.ui.Para",
+       "fields": {
+        "text": {
+         "text": "plugins.shops.shops.faq_sales.3",
+         "args": {}
+        }
+       },
+       "tags": [],
+       "meta": {}
+      },
+      {
+       "op": "await"
+      }
+     ],
+     "op_hash": "3e6580a099d7c421",
+     "ownHandlers": false
+    },
+    "faq_multiple": {
+     "kind": "help.ui.Page",
+     "payload": {
+      "title": {
+       "text": "plugins.shops.shops.faq_multiple.1",
+       "args": {}
+      },
+      "description": {
+       "lit": null
+      },
+      "color": {
+       "lit": null
+      },
+      "thumbnail": {
+       "lit": null
+      }
+     },
+     "tags": [],
+     "meta": {},
+     "handlers": [
+      {
+       "on": "help.ui.back",
+       "bind": null,
+       "guard": null,
+       "body": [
+        {
+         "op": "goto",
+         "target": {
+          "back": true
+         }
+        }
+       ],
+       "origin": "map",
+       "id": "plugins.shops.shops.h1"
+      },
+      {
+       "on": "help.ui.home",
+       "bind": null,
+       "guard": null,
+       "body": [
+        {
+         "op": "goto",
+         "target": {
+          "end": null
+         }
+        }
+       ],
+       "origin": "map",
+       "id": "plugins.shops.shops.h2"
+      }
+     ],
+     "body": [
+      {
+       "op": "beat",
+       "type": "help.ui.Para",
+       "fields": {
+        "text": {
+         "text": "plugins.shops.shops.faq_multiple.2",
+         "args": {}
+        }
+       },
+       "tags": [],
+       "meta": {}
+      },
+      {
+       "op": "await"
+      }
+     ],
+     "op_hash": "905278c65df83298",
+     "ownHandlers": false
+    },
+    "faq_placed": {
+     "kind": "help.ui.Page",
+     "payload": {
+      "title": {
+       "text": "plugins.shops.shops.faq_placed.1",
+       "args": {}
+      },
+      "description": {
+       "lit": null
+      },
+      "color": {
+       "lit": null
+      },
+      "thumbnail": {
+       "lit": null
+      }
+     },
+     "tags": [],
+     "meta": {},
+     "handlers": [
+      {
+       "on": "help.ui.back",
+       "bind": null,
+       "guard": null,
+       "body": [
+        {
+         "op": "goto",
+         "target": {
+          "back": true
+         }
+        }
+       ],
+       "origin": "map",
+       "id": "plugins.shops.shops.h1"
+      },
+      {
+       "on": "help.ui.home",
+       "bind": null,
+       "guard": null,
+       "body": [
+        {
+         "op": "goto",
+         "target": {
+          "end": null
+         }
+        }
+       ],
+       "origin": "map",
+       "id": "plugins.shops.shops.h2"
+      }
+     ],
+     "body": [
+      {
+       "op": "beat",
+       "type": "help.ui.Para",
+       "fields": {
+        "text": {
+         "text": "plugins.shops.shops.faq_placed.2",
+         "args": {}
+        }
+       },
+       "tags": [],
+       "meta": {}
+      },
+      {
+       "op": "await"
+      }
+     ],
+     "op_hash": "6d6da5e79a3c7521",
+     "ownHandlers": false
+    },
+    "staff": {
+     "kind": "help.ui.Page",
+     "payload": {
+      "title": {
+       "text": "plugins.shops.shops.staff.1",
+       "args": {}
+      },
+      "description": {
+       "text": "plugins.shops.shops.staff.2",
+       "args": {}
+      },
+      "color": {
+       "lit": null
+      },
+      "thumbnail": {
+       "lit": null
+      }
+     },
+     "tags": [],
+     "meta": {},
+     "handlers": [
+      {
+       "on": "help.ui.back",
+       "bind": null,
+       "guard": null,
+       "body": [
+        {
+         "op": "goto",
+         "target": {
+          "back": true
+         }
+        }
+       ],
+       "origin": "map",
+       "id": "plugins.shops.shops.h1"
+      },
+      {
+       "on": "help.ui.home",
+       "bind": null,
+       "guard": null,
+       "body": [
+        {
+         "op": "goto",
+         "target": {
+          "end": null
+         }
+        }
+       ],
+       "origin": "map",
+       "id": "plugins.shops.shops.h2"
+      }
+     ],
+     "body": [
+      {
+       "op": "beat",
+       "type": "help.ui.Para",
+       "fields": {
+        "text": {
+         "text": "plugins.shops.shops.staff.3",
+         "args": {}
+        }
+       },
+       "tags": [],
+       "meta": {}
+      },
+      {
+       "op": "beat",
+       "type": "help.ui.Warning",
+       "fields": {
+        "text": {
+         "text": "plugins.shops.shops.staff.4",
+         "args": {}
+        }
+       },
+       "tags": [],
+       "meta": {}
+      },
+      {
+       "op": "await"
+      }
+     ],
+     "op_hash": "a0ed00672c465a04",
      "ownHandlers": false
     }
    },
@@ -8826,7 +10505,7 @@
        ]
       }
      ],
-     "op_hash": "ae3712f19fe48916",
+     "op_hash": "640b7cbd5f1af725",
      "ownHandlers": false
     },
     "commands": {
@@ -9094,7 +10773,7 @@
        "op": "await"
       }
      ],
-     "op_hash": "cf9281242d28d6c8",
+     "op_hash": "0236758276b50462",
      "ownHandlers": false
     },
     "url": {
@@ -9213,7 +10892,7 @@
        "op": "await"
       }
      ],
-     "op_hash": "87bdec5f3c70379c",
+     "op_hash": "a7bfe7c74978f9e5",
      "ownHandlers": false
     },
     "favourites": {
@@ -9356,7 +11035,7 @@
        "op": "await"
       }
      ],
-     "op_hash": "4f48e46ff10dab13",
+     "op_hash": "066816b598f6dc5f",
      "ownHandlers": false
     },
     "faq": {
@@ -9427,7 +11106,7 @@
        "op": "await"
       }
      ],
-     "op_hash": "8d2ed04cbb4b8dbf",
+     "op_hash": "b54725029618a18c",
      "ownHandlers": false
     }
    },
@@ -9757,7 +11436,7 @@
        ]
       }
      ],
-     "op_hash": "5983979f9ecfc92c",
+     "op_hash": "951c3ecf13276ed1",
      "ownHandlers": false
     },
     "commands": {
@@ -9954,7 +11633,7 @@
        "op": "await"
       }
      ],
-     "op_hash": "bfed281c8dc72187",
+     "op_hash": "daf2fd0a8ae4208f",
      "ownHandlers": false
     },
     "sharing": {
@@ -10080,7 +11759,7 @@
        "op": "await"
       }
      ],
-     "op_hash": "1965844a8007c83c",
+     "op_hash": "ca5592862afe0e05",
      "ownHandlers": false
     },
     "tags": {
@@ -10203,7 +11882,7 @@
        "op": "await"
       }
      ],
-     "op_hash": "700cb6c50c3ba3ee",
+     "op_hash": "6022bbbf5cce0090",
      "ownHandlers": false
     },
     "faq": {
@@ -10429,7 +12108,7 @@
        ]
       }
      ],
-     "op_hash": "a9c8052d6c32b673",
+     "op_hash": "0941a9ea8db18d62",
      "ownHandlers": false
     },
     "faq_default": {
@@ -10500,7 +12179,7 @@
        "op": "await"
       }
      ],
-     "op_hash": "203da37ff0ebe49d",
+     "op_hash": "5f785f0cafec06fd",
      "ownHandlers": false
     },
     "faq_unsafe": {
@@ -10583,7 +12262,7 @@
        "op": "await"
       }
      ],
-     "op_hash": "254fe1aa6c94839f",
+     "op_hash": "5899be4c30b157db",
      "ownHandlers": false
     },
     "faq_moved": {
@@ -10654,7 +12333,7 @@
        "op": "await"
       }
      ],
-     "op_hash": "5f123c0fea455434",
+     "op_hash": "cb617fb26e4efb1c",
      "ownHandlers": false
     },
     "faq_limit": {
@@ -10725,7 +12404,7 @@
        "op": "await"
       }
      ],
-     "op_hash": "0c708af1d96de9c9",
+     "op_hash": "0066262353959695",
      "ownHandlers": false
     },
     "faq_move": {
@@ -10808,7 +12487,7 @@
        "op": "await"
       }
      ],
-     "op_hash": "3f99881c741dff4a",
+     "op_hash": "08cd755ae5c9eac0",
      "ownHandlers": false
     },
     "staff": {
@@ -11006,7 +12685,7 @@
        "op": "await"
       }
      ],
-     "op_hash": "fda9ad906da4f803",
+     "op_hash": "2c2cd567ef574109",
      "ownHandlers": false
     }
    },
@@ -11280,7 +12959,7 @@
        ]
       }
      ],
-     "op_hash": "719a83715539db37",
+     "op_hash": "b0358e42300f7f61",
      "ownHandlers": false
     },
     "commands": {
@@ -11414,7 +13093,7 @@
        "op": "await"
       }
      ],
-     "op_hash": "58004e635bba66d6",
+     "op_hash": "0a982580f8694f24",
      "ownHandlers": false
     },
     "tools": {
@@ -11599,7 +13278,7 @@
        "op": "await"
       }
      ],
-     "op_hash": "4a2e877ba4fc32a3",
+     "op_hash": "da6b1b04a75abd8e",
      "ownHandlers": false
     },
     "patterns": {
@@ -11739,7 +13418,7 @@
        "op": "await"
       }
      ],
-     "op_hash": "d2ed49a2301bb32a",
+     "op_hash": "8b54ee38760bc8bd",
      "ownHandlers": false
     },
     "modes": {
@@ -11920,7 +13599,7 @@
        "op": "await"
       }
      ],
-     "op_hash": "d4db5ddd67dd2a20",
+     "op_hash": "95f0f10d65f423c0",
      "ownHandlers": false
     }
    },
@@ -11934,7 +13613,7 @@
    "context": {
     "node": "menu",
     "file": "src/help/menu.carto",
-    "line": 20
+    "line": 19
    },
    "hash": "7672c4"
   },
@@ -11944,7 +13623,7 @@
    "context": {
     "node": "menu",
     "file": "src/help/menu.carto",
-    "line": 33
+    "line": 32
    },
    "hash": "9b6319"
   },
@@ -11954,7 +13633,7 @@
    "context": {
     "node": "menu",
     "file": "src/help/menu.carto",
-    "line": 33
+    "line": 32
    },
    "hash": "91fa3e"
   },
@@ -11964,7 +13643,7 @@
    "context": {
     "node": "menu",
     "file": "src/help/menu.carto",
-    "line": 36
+    "line": 35
    },
    "hash": "205699"
   },
@@ -11974,7 +13653,7 @@
    "context": {
     "node": "menu",
     "file": "src/help/menu.carto",
-    "line": 36
+    "line": 35
    },
    "hash": "a4fdd2"
   },
@@ -11984,7 +13663,7 @@
    "context": {
     "node": "menu",
     "file": "src/help/menu.carto",
-    "line": 39
+    "line": 38
    },
    "hash": "eaf44d"
   },
@@ -11994,7 +13673,7 @@
    "context": {
     "node": "menu",
     "file": "src/help/menu.carto",
-    "line": 39
+    "line": 38
    },
    "hash": "1c3f19"
   },
@@ -12004,7 +13683,7 @@
    "context": {
     "node": "menu",
     "file": "src/help/menu.carto",
-    "line": 42
+    "line": 41
    },
    "hash": "f12d9d"
   },
@@ -12014,7 +13693,7 @@
    "context": {
     "node": "menu",
     "file": "src/help/menu.carto",
-    "line": 42
+    "line": 41
    },
    "hash": "32c1c1"
   },
@@ -12024,19 +13703,19 @@
    "context": {
     "node": "menu",
     "file": "src/help/menu.carto",
-    "line": 45
+    "line": 47
    },
    "hash": "99ef63"
   },
   "help.menu.pluginhelp.menu.19": {
-   "source": "Double doors and other server features",
+   "source": "Sell items from a locked chest, or buy from someone's shop",
    "placeholders": [],
    "context": {
     "node": "menu",
     "file": "src/help/menu.carto",
-    "line": 45
+    "line": 44
    },
-   "hash": "9d99ee"
+   "hash": "37ab28"
   },
   "help.menu.pluginhelp.menu.2": {
    "source": "Pick a plugin to see what it does and how to use it.",
@@ -12044,7 +13723,7 @@
    "context": {
     "node": "menu",
     "file": "src/help/menu.carto",
-    "line": 21
+    "line": 20
    },
    "hash": "518000"
   },
@@ -12054,7 +13733,7 @@
    "context": {
     "node": "menu",
     "file": "src/help/menu.carto",
-    "line": 48
+    "line": 50
    },
    "hash": "875e05"
   },
@@ -12064,7 +13743,7 @@
    "context": {
     "node": "menu",
     "file": "src/help/menu.carto",
-    "line": 48
+    "line": 50
    },
    "hash": "afa72d"
   },
@@ -12074,7 +13753,7 @@
    "context": {
     "node": "menu",
     "file": "src/help/menu.carto",
-    "line": 51
+    "line": 53
    },
    "hash": "66906e"
   },
@@ -12084,9 +13763,29 @@
    "context": {
     "node": "menu",
     "file": "src/help/menu.carto",
-    "line": 51
+    "line": 53
    },
    "hash": "4b3e6a"
+  },
+  "help.menu.pluginhelp.menu.24": {
+   "source": "Chest Shops",
+   "placeholders": [],
+   "context": {
+    "node": "menu",
+    "file": "src/help/menu.carto",
+    "line": 44
+   },
+   "hash": "8399eb"
+  },
+  "help.menu.pluginhelp.menu.25": {
+   "source": "Double doors, chest shops and other server features",
+   "placeholders": [],
+   "context": {
+    "node": "menu",
+    "file": "src/help/menu.carto",
+    "line": 47
+   },
+   "hash": "cc9fe6"
   },
   "help.menu.pluginhelp.menu.3": {
    "source": "You can come back here any time with the 🏠 button.",
@@ -12094,7 +13793,7 @@
    "context": {
     "node": "menu",
     "file": "src/help/menu.carto",
-    "line": 22
+    "line": 21
    },
    "hash": "5414f0"
   },
@@ -12104,7 +13803,7 @@
    "context": {
     "node": "menu",
     "file": "src/help/menu.carto",
-    "line": 24
+    "line": 23
    },
    "hash": "fbb041"
   },
@@ -12114,7 +13813,7 @@
    "context": {
     "node": "menu",
     "file": "src/help/menu.carto",
-    "line": 24
+    "line": 23
    },
    "hash": "56c000"
   },
@@ -12124,7 +13823,7 @@
    "context": {
     "node": "menu",
     "file": "src/help/menu.carto",
-    "line": 27
+    "line": 26
    },
    "hash": "28104b"
   },
@@ -12134,7 +13833,7 @@
    "context": {
     "node": "menu",
     "file": "src/help/menu.carto",
-    "line": 27
+    "line": 26
    },
    "hash": "dddb98"
   },
@@ -12144,7 +13843,7 @@
    "context": {
     "node": "menu",
     "file": "src/help/menu.carto",
-    "line": 30
+    "line": 29
    },
    "hash": "c2f65e"
   },
@@ -12154,7 +13853,7 @@
    "context": {
     "node": "menu",
     "file": "src/help/menu.carto",
-    "line": 30
+    "line": 29
    },
    "hash": "91f4ce"
   },
@@ -12164,7 +13863,7 @@
    "context": {
     "node": "overview",
     "file": "src/plugins/afk.carto",
-    "line": 11
+    "line": 10
    },
    "hash": "c0722c"
   },
@@ -12174,7 +13873,7 @@
    "context": {
     "node": "overview",
     "file": "src/plugins/afk.carto",
-    "line": 12
+    "line": 11
    },
    "hash": "db1d1d"
   },
@@ -12184,7 +13883,7 @@
    "context": {
     "node": "overview",
     "file": "src/plugins/afk.carto",
-    "line": 14
+    "line": 13
    },
    "hash": "9cd23a"
   },
@@ -12194,7 +13893,7 @@
    "context": {
     "node": "overview",
     "file": "src/plugins/afk.carto",
-    "line": 15
+    "line": 14
    },
    "hash": "d461a4"
   },
@@ -12204,7 +13903,7 @@
    "context": {
     "node": "overview",
     "file": "src/plugins/afk.carto",
-    "line": 15
+    "line": 14
    },
    "hash": "b860bd"
   },
@@ -12214,7 +13913,7 @@
    "context": {
     "node": "overview",
     "file": "src/plugins/afk.carto",
-    "line": 16
+    "line": 15
    },
    "hash": "a93136"
   },
@@ -12224,7 +13923,7 @@
    "context": {
     "node": "overview",
     "file": "src/plugins/afk.carto",
-    "line": 16
+    "line": 15
    },
    "hash": "bb839b"
   },
@@ -12234,7 +13933,7 @@
    "context": {
     "node": "overview",
     "file": "src/plugins/afk.carto",
-    "line": 17
+    "line": 16
    },
    "hash": "b6ff27"
   },
@@ -12244,7 +13943,7 @@
    "context": {
     "node": "overview",
     "file": "src/plugins/afk.carto",
-    "line": 18
+    "line": 17
    },
    "hash": "e83a5f"
   },
@@ -12254,7 +13953,7 @@
    "context": {
     "node": "altar",
     "file": "src/plugins/attune.carto",
-    "line": 81
+    "line": 80
    },
    "hash": "248dc3"
   },
@@ -12264,7 +13963,7 @@
    "context": {
     "node": "altar",
     "file": "src/plugins/attune.carto",
-    "line": 82
+    "line": 81
    },
    "hash": "aec693"
   },
@@ -12274,7 +13973,7 @@
    "context": {
     "node": "altar",
     "file": "src/plugins/attune.carto",
-    "line": 82
+    "line": 81
    },
    "hash": "a6513d"
   },
@@ -12284,7 +13983,7 @@
    "context": {
     "node": "altar",
     "file": "src/plugins/attune.carto",
-    "line": 83
+    "line": 82
    },
    "hash": "3a2eb5"
   },
@@ -12294,7 +13993,7 @@
    "context": {
     "node": "altar",
     "file": "src/plugins/attune.carto",
-    "line": 84
+    "line": 83
    },
    "hash": "d36cbf"
   },
@@ -12304,7 +14003,7 @@
    "context": {
     "node": "altar",
     "file": "src/plugins/attune.carto",
-    "line": 85
+    "line": 84
    },
    "hash": "f0d398"
   },
@@ -12314,7 +14013,7 @@
    "context": {
     "node": "attunement",
     "file": "src/plugins/attune.carto",
-    "line": 120
+    "line": 119
    },
    "hash": "ccca21"
   },
@@ -12324,7 +14023,7 @@
    "context": {
     "node": "attunement",
     "file": "src/plugins/attune.carto",
-    "line": 125
+    "line": 124
    },
    "hash": "eb778b"
   },
@@ -12334,7 +14033,7 @@
    "context": {
     "node": "attunement",
     "file": "src/plugins/attune.carto",
-    "line": 126
+    "line": 125
    },
    "hash": "2c6242"
   },
@@ -12344,7 +14043,7 @@
    "context": {
     "node": "attunement",
     "file": "src/plugins/attune.carto",
-    "line": 126
+    "line": 125
    },
    "hash": "8b8849"
   },
@@ -12354,7 +14053,7 @@
    "context": {
     "node": "attunement",
     "file": "src/plugins/attune.carto",
-    "line": 127
+    "line": 126
    },
    "hash": "6b51d4"
   },
@@ -12364,7 +14063,7 @@
    "context": {
     "node": "attunement",
     "file": "src/plugins/attune.carto",
-    "line": 127
+    "line": 126
    },
    "hash": "1cffb2"
   },
@@ -12374,7 +14073,7 @@
    "context": {
     "node": "attunement",
     "file": "src/plugins/attune.carto",
-    "line": 128
+    "line": 127
    },
    "hash": "b17ef6"
   },
@@ -12384,7 +14083,7 @@
    "context": {
     "node": "attunement",
     "file": "src/plugins/attune.carto",
-    "line": 128
+    "line": 127
    },
    "hash": "120942"
   },
@@ -12394,7 +14093,7 @@
    "context": {
     "node": "attunement",
     "file": "src/plugins/attune.carto",
-    "line": 129
+    "line": 128
    },
    "hash": "f5ca38"
   },
@@ -12404,7 +14103,7 @@
    "context": {
     "node": "attunement",
     "file": "src/plugins/attune.carto",
-    "line": 129
+    "line": 128
    },
    "hash": "57a2fe"
   },
@@ -12414,7 +14113,7 @@
    "context": {
     "node": "attunement",
     "file": "src/plugins/attune.carto",
-    "line": 130
+    "line": 129
    },
    "hash": "670671"
   },
@@ -12424,7 +14123,7 @@
    "context": {
     "node": "attunement",
     "file": "src/plugins/attune.carto",
-    "line": 121
+    "line": 120
    },
    "hash": "763f24"
   },
@@ -12434,7 +14133,7 @@
    "context": {
     "node": "attunement",
     "file": "src/plugins/attune.carto",
-    "line": 130
+    "line": 129
    },
    "hash": "ed2b81"
   },
@@ -12444,7 +14143,7 @@
    "context": {
     "node": "attunement",
     "file": "src/plugins/attune.carto",
-    "line": 131
+    "line": 130
    },
    "hash": "624b60"
   },
@@ -12454,7 +14153,7 @@
    "context": {
     "node": "attunement",
     "file": "src/plugins/attune.carto",
-    "line": 131
+    "line": 130
    },
    "hash": "f027bc"
   },
@@ -12464,7 +14163,7 @@
    "context": {
     "node": "attunement",
     "file": "src/plugins/attune.carto",
-    "line": 132
+    "line": 131
    },
    "hash": "39fa9e"
   },
@@ -12474,7 +14173,7 @@
    "context": {
     "node": "attunement",
     "file": "src/plugins/attune.carto",
-    "line": 132
+    "line": 131
    },
    "hash": "dc83ca"
   },
@@ -12484,7 +14183,7 @@
    "context": {
     "node": "attunement",
     "file": "src/plugins/attune.carto",
-    "line": 133
+    "line": 132
    },
    "hash": "ad5736"
   },
@@ -12494,7 +14193,7 @@
    "context": {
     "node": "attunement",
     "file": "src/plugins/attune.carto",
-    "line": 133
+    "line": 132
    },
    "hash": "5451e4"
   },
@@ -12504,7 +14203,7 @@
    "context": {
     "node": "attunement",
     "file": "src/plugins/attune.carto",
-    "line": 134
+    "line": 133
    },
    "hash": "07cfb6"
   },
@@ -12514,7 +14213,7 @@
    "context": {
     "node": "attunement",
     "file": "src/plugins/attune.carto",
-    "line": 122
+    "line": 121
    },
    "hash": "6b86b2"
   },
@@ -12524,7 +14223,7 @@
    "context": {
     "node": "attunement",
     "file": "src/plugins/attune.carto",
-    "line": 122
+    "line": 121
    },
    "hash": "51efd6"
   },
@@ -12534,7 +14233,7 @@
    "context": {
     "node": "attunement",
     "file": "src/plugins/attune.carto",
-    "line": 123
+    "line": 122
    },
    "hash": "d4735e"
   },
@@ -12544,7 +14243,7 @@
    "context": {
     "node": "attunement",
     "file": "src/plugins/attune.carto",
-    "line": 123
+    "line": 122
    },
    "hash": "219da5"
   },
@@ -12554,7 +14253,7 @@
    "context": {
     "node": "attunement",
     "file": "src/plugins/attune.carto",
-    "line": 124
+    "line": 123
    },
    "hash": "4e0740"
   },
@@ -12564,7 +14263,7 @@
    "context": {
     "node": "attunement",
     "file": "src/plugins/attune.carto",
-    "line": 124
+    "line": 123
    },
    "hash": "07da64"
   },
@@ -12574,7 +14273,7 @@
    "context": {
     "node": "attunement",
     "file": "src/plugins/attune.carto",
-    "line": 125
+    "line": 124
    },
    "hash": "ef2d12"
   },
@@ -12584,7 +14283,7 @@
    "context": {
     "node": "burdens",
     "file": "src/plugins/attune.carto",
-    "line": 106
+    "line": 105
    },
    "hash": "27cb7f"
   },
@@ -12594,7 +14293,7 @@
    "context": {
     "node": "burdens",
     "file": "src/plugins/attune.carto",
-    "line": 111
+    "line": 110
    },
    "hash": "8f1569"
   },
@@ -12604,7 +14303,7 @@
    "context": {
     "node": "burdens",
     "file": "src/plugins/attune.carto",
-    "line": 112
+    "line": 111
    },
    "hash": "352180"
   },
@@ -12614,7 +14313,7 @@
    "context": {
     "node": "burdens",
     "file": "src/plugins/attune.carto",
-    "line": 112
+    "line": 111
    },
    "hash": "4e297f"
   },
@@ -12624,7 +14323,7 @@
    "context": {
     "node": "burdens",
     "file": "src/plugins/attune.carto",
-    "line": 113
+    "line": 112
    },
    "hash": "b2e216"
   },
@@ -12634,7 +14333,7 @@
    "context": {
     "node": "burdens",
     "file": "src/plugins/attune.carto",
-    "line": 113
+    "line": 112
    },
    "hash": "43dbcb"
   },
@@ -12644,7 +14343,7 @@
    "context": {
     "node": "burdens",
     "file": "src/plugins/attune.carto",
-    "line": 114
+    "line": 113
    },
    "hash": "7be257"
   },
@@ -12654,7 +14353,7 @@
    "context": {
     "node": "burdens",
     "file": "src/plugins/attune.carto",
-    "line": 114
+    "line": 113
    },
    "hash": "57d815"
   },
@@ -12664,7 +14363,7 @@
    "context": {
     "node": "burdens",
     "file": "src/plugins/attune.carto",
-    "line": 115
+    "line": 114
    },
    "hash": "c70f17"
   },
@@ -12674,7 +14373,7 @@
    "context": {
     "node": "burdens",
     "file": "src/plugins/attune.carto",
-    "line": 115
+    "line": 114
    },
    "hash": "6b58ee"
   },
@@ -12684,7 +14383,7 @@
    "context": {
     "node": "burdens",
     "file": "src/plugins/attune.carto",
-    "line": 116
+    "line": 115
    },
    "hash": "0d55bb"
   },
@@ -12694,7 +14393,7 @@
    "context": {
     "node": "burdens",
     "file": "src/plugins/attune.carto",
-    "line": 107
+    "line": 106
    },
    "hash": "5758a4"
   },
@@ -12704,7 +14403,7 @@
    "context": {
     "node": "burdens",
     "file": "src/plugins/attune.carto",
-    "line": 108
+    "line": 107
    },
    "hash": "be2a7b"
   },
@@ -12714,7 +14413,7 @@
    "context": {
     "node": "burdens",
     "file": "src/plugins/attune.carto",
-    "line": 108
+    "line": 107
    },
    "hash": "e6da5c"
   },
@@ -12724,7 +14423,7 @@
    "context": {
     "node": "burdens",
     "file": "src/plugins/attune.carto",
-    "line": 109
+    "line": 108
    },
    "hash": "a95d39"
   },
@@ -12734,7 +14433,7 @@
    "context": {
     "node": "burdens",
     "file": "src/plugins/attune.carto",
-    "line": 109
+    "line": 108
    },
    "hash": "3bf8a7"
   },
@@ -12744,7 +14443,7 @@
    "context": {
     "node": "burdens",
     "file": "src/plugins/attune.carto",
-    "line": 110
+    "line": 109
    },
    "hash": "2b2740"
   },
@@ -12754,7 +14453,7 @@
    "context": {
     "node": "burdens",
     "file": "src/plugins/attune.carto",
-    "line": 110
+    "line": 109
    },
    "hash": "6973ae"
   },
@@ -12764,7 +14463,7 @@
    "context": {
     "node": "burdens",
     "file": "src/plugins/attune.carto",
-    "line": 111
+    "line": 110
    },
    "hash": "5b96a4"
   },
@@ -12774,7 +14473,7 @@
    "context": {
     "node": "commands",
     "file": "src/plugins/attune.carto",
-    "line": 38
+    "line": 37
    },
    "hash": "d8c97c"
   },
@@ -12784,7 +14483,7 @@
    "context": {
     "node": "commands",
     "file": "src/plugins/attune.carto",
-    "line": 39
+    "line": 38
    },
    "hash": "3fe74f"
   },
@@ -12794,7 +14493,7 @@
    "context": {
     "node": "commands",
     "file": "src/plugins/attune.carto",
-    "line": 40
+    "line": 39
    },
    "hash": "fe7554"
   },
@@ -12804,7 +14503,7 @@
    "context": {
     "node": "commands",
     "file": "src/plugins/attune.carto",
-    "line": 41
+    "line": 40
    },
    "hash": "906aa6"
   },
@@ -12814,7 +14513,7 @@
    "context": {
     "node": "commands",
     "file": "src/plugins/attune.carto",
-    "line": 42
+    "line": 41
    },
    "hash": "f036fd"
   },
@@ -12824,7 +14523,7 @@
    "context": {
     "node": "commands",
     "file": "src/plugins/attune.carto",
-    "line": 43
+    "line": 42
    },
    "hash": "2aa8ae"
   },
@@ -12834,7 +14533,7 @@
    "context": {
     "node": "discovery",
     "file": "src/plugins/attune.carto",
-    "line": 98
+    "line": 97
    },
    "hash": "972804"
   },
@@ -12844,7 +14543,7 @@
    "context": {
     "node": "discovery",
     "file": "src/plugins/attune.carto",
-    "line": 99
+    "line": 98
    },
    "hash": "5bd51a"
   },
@@ -12854,7 +14553,7 @@
    "context": {
     "node": "discovery",
     "file": "src/plugins/attune.carto",
-    "line": 100
+    "line": 99
    },
    "hash": "2ae4d5"
   },
@@ -12864,7 +14563,7 @@
    "context": {
     "node": "discovery",
     "file": "src/plugins/attune.carto",
-    "line": 100
+    "line": 99
    },
    "hash": "a86167"
   },
@@ -12874,7 +14573,7 @@
    "context": {
     "node": "discovery",
     "file": "src/plugins/attune.carto",
-    "line": 101
+    "line": 100
    },
    "hash": "409f5e"
   },
@@ -12884,7 +14583,7 @@
    "context": {
     "node": "discovery",
     "file": "src/plugins/attune.carto",
-    "line": 101
+    "line": 100
    },
    "hash": "e9b081"
   },
@@ -12894,7 +14593,7 @@
    "context": {
     "node": "discovery",
     "file": "src/plugins/attune.carto",
-    "line": 102
+    "line": 101
    },
    "hash": "7a0c74"
   },
@@ -12904,7 +14603,7 @@
    "context": {
     "node": "effects",
     "file": "src/plugins/attune.carto",
-    "line": 64
+    "line": 63
    },
    "hash": "ca95c5"
   },
@@ -12914,7 +14613,7 @@
    "context": {
     "node": "effects",
     "file": "src/plugins/attune.carto",
-    "line": 69
+    "line": 68
    },
    "hash": "4ddb39"
   },
@@ -12924,7 +14623,7 @@
    "context": {
     "node": "effects",
     "file": "src/plugins/attune.carto",
-    "line": 70
+    "line": 69
    },
    "hash": "7a0cd2"
   },
@@ -12934,7 +14633,7 @@
    "context": {
     "node": "effects",
     "file": "src/plugins/attune.carto",
-    "line": 70
+    "line": 69
    },
    "hash": "9017e3"
   },
@@ -12944,7 +14643,7 @@
    "context": {
     "node": "effects",
     "file": "src/plugins/attune.carto",
-    "line": 71
+    "line": 70
    },
    "hash": "30b523"
   },
@@ -12954,7 +14653,7 @@
    "context": {
     "node": "effects",
     "file": "src/plugins/attune.carto",
-    "line": 71
+    "line": 70
    },
    "hash": "8d020c"
   },
@@ -12964,7 +14663,7 @@
    "context": {
     "node": "effects",
     "file": "src/plugins/attune.carto",
-    "line": 72
+    "line": 71
    },
    "hash": "3e5611"
   },
@@ -12974,7 +14673,7 @@
    "context": {
     "node": "effects",
     "file": "src/plugins/attune.carto",
-    "line": 72
+    "line": 71
    },
    "hash": "68e99c"
   },
@@ -12984,7 +14683,7 @@
    "context": {
     "node": "effects",
     "file": "src/plugins/attune.carto",
-    "line": 73
+    "line": 72
    },
    "hash": "bc490f"
   },
@@ -12994,7 +14693,7 @@
    "context": {
     "node": "effects",
     "file": "src/plugins/attune.carto",
-    "line": 73
+    "line": 72
    },
    "hash": "8d8150"
   },
@@ -13004,7 +14703,7 @@
    "context": {
     "node": "effects",
     "file": "src/plugins/attune.carto",
-    "line": 74
+    "line": 73
    },
    "hash": "40614e"
   },
@@ -13014,7 +14713,7 @@
    "context": {
     "node": "effects",
     "file": "src/plugins/attune.carto",
-    "line": 65
+    "line": 64
    },
    "hash": "241e63"
   },
@@ -13024,7 +14723,7 @@
    "context": {
     "node": "effects",
     "file": "src/plugins/attune.carto",
-    "line": 74
+    "line": 73
    },
    "hash": "61ba94"
   },
@@ -13034,7 +14733,7 @@
    "context": {
     "node": "effects",
     "file": "src/plugins/attune.carto",
-    "line": 75
+    "line": 74
    },
    "hash": "7c57a8"
   },
@@ -13044,7 +14743,7 @@
    "context": {
     "node": "effects",
     "file": "src/plugins/attune.carto",
-    "line": 75
+    "line": 74
    },
    "hash": "d18f29"
   },
@@ -13054,7 +14753,7 @@
    "context": {
     "node": "effects",
     "file": "src/plugins/attune.carto",
-    "line": 76
+    "line": 75
    },
    "hash": "1fbde3"
   },
@@ -13064,7 +14763,7 @@
    "context": {
     "node": "effects",
     "file": "src/plugins/attune.carto",
-    "line": 76
+    "line": 75
    },
    "hash": "7f4294"
   },
@@ -13074,7 +14773,7 @@
    "context": {
     "node": "effects",
     "file": "src/plugins/attune.carto",
-    "line": 77
+    "line": 76
    },
    "hash": "251094"
   },
@@ -13084,7 +14783,7 @@
    "context": {
     "node": "effects",
     "file": "src/plugins/attune.carto",
-    "line": 66
+    "line": 65
    },
    "hash": "4fa023"
   },
@@ -13094,7 +14793,7 @@
    "context": {
     "node": "effects",
     "file": "src/plugins/attune.carto",
-    "line": 66
+    "line": 65
    },
    "hash": "2299c5"
   },
@@ -13104,7 +14803,7 @@
    "context": {
     "node": "effects",
     "file": "src/plugins/attune.carto",
-    "line": 67
+    "line": 66
    },
    "hash": "4cbe4a"
   },
@@ -13114,7 +14813,7 @@
    "context": {
     "node": "effects",
     "file": "src/plugins/attune.carto",
-    "line": 67
+    "line": 66
    },
    "hash": "992151"
   },
@@ -13124,7 +14823,7 @@
    "context": {
     "node": "effects",
     "file": "src/plugins/attune.carto",
-    "line": 68
+    "line": 67
    },
    "hash": "e23621"
   },
@@ -13134,7 +14833,7 @@
    "context": {
     "node": "effects",
     "file": "src/plugins/attune.carto",
-    "line": 68
+    "line": 67
    },
    "hash": "1fdb8d"
   },
@@ -13144,7 +14843,7 @@
    "context": {
     "node": "effects",
     "file": "src/plugins/attune.carto",
-    "line": 69
+    "line": 68
    },
    "hash": "df450c"
   },
@@ -13154,7 +14853,7 @@
    "context": {
     "node": "mastery",
     "file": "src/plugins/attune.carto",
-    "line": 89
+    "line": 88
    },
    "hash": "7bb2b6"
   },
@@ -13164,7 +14863,7 @@
    "context": {
     "node": "mastery",
     "file": "src/plugins/attune.carto",
-    "line": 90
+    "line": 89
    },
    "hash": "47ade0"
   },
@@ -13174,7 +14873,7 @@
    "context": {
     "node": "mastery",
     "file": "src/plugins/attune.carto",
-    "line": 91
+    "line": 90
    },
    "hash": "939e38"
   },
@@ -13184,7 +14883,7 @@
    "context": {
     "node": "mastery",
     "file": "src/plugins/attune.carto",
-    "line": 91
+    "line": 90
    },
    "hash": "4134fe"
   },
@@ -13194,7 +14893,7 @@
    "context": {
     "node": "mastery",
     "file": "src/plugins/attune.carto",
-    "line": 92
+    "line": 91
    },
    "hash": "160a7e"
   },
@@ -13204,7 +14903,7 @@
    "context": {
     "node": "mastery",
     "file": "src/plugins/attune.carto",
-    "line": 92
+    "line": 91
    },
    "hash": "acef74"
   },
@@ -13214,7 +14913,7 @@
    "context": {
     "node": "mastery",
     "file": "src/plugins/attune.carto",
-    "line": 93
+    "line": 92
    },
    "hash": "5f2590"
   },
@@ -13224,7 +14923,7 @@
    "context": {
     "node": "mastery",
     "file": "src/plugins/attune.carto",
-    "line": 93
+    "line": 92
    },
    "hash": "2e24c6"
   },
@@ -13234,7 +14933,7 @@
    "context": {
     "node": "mastery",
     "file": "src/plugins/attune.carto",
-    "line": 94
+    "line": 93
    },
    "hash": "632705"
   },
@@ -13244,7 +14943,7 @@
    "context": {
     "node": "modifiers",
     "file": "src/plugins/attune.carto",
-    "line": 47
+    "line": 46
    },
    "hash": "f1918f"
   },
@@ -13254,7 +14953,7 @@
    "context": {
     "node": "modifiers",
     "file": "src/plugins/attune.carto",
-    "line": 52
+    "line": 51
    },
    "hash": "7490b6"
   },
@@ -13264,7 +14963,7 @@
    "context": {
     "node": "modifiers",
     "file": "src/plugins/attune.carto",
-    "line": 53
+    "line": 52
    },
    "hash": "2aaa39"
   },
@@ -13274,7 +14973,7 @@
    "context": {
     "node": "modifiers",
     "file": "src/plugins/attune.carto",
-    "line": 53
+    "line": 52
    },
    "hash": "7719bc"
   },
@@ -13284,7 +14983,7 @@
    "context": {
     "node": "modifiers",
     "file": "src/plugins/attune.carto",
-    "line": 54
+    "line": 53
    },
    "hash": "749820"
   },
@@ -13294,7 +14993,7 @@
    "context": {
     "node": "modifiers",
     "file": "src/plugins/attune.carto",
-    "line": 54
+    "line": 53
    },
    "hash": "b98f69"
   },
@@ -13304,7 +15003,7 @@
    "context": {
     "node": "modifiers",
     "file": "src/plugins/attune.carto",
-    "line": 55
+    "line": 54
    },
    "hash": "73943b"
   },
@@ -13314,7 +15013,7 @@
    "context": {
     "node": "modifiers",
     "file": "src/plugins/attune.carto",
-    "line": 55
+    "line": 54
    },
    "hash": "06a51f"
   },
@@ -13324,7 +15023,7 @@
    "context": {
     "node": "modifiers",
     "file": "src/plugins/attune.carto",
-    "line": 56
+    "line": 55
    },
    "hash": "9241d4"
   },
@@ -13334,7 +15033,7 @@
    "context": {
     "node": "modifiers",
     "file": "src/plugins/attune.carto",
-    "line": 56
+    "line": 55
    },
    "hash": "662610"
   },
@@ -13344,7 +15043,7 @@
    "context": {
     "node": "modifiers",
     "file": "src/plugins/attune.carto",
-    "line": 57
+    "line": 56
    },
    "hash": "caca8a"
   },
@@ -13354,7 +15053,7 @@
    "context": {
     "node": "modifiers",
     "file": "src/plugins/attune.carto",
-    "line": 48
+    "line": 47
    },
    "hash": "a44f98"
   },
@@ -13364,7 +15063,7 @@
    "context": {
     "node": "modifiers",
     "file": "src/plugins/attune.carto",
-    "line": 57
+    "line": 56
    },
    "hash": "2f2040"
   },
@@ -13374,7 +15073,7 @@
    "context": {
     "node": "modifiers",
     "file": "src/plugins/attune.carto",
-    "line": 58
+    "line": 57
    },
    "hash": "fb74ac"
   },
@@ -13384,7 +15083,7 @@
    "context": {
     "node": "modifiers",
     "file": "src/plugins/attune.carto",
-    "line": 58
+    "line": 57
    },
    "hash": "788a5a"
   },
@@ -13394,7 +15093,7 @@
    "context": {
     "node": "modifiers",
     "file": "src/plugins/attune.carto",
-    "line": 59
+    "line": 58
    },
    "hash": "779959"
   },
@@ -13404,7 +15103,7 @@
    "context": {
     "node": "modifiers",
     "file": "src/plugins/attune.carto",
-    "line": 59
+    "line": 58
    },
    "hash": "744e79"
   },
@@ -13414,7 +15113,7 @@
    "context": {
     "node": "modifiers",
     "file": "src/plugins/attune.carto",
-    "line": 60
+    "line": 59
    },
    "hash": "bbfe7e"
   },
@@ -13424,7 +15123,7 @@
    "context": {
     "node": "modifiers",
     "file": "src/plugins/attune.carto",
-    "line": 60
+    "line": 59
    },
    "hash": "392636"
   },
@@ -13434,7 +15133,7 @@
    "context": {
     "node": "modifiers",
     "file": "src/plugins/attune.carto",
-    "line": 49
+    "line": 48
    },
    "hash": "906f70"
   },
@@ -13444,7 +15143,7 @@
    "context": {
     "node": "modifiers",
     "file": "src/plugins/attune.carto",
-    "line": 49
+    "line": 48
    },
    "hash": "edab8c"
   },
@@ -13454,7 +15153,7 @@
    "context": {
     "node": "modifiers",
     "file": "src/plugins/attune.carto",
-    "line": 50
+    "line": 49
    },
    "hash": "1e4cc8"
   },
@@ -13464,7 +15163,7 @@
    "context": {
     "node": "modifiers",
     "file": "src/plugins/attune.carto",
-    "line": 50
+    "line": 49
    },
    "hash": "f3955a"
   },
@@ -13474,7 +15173,7 @@
    "context": {
     "node": "modifiers",
     "file": "src/plugins/attune.carto",
-    "line": 51
+    "line": 50
    },
    "hash": "b3fe09"
   },
@@ -13484,7 +15183,7 @@
    "context": {
     "node": "modifiers",
     "file": "src/plugins/attune.carto",
-    "line": 51
+    "line": 50
    },
    "hash": "ceb69a"
   },
@@ -13494,7 +15193,7 @@
    "context": {
     "node": "modifiers",
     "file": "src/plugins/attune.carto",
-    "line": 52
+    "line": 51
    },
    "hash": "276091"
   },
@@ -13504,7 +15203,7 @@
    "context": {
     "node": "overview",
     "file": "src/plugins/attune.carto",
-    "line": 11
+    "line": 10
    },
    "hash": "834ad5"
   },
@@ -13514,7 +15213,7 @@
    "context": {
     "node": "overview",
     "file": "src/plugins/attune.carto",
-    "line": 20
+    "line": 19
    },
    "hash": "072da5"
   },
@@ -13524,7 +15223,7 @@
    "context": {
     "node": "overview",
     "file": "src/plugins/attune.carto",
-    "line": 21
+    "line": 20
    },
    "hash": "358511"
   },
@@ -13534,7 +15233,7 @@
    "context": {
     "node": "overview",
     "file": "src/plugins/attune.carto",
-    "line": 22
+    "line": 21
    },
    "hash": "c288ad"
   },
@@ -13544,7 +15243,7 @@
    "context": {
     "node": "overview",
     "file": "src/plugins/attune.carto",
-    "line": 23
+    "line": 22
    },
    "hash": "af21b6"
   },
@@ -13554,7 +15253,7 @@
    "context": {
     "node": "overview",
     "file": "src/plugins/attune.carto",
-    "line": 24
+    "line": 23
    },
    "hash": "d0117d"
   },
@@ -13564,7 +15263,7 @@
    "context": {
     "node": "overview",
     "file": "src/plugins/attune.carto",
-    "line": 25
+    "line": 24
    },
    "hash": "07da64"
   },
@@ -13574,7 +15273,7 @@
    "context": {
     "node": "overview",
     "file": "src/plugins/attune.carto",
-    "line": 26
+    "line": 25
    },
    "hash": "18dccc"
   },
@@ -13584,7 +15283,7 @@
    "context": {
     "node": "overview",
     "file": "src/plugins/attune.carto",
-    "line": 12
+    "line": 11
    },
    "hash": "499dad"
   },
@@ -13594,7 +15293,7 @@
    "context": {
     "node": "overview",
     "file": "src/plugins/attune.carto",
-    "line": 14
+    "line": 13
    },
    "hash": "a78c1d"
   },
@@ -13604,7 +15303,7 @@
    "context": {
     "node": "overview",
     "file": "src/plugins/attune.carto",
-    "line": 14
+    "line": 13
    },
    "hash": "2d6921"
   },
@@ -13614,7 +15313,7 @@
    "context": {
     "node": "overview",
     "file": "src/plugins/attune.carto",
-    "line": 15
+    "line": 14
    },
    "hash": "3e2884"
   },
@@ -13624,7 +15323,7 @@
    "context": {
     "node": "overview",
     "file": "src/plugins/attune.carto",
-    "line": 15
+    "line": 14
    },
    "hash": "c3b971"
   },
@@ -13634,7 +15333,7 @@
    "context": {
     "node": "overview",
     "file": "src/plugins/attune.carto",
-    "line": 16
+    "line": 15
    },
    "hash": "e6faea"
   },
@@ -13647,7 +15346,7 @@
     ],
     "node": "overview",
     "file": "src/plugins/attune.carto",
-    "line": 18
+    "line": 17
    },
    "hash": "831d0f"
   },
@@ -13657,7 +15356,7 @@
    "context": {
     "node": "overview",
     "file": "src/plugins/attune.carto",
-    "line": 19
+    "line": 18
    },
    "hash": "b269dc"
   },
@@ -13667,7 +15366,7 @@
    "context": {
     "node": "start",
     "file": "src/plugins/attune.carto",
-    "line": 29
+    "line": 28
    },
    "hash": "e393f7"
   },
@@ -13677,7 +15376,7 @@
    "context": {
     "node": "start",
     "file": "src/plugins/attune.carto",
-    "line": 34
+    "line": 33
    },
    "hash": "d6d9a5"
   },
@@ -13687,7 +15386,7 @@
    "context": {
     "node": "start",
     "file": "src/plugins/attune.carto",
-    "line": 30
+    "line": 29
    },
    "hash": "587668"
   },
@@ -13697,7 +15396,7 @@
    "context": {
     "node": "start",
     "file": "src/plugins/attune.carto",
-    "line": 30
+    "line": 29
    },
    "hash": "f67f8c"
   },
@@ -13707,7 +15406,7 @@
    "context": {
     "node": "start",
     "file": "src/plugins/attune.carto",
-    "line": 31
+    "line": 30
    },
    "hash": "fcdc7b"
   },
@@ -13717,7 +15416,7 @@
    "context": {
     "node": "start",
     "file": "src/plugins/attune.carto",
-    "line": 31
+    "line": 30
    },
    "hash": "ab39d6"
   },
@@ -13727,7 +15426,7 @@
    "context": {
     "node": "start",
     "file": "src/plugins/attune.carto",
-    "line": 32
+    "line": 31
    },
    "hash": "ee9004"
   },
@@ -13737,7 +15436,7 @@
    "context": {
     "node": "start",
     "file": "src/plugins/attune.carto",
-    "line": 32
+    "line": 31
    },
    "hash": "9ac7b3"
   },
@@ -13747,7 +15446,7 @@
    "context": {
     "node": "start",
     "file": "src/plugins/attune.carto",
-    "line": 33
+    "line": 32
    },
    "hash": "c1c944"
   },
@@ -13757,7 +15456,7 @@
    "context": {
     "node": "start",
     "file": "src/plugins/attune.carto",
-    "line": 33
+    "line": 32
    },
    "hash": "000e55"
   },
@@ -13767,7 +15466,7 @@
    "context": {
     "node": "commands",
     "file": "src/plugins/boxbox.carto",
-    "line": 38
+    "line": 37
    },
    "hash": "2c2ab2"
   },
@@ -13777,7 +15476,7 @@
    "context": {
     "node": "commands",
     "file": "src/plugins/boxbox.carto",
-    "line": 47
+    "line": 46
    },
    "hash": "935ecb"
   },
@@ -13787,7 +15486,7 @@
    "context": {
     "node": "commands",
     "file": "src/plugins/boxbox.carto",
-    "line": 48
+    "line": 47
    },
    "hash": "0b2660"
   },
@@ -13797,7 +15496,7 @@
    "context": {
     "node": "commands",
     "file": "src/plugins/boxbox.carto",
-    "line": 49
+    "line": 48
    },
    "hash": "336e5b"
   },
@@ -13807,7 +15506,7 @@
    "context": {
     "node": "commands",
     "file": "src/plugins/boxbox.carto",
-    "line": 50
+    "line": 49
    },
    "hash": "634010"
   },
@@ -13817,7 +15516,7 @@
    "context": {
     "node": "commands",
     "file": "src/plugins/boxbox.carto",
-    "line": 51
+    "line": 50
    },
    "hash": "caa478"
   },
@@ -13827,7 +15526,7 @@
    "context": {
     "node": "commands",
     "file": "src/plugins/boxbox.carto",
-    "line": 39
+    "line": 38
    },
    "hash": "53ec43"
   },
@@ -13837,7 +15536,7 @@
    "context": {
     "node": "commands",
     "file": "src/plugins/boxbox.carto",
-    "line": 40
+    "line": 39
    },
    "hash": "43e3d8"
   },
@@ -13847,7 +15546,7 @@
    "context": {
     "node": "commands",
     "file": "src/plugins/boxbox.carto",
-    "line": 41
+    "line": 40
    },
    "hash": "69a494"
   },
@@ -13857,7 +15556,7 @@
    "context": {
     "node": "commands",
     "file": "src/plugins/boxbox.carto",
-    "line": 42
+    "line": 41
    },
    "hash": "1fde6f"
   },
@@ -13867,7 +15566,7 @@
    "context": {
     "node": "commands",
     "file": "src/plugins/boxbox.carto",
-    "line": 43
+    "line": 42
    },
    "hash": "1ba13a"
   },
@@ -13877,7 +15576,7 @@
    "context": {
     "node": "commands",
     "file": "src/plugins/boxbox.carto",
-    "line": 44
+    "line": 43
    },
    "hash": "53151a"
   },
@@ -13887,7 +15586,7 @@
    "context": {
     "node": "commands",
     "file": "src/plugins/boxbox.carto",
-    "line": 45
+    "line": 44
    },
    "hash": "57a64a"
   },
@@ -13897,7 +15596,7 @@
    "context": {
     "node": "commands",
     "file": "src/plugins/boxbox.carto",
-    "line": 46
+    "line": 45
    },
    "hash": "fc4787"
   },
@@ -13907,7 +15606,7 @@
    "context": {
     "node": "engineer",
     "file": "src/plugins/boxbox.carto",
-    "line": 69
+    "line": 68
    },
    "hash": "bbe8ef"
   },
@@ -13917,7 +15616,7 @@
    "context": {
     "node": "engineer",
     "file": "src/plugins/boxbox.carto",
-    "line": 70
+    "line": 69
    },
    "hash": "c7639f"
   },
@@ -13927,7 +15626,7 @@
    "context": {
     "node": "engineer",
     "file": "src/plugins/boxbox.carto",
-    "line": 71
+    "line": 70
    },
    "hash": "dff66f"
   },
@@ -13937,7 +15636,7 @@
    "context": {
     "node": "engineer",
     "file": "src/plugins/boxbox.carto",
-    "line": 72
+    "line": 71
    },
    "hash": "34cb52"
   },
@@ -13947,7 +15646,7 @@
    "context": {
     "node": "engineer",
     "file": "src/plugins/boxbox.carto",
-    "line": 73
+    "line": 72
    },
    "hash": "cdffe1"
   },
@@ -13957,7 +15656,7 @@
    "context": {
     "node": "engineer",
     "file": "src/plugins/boxbox.carto",
-    "line": 74
+    "line": 73
    },
    "hash": "39f14c"
   },
@@ -13967,7 +15666,7 @@
    "context": {
     "node": "faq_closed",
     "file": "src/plugins/boxbox.carto",
-    "line": 141
+    "line": 140
    },
    "hash": "f72c33"
   },
@@ -13977,7 +15676,7 @@
    "context": {
     "node": "faq_closed",
     "file": "src/plugins/boxbox.carto",
-    "line": 142
+    "line": 141
    },
    "hash": "50bcae"
   },
@@ -13987,7 +15686,7 @@
    "context": {
     "node": "faq_commands",
     "file": "src/plugins/boxbox.carto",
-    "line": 136
+    "line": 135
    },
    "hash": "222545"
   },
@@ -13997,7 +15696,7 @@
    "context": {
     "node": "faq_commands",
     "file": "src/plugins/boxbox.carto",
-    "line": 137
+    "line": 136
    },
    "hash": "412f78"
   },
@@ -14007,7 +15706,7 @@
    "context": {
     "node": "faq_disconnect",
     "file": "src/plugins/boxbox.carto",
-    "line": 146
+    "line": 145
    },
    "hash": "69270e"
   },
@@ -14017,7 +15716,7 @@
    "context": {
     "node": "faq_disconnect",
     "file": "src/plugins/boxbox.carto",
-    "line": 147
+    "line": 146
    },
    "hash": "b57f62"
   },
@@ -14027,7 +15726,7 @@
    "context": {
     "node": "faq_inventory",
     "file": "src/plugins/boxbox.carto",
-    "line": 131
+    "line": 130
    },
    "hash": "225002"
   },
@@ -14037,7 +15736,7 @@
    "context": {
     "node": "faq_inventory",
     "file": "src/plugins/boxbox.carto",
-    "line": 132
+    "line": 131
    },
    "hash": "821649"
   },
@@ -14047,7 +15746,7 @@
    "context": {
     "node": "faq_restart",
     "file": "src/plugins/boxbox.carto",
-    "line": 151
+    "line": 150
    },
    "hash": "cfd04d"
   },
@@ -14057,7 +15756,7 @@
    "context": {
     "node": "faq_restart",
     "file": "src/plugins/boxbox.carto",
-    "line": 152
+    "line": 151
    },
    "hash": "264525"
   },
@@ -14067,7 +15766,7 @@
    "context": {
     "node": "faq",
     "file": "src/plugins/boxbox.carto",
-    "line": 122
+    "line": 121
    },
    "hash": "464406"
   },
@@ -14077,7 +15776,7 @@
    "context": {
     "node": "faq",
     "file": "src/plugins/boxbox.carto",
-    "line": 124
+    "line": 123
    },
    "hash": "225002"
   },
@@ -14087,7 +15786,7 @@
    "context": {
     "node": "faq",
     "file": "src/plugins/boxbox.carto",
-    "line": 125
+    "line": 124
    },
    "hash": "fc480d"
   },
@@ -14097,7 +15796,7 @@
    "context": {
     "node": "faq",
     "file": "src/plugins/boxbox.carto",
-    "line": 126
+    "line": 125
    },
    "hash": "f72c33"
   },
@@ -14107,7 +15806,7 @@
    "context": {
     "node": "faq",
     "file": "src/plugins/boxbox.carto",
-    "line": 127
+    "line": 126
    },
    "hash": "5c71f1"
   },
@@ -14117,7 +15816,7 @@
    "context": {
     "node": "faq",
     "file": "src/plugins/boxbox.carto",
-    "line": 128
+    "line": 127
    },
    "hash": "6ec263"
   },
@@ -14127,7 +15826,7 @@
    "context": {
     "node": "modes",
     "file": "src/plugins/boxbox.carto",
-    "line": 55
+    "line": 54
    },
    "hash": "ffa5f7"
   },
@@ -14137,7 +15836,7 @@
    "context": {
     "node": "modes",
     "file": "src/plugins/boxbox.carto",
-    "line": 60
+    "line": 59
    },
    "hash": "fd0478"
   },
@@ -14147,7 +15846,7 @@
    "context": {
     "node": "modes",
     "file": "src/plugins/boxbox.carto",
-    "line": 60
+    "line": 59
    },
    "hash": "cf8bc4"
   },
@@ -14157,7 +15856,7 @@
    "context": {
     "node": "modes",
     "file": "src/plugins/boxbox.carto",
-    "line": 61
+    "line": 60
    },
    "hash": "b29783"
   },
@@ -14167,7 +15866,7 @@
    "context": {
     "node": "modes",
     "file": "src/plugins/boxbox.carto",
-    "line": 61
+    "line": 60
    },
    "hash": "9898e5"
   },
@@ -14177,7 +15876,7 @@
    "context": {
     "node": "modes",
     "file": "src/plugins/boxbox.carto",
-    "line": 62
+    "line": 61
    },
    "hash": "98c8ab"
   },
@@ -14187,7 +15886,7 @@
    "context": {
     "node": "modes",
     "file": "src/plugins/boxbox.carto",
-    "line": 62
+    "line": 61
    },
    "hash": "694686"
   },
@@ -14197,7 +15896,7 @@
    "context": {
     "node": "modes",
     "file": "src/plugins/boxbox.carto",
-    "line": 63
+    "line": 62
    },
    "hash": "8a7c31"
   },
@@ -14207,7 +15906,7 @@
    "context": {
     "node": "modes",
     "file": "src/plugins/boxbox.carto",
-    "line": 63
+    "line": 62
    },
    "hash": "03eb79"
   },
@@ -14217,7 +15916,7 @@
    "context": {
     "node": "modes",
     "file": "src/plugins/boxbox.carto",
-    "line": 64
+    "line": 63
    },
    "hash": "15ea5c"
   },
@@ -14227,7 +15926,7 @@
    "context": {
     "node": "modes",
     "file": "src/plugins/boxbox.carto",
-    "line": 64
+    "line": 63
    },
    "hash": "72b009"
   },
@@ -14237,7 +15936,7 @@
    "context": {
     "node": "modes",
     "file": "src/plugins/boxbox.carto",
-    "line": 56
+    "line": 55
    },
    "hash": "c08a58"
   },
@@ -14247,7 +15946,7 @@
    "context": {
     "node": "modes",
     "file": "src/plugins/boxbox.carto",
-    "line": 65
+    "line": 64
    },
    "hash": "09f247"
   },
@@ -14257,7 +15956,7 @@
    "context": {
     "node": "modes",
     "file": "src/plugins/boxbox.carto",
-    "line": 65
+    "line": 64
    },
    "hash": "52f736"
   },
@@ -14267,7 +15966,7 @@
    "context": {
     "node": "modes",
     "file": "src/plugins/boxbox.carto",
-    "line": 56
+    "line": 55
    },
    "hash": "ed0f4b"
   },
@@ -14277,7 +15976,7 @@
    "context": {
     "node": "modes",
     "file": "src/plugins/boxbox.carto",
-    "line": 57
+    "line": 56
    },
    "hash": "30e7a9"
   },
@@ -14287,7 +15986,7 @@
    "context": {
     "node": "modes",
     "file": "src/plugins/boxbox.carto",
-    "line": 57
+    "line": 56
    },
    "hash": "eb3db1"
   },
@@ -14297,7 +15996,7 @@
    "context": {
     "node": "modes",
     "file": "src/plugins/boxbox.carto",
-    "line": 58
+    "line": 57
    },
    "hash": "fdc516"
   },
@@ -14307,7 +16006,7 @@
    "context": {
     "node": "modes",
     "file": "src/plugins/boxbox.carto",
-    "line": 58
+    "line": 57
    },
    "hash": "b88b5d"
   },
@@ -14317,7 +16016,7 @@
    "context": {
     "node": "modes",
     "file": "src/plugins/boxbox.carto",
-    "line": 59
+    "line": 58
    },
    "hash": "731d9b"
   },
@@ -14327,7 +16026,7 @@
    "context": {
     "node": "modes",
     "file": "src/plugins/boxbox.carto",
-    "line": 59
+    "line": 58
    },
    "hash": "09fb26"
   },
@@ -14337,7 +16036,7 @@
    "context": {
     "node": "overview",
     "file": "src/plugins/boxbox.carto",
-    "line": 11
+    "line": 10
    },
    "hash": "7e2175"
   },
@@ -14347,7 +16046,7 @@
    "context": {
     "node": "overview",
     "file": "src/plugins/boxbox.carto",
-    "line": 20
+    "line": 19
    },
    "hash": "453b91"
   },
@@ -14357,7 +16056,7 @@
    "context": {
     "node": "overview",
     "file": "src/plugins/boxbox.carto",
-    "line": 21
+    "line": 20
    },
    "hash": "1e1a1c"
   },
@@ -14367,7 +16066,7 @@
    "context": {
     "node": "overview",
     "file": "src/plugins/boxbox.carto",
-    "line": 22
+    "line": 21
    },
    "hash": "8dd806"
   },
@@ -14377,7 +16076,7 @@
    "context": {
     "node": "overview",
     "file": "src/plugins/boxbox.carto",
-    "line": 23
+    "line": 22
    },
    "hash": "1b5361"
   },
@@ -14387,7 +16086,7 @@
    "context": {
     "node": "overview",
     "file": "src/plugins/boxbox.carto",
-    "line": 24
+    "line": 23
    },
    "hash": "c2138c"
   },
@@ -14397,7 +16096,7 @@
    "context": {
     "node": "overview",
     "file": "src/plugins/boxbox.carto",
-    "line": 25
+    "line": 24
    },
    "hash": "dbc468"
   },
@@ -14410,7 +16109,7 @@
     ],
     "node": "overview",
     "file": "src/plugins/boxbox.carto",
-    "line": 26
+    "line": 25
    },
    "hash": "f2ec52"
   },
@@ -14420,7 +16119,7 @@
    "context": {
     "node": "overview",
     "file": "src/plugins/boxbox.carto",
-    "line": 12
+    "line": 11
    },
    "hash": "b6e5ca"
   },
@@ -14430,7 +16129,7 @@
    "context": {
     "node": "overview",
     "file": "src/plugins/boxbox.carto",
-    "line": 14
+    "line": 13
    },
    "hash": "704415"
   },
@@ -14440,7 +16139,7 @@
    "context": {
     "node": "overview",
     "file": "src/plugins/boxbox.carto",
-    "line": 14
+    "line": 13
    },
    "hash": "e0aa89"
   },
@@ -14450,7 +16149,7 @@
    "context": {
     "node": "overview",
     "file": "src/plugins/boxbox.carto",
-    "line": 15
+    "line": 14
    },
    "hash": "fcff6b"
   },
@@ -14460,7 +16159,7 @@
    "context": {
     "node": "overview",
     "file": "src/plugins/boxbox.carto",
-    "line": 15
+    "line": 14
    },
    "hash": "79f09f"
   },
@@ -14473,7 +16172,7 @@
     ],
     "node": "overview",
     "file": "src/plugins/boxbox.carto",
-    "line": 17
+    "line": 16
    },
    "hash": "831d0f"
   },
@@ -14483,7 +16182,7 @@
    "context": {
     "node": "overview",
     "file": "src/plugins/boxbox.carto",
-    "line": 18
+    "line": 17
    },
    "hash": "76965f"
   },
@@ -14493,7 +16192,7 @@
    "context": {
     "node": "overview",
     "file": "src/plugins/boxbox.carto",
-    "line": 19
+    "line": 18
    },
    "hash": "806691"
   },
@@ -14503,7 +16202,7 @@
    "context": {
     "node": "profile",
     "file": "src/plugins/boxbox.carto",
-    "line": 88
+    "line": 87
    },
    "hash": "6d50bc"
   },
@@ -14513,7 +16212,7 @@
    "context": {
     "node": "profile",
     "file": "src/plugins/boxbox.carto",
-    "line": 89
+    "line": 88
    },
    "hash": "bbea02"
   },
@@ -14523,7 +16222,7 @@
    "context": {
     "node": "profile",
     "file": "src/plugins/boxbox.carto",
-    "line": 90
+    "line": 89
    },
    "hash": "22af39"
   },
@@ -14533,7 +16232,7 @@
    "context": {
     "node": "profile",
     "file": "src/plugins/boxbox.carto",
-    "line": 91
+    "line": 90
    },
    "hash": "3502a4"
   },
@@ -14543,7 +16242,7 @@
    "context": {
     "node": "profile",
     "file": "src/plugins/boxbox.carto",
-    "line": 92
+    "line": 91
    },
    "hash": "02918d"
   },
@@ -14553,7 +16252,7 @@
    "context": {
     "node": "profile",
     "file": "src/plugins/boxbox.carto",
-    "line": 93
+    "line": 92
    },
    "hash": "11984f"
   },
@@ -14563,7 +16262,7 @@
    "context": {
     "node": "replays",
     "file": "src/plugins/boxbox.carto",
-    "line": 112
+    "line": 111
    },
    "hash": "d295cc"
   },
@@ -14573,7 +16272,7 @@
    "context": {
     "node": "replays",
     "file": "src/plugins/boxbox.carto",
-    "line": 113
+    "line": 112
    },
    "hash": "30fe65"
   },
@@ -14583,7 +16282,7 @@
    "context": {
     "node": "replays",
     "file": "src/plugins/boxbox.carto",
-    "line": 114
+    "line": 113
    },
    "hash": "eb6d32"
   },
@@ -14593,7 +16292,7 @@
    "context": {
     "node": "replays",
     "file": "src/plugins/boxbox.carto",
-    "line": 115
+    "line": 114
    },
    "hash": "b34e6b"
   },
@@ -14603,7 +16302,7 @@
    "context": {
     "node": "replays",
     "file": "src/plugins/boxbox.carto",
-    "line": 116
+    "line": 115
    },
    "hash": "d727c9"
   },
@@ -14613,7 +16312,7 @@
    "context": {
     "node": "replays",
     "file": "src/plugins/boxbox.carto",
-    "line": 117
+    "line": 116
    },
    "hash": "802ed9"
   },
@@ -14623,7 +16322,7 @@
    "context": {
     "node": "replays",
     "file": "src/plugins/boxbox.carto",
-    "line": 118
+    "line": 117
    },
    "hash": "ded8ab"
   },
@@ -14633,7 +16332,7 @@
    "context": {
     "node": "rules",
     "file": "src/plugins/boxbox.carto",
-    "line": 97
+    "line": 96
    },
    "hash": "24e969"
   },
@@ -14643,7 +16342,7 @@
    "context": {
     "node": "rules",
     "file": "src/plugins/boxbox.carto",
-    "line": 102
+    "line": 101
    },
    "hash": "521fb8"
   },
@@ -14653,7 +16352,7 @@
    "context": {
     "node": "rules",
     "file": "src/plugins/boxbox.carto",
-    "line": 102
+    "line": 101
    },
    "hash": "da997f"
   },
@@ -14663,7 +16362,7 @@
    "context": {
     "node": "rules",
     "file": "src/plugins/boxbox.carto",
-    "line": 103
+    "line": 102
    },
    "hash": "81a1dc"
   },
@@ -14673,7 +16372,7 @@
    "context": {
     "node": "rules",
     "file": "src/plugins/boxbox.carto",
-    "line": 103
+    "line": 102
    },
    "hash": "07f099"
   },
@@ -14683,7 +16382,7 @@
    "context": {
     "node": "rules",
     "file": "src/plugins/boxbox.carto",
-    "line": 104
+    "line": 103
    },
    "hash": "7816b9"
   },
@@ -14693,7 +16392,7 @@
    "context": {
     "node": "rules",
     "file": "src/plugins/boxbox.carto",
-    "line": 104
+    "line": 103
    },
    "hash": "81dd91"
   },
@@ -14703,7 +16402,7 @@
    "context": {
     "node": "rules",
     "file": "src/plugins/boxbox.carto",
-    "line": 105
+    "line": 104
    },
    "hash": "684b08"
   },
@@ -14713,7 +16412,7 @@
    "context": {
     "node": "rules",
     "file": "src/plugins/boxbox.carto",
-    "line": 105
+    "line": 104
    },
    "hash": "fd4209"
   },
@@ -14723,7 +16422,7 @@
    "context": {
     "node": "rules",
     "file": "src/plugins/boxbox.carto",
-    "line": 106
+    "line": 105
    },
    "hash": "fe61ce"
   },
@@ -14733,7 +16432,7 @@
    "context": {
     "node": "rules",
     "file": "src/plugins/boxbox.carto",
-    "line": 107
+    "line": 106
    },
    "hash": "5fb82f"
   },
@@ -14743,7 +16442,7 @@
    "context": {
     "node": "rules",
     "file": "src/plugins/boxbox.carto",
-    "line": 98
+    "line": 97
    },
    "hash": "7dad97"
   },
@@ -14753,7 +16452,7 @@
    "context": {
     "node": "rules",
     "file": "src/plugins/boxbox.carto",
-    "line": 108
+    "line": 107
    },
    "hash": "7490fb"
   },
@@ -14763,7 +16462,7 @@
    "context": {
     "node": "rules",
     "file": "src/plugins/boxbox.carto",
-    "line": 98
+    "line": 97
    },
    "hash": "7a32b7"
   },
@@ -14773,7 +16472,7 @@
    "context": {
     "node": "rules",
     "file": "src/plugins/boxbox.carto",
-    "line": 99
+    "line": 98
    },
    "hash": "38a015"
   },
@@ -14783,7 +16482,7 @@
    "context": {
     "node": "rules",
     "file": "src/plugins/boxbox.carto",
-    "line": 99
+    "line": 98
    },
    "hash": "d5b6f5"
   },
@@ -14793,7 +16492,7 @@
    "context": {
     "node": "rules",
     "file": "src/plugins/boxbox.carto",
-    "line": 100
+    "line": 99
    },
    "hash": "709e1a"
   },
@@ -14803,7 +16502,7 @@
    "context": {
     "node": "rules",
     "file": "src/plugins/boxbox.carto",
-    "line": 100
+    "line": 99
    },
    "hash": "0e4d81"
   },
@@ -14813,7 +16512,7 @@
    "context": {
     "node": "rules",
     "file": "src/plugins/boxbox.carto",
-    "line": 101
+    "line": 100
    },
    "hash": "224d3d"
   },
@@ -14823,7 +16522,7 @@
    "context": {
     "node": "rules",
     "file": "src/plugins/boxbox.carto",
-    "line": 101
+    "line": 100
    },
    "hash": "0e4d81"
   },
@@ -14833,7 +16532,7 @@
    "context": {
     "node": "staff",
     "file": "src/plugins/boxbox.carto",
-    "line": 156
+    "line": 155
    },
    "hash": "cdbe88"
   },
@@ -14843,7 +16542,7 @@
    "context": {
     "node": "staff",
     "file": "src/plugins/boxbox.carto",
-    "line": 165
+    "line": 164
    },
    "hash": "054534"
   },
@@ -14853,7 +16552,7 @@
    "context": {
     "node": "staff",
     "file": "src/plugins/boxbox.carto",
-    "line": 166
+    "line": 165
    },
    "hash": "d9f082"
   },
@@ -14863,7 +16562,7 @@
    "context": {
     "node": "staff",
     "file": "src/plugins/boxbox.carto",
-    "line": 167
+    "line": 166
    },
    "hash": "f98934"
   },
@@ -14873,7 +16572,7 @@
    "context": {
     "node": "staff",
     "file": "src/plugins/boxbox.carto",
-    "line": 157
+    "line": 156
    },
    "hash": "962bd9"
   },
@@ -14883,7 +16582,7 @@
    "context": {
     "node": "staff",
     "file": "src/plugins/boxbox.carto",
-    "line": 158
+    "line": 157
    },
    "hash": "6d12e4"
   },
@@ -14893,7 +16592,7 @@
    "context": {
     "node": "staff",
     "file": "src/plugins/boxbox.carto",
-    "line": 159
+    "line": 158
    },
    "hash": "0d5c95"
   },
@@ -14903,7 +16602,7 @@
    "context": {
     "node": "staff",
     "file": "src/plugins/boxbox.carto",
-    "line": 160
+    "line": 159
    },
    "hash": "eb3a05"
   },
@@ -14913,7 +16612,7 @@
    "context": {
     "node": "staff",
     "file": "src/plugins/boxbox.carto",
-    "line": 161
+    "line": 160
    },
    "hash": "1ec2dc"
   },
@@ -14923,7 +16622,7 @@
    "context": {
     "node": "staff",
     "file": "src/plugins/boxbox.carto",
-    "line": 162
+    "line": 161
    },
    "hash": "54508a"
   },
@@ -14933,7 +16632,7 @@
    "context": {
     "node": "staff",
     "file": "src/plugins/boxbox.carto",
-    "line": 163
+    "line": 162
    },
    "hash": "53a615"
   },
@@ -14943,7 +16642,7 @@
    "context": {
     "node": "staff",
     "file": "src/plugins/boxbox.carto",
-    "line": 164
+    "line": 163
    },
    "hash": "d31c57"
   },
@@ -14953,7 +16652,7 @@
    "context": {
     "node": "start",
     "file": "src/plugins/boxbox.carto",
-    "line": 29
+    "line": 28
    },
    "hash": "3486c4"
   },
@@ -14963,7 +16662,7 @@
    "context": {
     "node": "start",
     "file": "src/plugins/boxbox.carto",
-    "line": 34
+    "line": 33
    },
    "hash": "d08d77"
   },
@@ -14973,7 +16672,7 @@
    "context": {
     "node": "start",
     "file": "src/plugins/boxbox.carto",
-    "line": 30
+    "line": 29
    },
    "hash": "4ff05c"
   },
@@ -14983,7 +16682,7 @@
    "context": {
     "node": "start",
     "file": "src/plugins/boxbox.carto",
-    "line": 30
+    "line": 29
    },
    "hash": "517e34"
   },
@@ -14993,7 +16692,7 @@
    "context": {
     "node": "start",
     "file": "src/plugins/boxbox.carto",
-    "line": 31
+    "line": 30
    },
    "hash": "b438d2"
   },
@@ -15003,7 +16702,7 @@
    "context": {
     "node": "start",
     "file": "src/plugins/boxbox.carto",
-    "line": 31
+    "line": 30
    },
    "hash": "ed17cf"
   },
@@ -15013,7 +16712,7 @@
    "context": {
     "node": "start",
     "file": "src/plugins/boxbox.carto",
-    "line": 32
+    "line": 31
    },
    "hash": "226ca4"
   },
@@ -15023,7 +16722,7 @@
    "context": {
     "node": "start",
     "file": "src/plugins/boxbox.carto",
-    "line": 32
+    "line": 31
    },
    "hash": "38f9d5"
   },
@@ -15033,7 +16732,7 @@
    "context": {
     "node": "start",
     "file": "src/plugins/boxbox.carto",
-    "line": 33
+    "line": 32
    },
    "hash": "0dacb9"
   },
@@ -15043,7 +16742,7 @@
    "context": {
     "node": "start",
     "file": "src/plugins/boxbox.carto",
-    "line": 33
+    "line": 32
    },
    "hash": "d15466"
   },
@@ -15053,7 +16752,7 @@
    "context": {
     "node": "teams",
     "file": "src/plugins/boxbox.carto",
-    "line": 78
+    "line": 77
    },
    "hash": "e51d1a"
   },
@@ -15063,7 +16762,7 @@
    "context": {
     "node": "teams",
     "file": "src/plugins/boxbox.carto",
-    "line": 79
+    "line": 78
    },
    "hash": "f1afec"
   },
@@ -15073,7 +16772,7 @@
    "context": {
     "node": "teams",
     "file": "src/plugins/boxbox.carto",
-    "line": 80
+    "line": 79
    },
    "hash": "559718"
   },
@@ -15083,7 +16782,7 @@
    "context": {
     "node": "teams",
     "file": "src/plugins/boxbox.carto",
-    "line": 81
+    "line": 80
    },
    "hash": "0a8d56"
   },
@@ -15093,7 +16792,7 @@
    "context": {
     "node": "teams",
     "file": "src/plugins/boxbox.carto",
-    "line": 82
+    "line": 81
    },
    "hash": "62e345"
   },
@@ -15103,7 +16802,7 @@
    "context": {
     "node": "teams",
     "file": "src/plugins/boxbox.carto",
-    "line": 83
+    "line": 82
    },
    "hash": "47bd65"
   },
@@ -15113,7 +16812,7 @@
    "context": {
     "node": "teams",
     "file": "src/plugins/boxbox.carto",
-    "line": 83
+    "line": 82
    },
    "hash": "1c2e2a"
   },
@@ -15123,7 +16822,7 @@
    "context": {
     "node": "teams",
     "file": "src/plugins/boxbox.carto",
-    "line": 84
+    "line": 83
    },
    "hash": "09ebf3"
   },
@@ -15133,7 +16832,7 @@
    "context": {
     "node": "faq_locked",
     "file": "src/plugins/chatdesign.carto",
-    "line": 28
+    "line": 27
    },
    "hash": "9b2afc"
   },
@@ -15143,7 +16842,7 @@
    "context": {
     "node": "faq_locked",
     "file": "src/plugins/chatdesign.carto",
-    "line": 29
+    "line": 28
    },
    "hash": "9a34e7"
   },
@@ -15153,7 +16852,7 @@
    "context": {
     "node": "faq_locked",
     "file": "src/plugins/chatdesign.carto",
-    "line": 30
+    "line": 29
    },
    "hash": "0b11c0"
   },
@@ -15163,7 +16862,7 @@
    "context": {
     "node": "faq_nick",
     "file": "src/plugins/chatdesign.carto",
-    "line": 22
+    "line": 21
    },
    "hash": "3a5b6a"
   },
@@ -15173,7 +16872,7 @@
    "context": {
     "node": "faq_nick",
     "file": "src/plugins/chatdesign.carto",
-    "line": 23
+    "line": 22
    },
    "hash": "8f5f17"
   },
@@ -15183,7 +16882,7 @@
    "context": {
     "node": "faq_nick",
     "file": "src/plugins/chatdesign.carto",
-    "line": 24
+    "line": 23
    },
    "hash": "c39cab"
   },
@@ -15193,7 +16892,7 @@
    "context": {
     "node": "overview",
     "file": "src/plugins/chatdesign.carto",
-    "line": 11
+    "line": 10
    },
    "hash": "d4460d"
   },
@@ -15203,7 +16902,7 @@
    "context": {
     "node": "overview",
     "file": "src/plugins/chatdesign.carto",
-    "line": 12
+    "line": 11
    },
    "hash": "6b1c81"
   },
@@ -15213,7 +16912,7 @@
    "context": {
     "node": "overview",
     "file": "src/plugins/chatdesign.carto",
-    "line": 14
+    "line": 13
    },
    "hash": "a5226c"
   },
@@ -15223,7 +16922,7 @@
    "context": {
     "node": "overview",
     "file": "src/plugins/chatdesign.carto",
-    "line": 14
+    "line": 13
    },
    "hash": "f3adfc"
   },
@@ -15233,7 +16932,7 @@
    "context": {
     "node": "overview",
     "file": "src/plugins/chatdesign.carto",
-    "line": 15
+    "line": 14
    },
    "hash": "01d3c1"
   },
@@ -15243,7 +16942,7 @@
    "context": {
     "node": "overview",
     "file": "src/plugins/chatdesign.carto",
-    "line": 17
+    "line": 16
    },
    "hash": "c7de04"
   },
@@ -15253,7 +16952,7 @@
    "context": {
     "node": "overview",
     "file": "src/plugins/chatdesign.carto",
-    "line": 18
+    "line": 17
    },
    "hash": "1e160b"
   },
@@ -15266,7 +16965,7 @@
     ],
     "node": "overview",
     "file": "src/plugins/chatdesign.carto",
-    "line": 19
+    "line": 18
    },
    "hash": "f2ec52"
   },
@@ -15276,7 +16975,7 @@
    "context": {
     "node": "staff",
     "file": "src/plugins/chatdesign.carto",
-    "line": 34
+    "line": 33
    },
    "hash": "b835ec"
   },
@@ -15286,7 +16985,7 @@
    "context": {
     "node": "staff",
     "file": "src/plugins/chatdesign.carto",
-    "line": 35
+    "line": 34
    },
    "hash": "373cfd"
   },
@@ -15296,7 +16995,7 @@
    "context": {
     "node": "staff",
     "file": "src/plugins/chatdesign.carto",
-    "line": 36
+    "line": 35
    },
    "hash": "e4b1ed"
   },
@@ -15306,7 +17005,7 @@
    "context": {
     "node": "staff",
     "file": "src/plugins/chatdesign.carto",
-    "line": 37
+    "line": 36
    },
    "hash": "689ced"
   },
@@ -15316,7 +17015,7 @@
    "context": {
     "node": "staff",
     "file": "src/plugins/chatdesign.carto",
-    "line": 38
+    "line": 37
    },
    "hash": "9483e2"
   },
@@ -15326,7 +17025,7 @@
    "context": {
     "node": "commands",
     "file": "src/plugins/gsit.carto",
-    "line": 24
+    "line": 23
    },
    "hash": "8ddc32"
   },
@@ -15336,7 +17035,7 @@
    "context": {
     "node": "commands",
     "file": "src/plugins/gsit.carto",
-    "line": 25
+    "line": 24
    },
    "hash": "eb4066"
   },
@@ -15346,7 +17045,7 @@
    "context": {
     "node": "commands",
     "file": "src/plugins/gsit.carto",
-    "line": 26
+    "line": 25
    },
    "hash": "77a6ef"
   },
@@ -15356,7 +17055,7 @@
    "context": {
     "node": "commands",
     "file": "src/plugins/gsit.carto",
-    "line": 27
+    "line": 26
    },
    "hash": "ae1090"
   },
@@ -15366,7 +17065,7 @@
    "context": {
     "node": "commands",
     "file": "src/plugins/gsit.carto",
-    "line": 28
+    "line": 27
    },
    "hash": "1d14ae"
   },
@@ -15376,7 +17075,7 @@
    "context": {
     "node": "commands",
     "file": "src/plugins/gsit.carto",
-    "line": 29
+    "line": 28
    },
    "hash": "edd6f9"
   },
@@ -15386,7 +17085,7 @@
    "context": {
     "node": "commands",
     "file": "src/plugins/gsit.carto",
-    "line": 30
+    "line": 29
    },
    "hash": "8c1de3"
   },
@@ -15396,7 +17095,7 @@
    "context": {
     "node": "commands",
     "file": "src/plugins/gsit.carto",
-    "line": 31
+    "line": 30
    },
    "hash": "cb801c"
   },
@@ -15406,7 +17105,7 @@
    "context": {
     "node": "crawling",
     "file": "src/plugins/gsit.carto",
-    "line": 42
+    "line": 41
    },
    "hash": "7ac69f"
   },
@@ -15416,7 +17115,7 @@
    "context": {
     "node": "crawling",
     "file": "src/plugins/gsit.carto",
-    "line": 43
+    "line": 42
    },
    "hash": "ca3590"
   },
@@ -15426,7 +17125,7 @@
    "context": {
     "node": "crawling",
     "file": "src/plugins/gsit.carto",
-    "line": 44
+    "line": 43
    },
    "hash": "881142"
   },
@@ -15436,7 +17135,7 @@
    "context": {
     "node": "crawling",
     "file": "src/plugins/gsit.carto",
-    "line": 45
+    "line": 44
    },
    "hash": "4f42fb"
   },
@@ -15446,7 +17145,7 @@
    "context": {
     "node": "faq_cant",
     "file": "src/plugins/gsit.carto",
-    "line": 57
+    "line": 56
    },
    "hash": "abbffc"
   },
@@ -15456,7 +17155,7 @@
    "context": {
     "node": "faq_cant",
     "file": "src/plugins/gsit.carto",
-    "line": 58
+    "line": 57
    },
    "hash": "f786e0"
   },
@@ -15466,7 +17165,7 @@
    "context": {
     "node": "faq_cant",
     "file": "src/plugins/gsit.carto",
-    "line": 59
+    "line": 58
    },
    "hash": "4f5f5c"
   },
@@ -15476,7 +17175,7 @@
    "context": {
     "node": "faq_cant",
     "file": "src/plugins/gsit.carto",
-    "line": 60
+    "line": 59
    },
    "hash": "aadb45"
   },
@@ -15486,7 +17185,7 @@
    "context": {
     "node": "overview",
     "file": "src/plugins/gsit.carto",
-    "line": 11
+    "line": 10
    },
    "hash": "159e38"
   },
@@ -15496,7 +17195,7 @@
    "context": {
     "node": "overview",
     "file": "src/plugins/gsit.carto",
-    "line": 20
+    "line": 19
    },
    "hash": "77b5b6"
   },
@@ -15506,7 +17205,7 @@
    "context": {
     "node": "overview",
     "file": "src/plugins/gsit.carto",
-    "line": 21
+    "line": 20
    },
    "hash": "abbffc"
   },
@@ -15516,7 +17215,7 @@
    "context": {
     "node": "overview",
     "file": "src/plugins/gsit.carto",
-    "line": 12
+    "line": 11
    },
    "hash": "a13b66"
   },
@@ -15526,7 +17225,7 @@
    "context": {
     "node": "overview",
     "file": "src/plugins/gsit.carto",
-    "line": 14
+    "line": 13
    },
    "hash": "08326f"
   },
@@ -15536,7 +17235,7 @@
    "context": {
     "node": "overview",
     "file": "src/plugins/gsit.carto",
-    "line": 14
+    "line": 13
    },
    "hash": "b48f50"
   },
@@ -15546,7 +17245,7 @@
    "context": {
     "node": "overview",
     "file": "src/plugins/gsit.carto",
-    "line": 15
+    "line": 14
    },
    "hash": "48d318"
   },
@@ -15556,7 +17255,7 @@
    "context": {
     "node": "overview",
     "file": "src/plugins/gsit.carto",
-    "line": 15
+    "line": 14
    },
    "hash": "2bd61e"
   },
@@ -15569,7 +17268,7 @@
     ],
     "node": "overview",
     "file": "src/plugins/gsit.carto",
-    "line": 17
+    "line": 16
    },
    "hash": "b269dc"
   },
@@ -15579,7 +17278,7 @@
    "context": {
     "node": "overview",
     "file": "src/plugins/gsit.carto",
-    "line": 18
+    "line": 17
    },
    "hash": "6e5147"
   },
@@ -15589,7 +17288,7 @@
    "context": {
     "node": "overview",
     "file": "src/plugins/gsit.carto",
-    "line": 19
+    "line": 18
    },
    "hash": "808332"
   },
@@ -15599,7 +17298,7 @@
    "context": {
     "node": "playersit",
     "file": "src/plugins/gsit.carto",
-    "line": 35
+    "line": 34
    },
    "hash": "cac6c3"
   },
@@ -15609,7 +17308,7 @@
    "context": {
     "node": "playersit",
     "file": "src/plugins/gsit.carto",
-    "line": 36
+    "line": 35
    },
    "hash": "6fa268"
   },
@@ -15619,7 +17318,7 @@
    "context": {
     "node": "playersit",
     "file": "src/plugins/gsit.carto",
-    "line": 37
+    "line": 36
    },
    "hash": "1d065b"
   },
@@ -15629,7 +17328,7 @@
    "context": {
     "node": "playersit",
     "file": "src/plugins/gsit.carto",
-    "line": 38
+    "line": 37
    },
    "hash": "442d6d"
   },
@@ -15639,7 +17338,7 @@
    "context": {
     "node": "toggles",
     "file": "src/plugins/gsit.carto",
-    "line": 49
+    "line": 48
    },
    "hash": "5d9853"
   },
@@ -15649,7 +17348,7 @@
    "context": {
     "node": "toggles",
     "file": "src/plugins/gsit.carto",
-    "line": 50
+    "line": 49
    },
    "hash": "797a6b"
   },
@@ -15659,7 +17358,7 @@
    "context": {
     "node": "toggles",
     "file": "src/plugins/gsit.carto",
-    "line": 51
+    "line": 50
    },
    "hash": "bcd989"
   },
@@ -15669,7 +17368,7 @@
    "context": {
     "node": "toggles",
     "file": "src/plugins/gsit.carto",
-    "line": 52
+    "line": 51
    },
    "hash": "2e7ff6"
   },
@@ -15679,7 +17378,7 @@
    "context": {
     "node": "toggles",
     "file": "src/plugins/gsit.carto",
-    "line": 53
+    "line": 52
    },
    "hash": "a24797"
   },
@@ -15689,7 +17388,7 @@
    "context": {
     "node": "faq_doors",
     "file": "src/plugins/pentara.carto",
-    "line": 21
+    "line": 25
    },
    "hash": "e6f170"
   },
@@ -15699,7 +17398,7 @@
    "context": {
     "node": "faq_doors",
     "file": "src/plugins/pentara.carto",
-    "line": 22
+    "line": 26
    },
    "hash": "1e062e"
   },
@@ -15709,7 +17408,7 @@
    "context": {
     "node": "faq_doors",
     "file": "src/plugins/pentara.carto",
-    "line": 23
+    "line": 27
    },
    "hash": "a3211a"
   },
@@ -15723,15 +17422,25 @@
    },
    "hash": "76ca9c"
   },
+  "plugins.pentara.pentara.overview.10": {
+   "source": "Chest shops",
+   "placeholders": [],
+   "context": {
+    "node": "overview",
+    "file": "src/plugins/pentara.carto",
+    "line": 19
+   },
+   "hash": "6b1e28"
+  },
   "plugins.pentara.pentara.overview.2": {
-   "source": "PentaraSMP's own plugin. Most of it works behind the scenes. The part you'll notice is double doors.",
+   "source": "PentaraSMP's own plugin. Most of it works behind the scenes. The parts you'll notice are double doors and chest shops.",
    "placeholders": [],
    "context": {
     "node": "overview",
     "file": "src/plugins/pentara.carto",
     "line": 12
    },
-   "hash": "f66d46"
+   "hash": "55b025"
   },
   "plugins.pentara.pentara.overview.3": {
    "source": "🚪 Double doors",
@@ -15769,7 +17478,7 @@
    "context": {
     "node": "overview",
     "file": "src/plugins/pentara.carto",
-    "line": 17
+    "line": 18
    },
    "hash": "75eb55"
   },
@@ -15782,9 +17491,29 @@
     ],
     "node": "overview",
     "file": "src/plugins/pentara.carto",
-    "line": 18
+    "line": 22
    },
    "hash": "749669"
+  },
+  "plugins.pentara.pentara.overview.8": {
+   "source": "🛒 Chest shops",
+   "placeholders": [],
+   "context": {
+    "node": "overview",
+    "file": "src/plugins/pentara.carto",
+    "line": 16
+   },
+   "hash": "d9d483"
+  },
+  "plugins.pentara.pentara.overview.9": {
+   "source": "Sell items from a chest only you can open. Buyers pay at a sign on the front.",
+   "placeholders": [],
+   "context": {
+    "node": "overview",
+    "file": "src/plugins/pentara.carto",
+    "line": 16
+   },
+   "hash": "1140df"
   },
   "plugins.pentara.pentara.staff.1": {
    "source": "🏰 PentaraPlugin · Event dimensions",
@@ -15792,7 +17521,7 @@
    "context": {
     "node": "staff",
     "file": "src/plugins/pentara.carto",
-    "line": 27
+    "line": 31
    },
    "hash": "6692c8"
   },
@@ -15802,7 +17531,7 @@
    "context": {
     "node": "staff",
     "file": "src/plugins/pentara.carto",
-    "line": 28
+    "line": 32
    },
    "hash": "0de3d2"
   },
@@ -15812,7 +17541,7 @@
    "context": {
     "node": "staff",
     "file": "src/plugins/pentara.carto",
-    "line": 29
+    "line": 33
    },
    "hash": "a146e3"
   },
@@ -15822,7 +17551,7 @@
    "context": {
     "node": "staff",
     "file": "src/plugins/pentara.carto",
-    "line": 30
+    "line": 34
    },
    "hash": "4a9b89"
   },
@@ -15832,7 +17561,7 @@
    "context": {
     "node": "staff",
     "file": "src/plugins/pentara.carto",
-    "line": 31
+    "line": 35
    },
    "hash": "e02617"
   },
@@ -15842,7 +17571,7 @@
    "context": {
     "node": "staff",
     "file": "src/plugins/pentara.carto",
-    "line": 32
+    "line": 36
    },
    "hash": "ff6bc1"
   },
@@ -15852,7 +17581,7 @@
    "context": {
     "node": "allowed",
     "file": "src/plugins/pronouns.carto",
-    "line": 39
+    "line": 38
    },
    "hash": "9a1136"
   },
@@ -15862,7 +17591,7 @@
    "context": {
     "node": "allowed",
     "file": "src/plugins/pronouns.carto",
-    "line": 40
+    "line": 39
    },
    "hash": "3de74f"
   },
@@ -15872,7 +17601,7 @@
    "context": {
     "node": "allowed",
     "file": "src/plugins/pronouns.carto",
-    "line": 41
+    "line": 40
    },
    "hash": "aaa584"
   },
@@ -15882,7 +17611,7 @@
    "context": {
     "node": "allowed",
     "file": "src/plugins/pronouns.carto",
-    "line": 42
+    "line": 41
    },
    "hash": "20dcef"
   },
@@ -15892,7 +17621,7 @@
    "context": {
     "node": "commands",
     "file": "src/plugins/pronouns.carto",
-    "line": 23
+    "line": 22
    },
    "hash": "7bd75e"
   },
@@ -15902,7 +17631,7 @@
    "context": {
     "node": "commands",
     "file": "src/plugins/pronouns.carto",
-    "line": 24
+    "line": 23
    },
    "hash": "4d3b01"
   },
@@ -15912,7 +17641,7 @@
    "context": {
     "node": "commands",
     "file": "src/plugins/pronouns.carto",
-    "line": 25
+    "line": 24
    },
    "hash": "bc8029"
   },
@@ -15922,7 +17651,7 @@
    "context": {
     "node": "commands",
     "file": "src/plugins/pronouns.carto",
-    "line": 26
+    "line": 25
    },
    "hash": "28302d"
   },
@@ -15932,7 +17661,7 @@
    "context": {
     "node": "commands",
     "file": "src/plugins/pronouns.carto",
-    "line": 27
+    "line": 26
    },
    "hash": "88f202"
   },
@@ -15942,7 +17671,7 @@
    "context": {
     "node": "commands",
     "file": "src/plugins/pronouns.carto",
-    "line": 27
+    "line": 26
    },
    "hash": "b78b5c"
   },
@@ -15952,7 +17681,7 @@
    "context": {
     "node": "commands",
     "file": "src/plugins/pronouns.carto",
-    "line": 28
+    "line": 27
    },
    "hash": "5ebeac"
   },
@@ -15962,7 +17691,7 @@
    "context": {
     "node": "gradients",
     "file": "src/plugins/pronouns.carto",
-    "line": 32
+    "line": 31
    },
    "hash": "67885f"
   },
@@ -15972,7 +17701,7 @@
    "context": {
     "node": "gradients",
     "file": "src/plugins/pronouns.carto",
-    "line": 33
+    "line": 32
    },
    "hash": "42db46"
   },
@@ -15982,7 +17711,7 @@
    "context": {
     "node": "gradients",
     "file": "src/plugins/pronouns.carto",
-    "line": 34
+    "line": 33
    },
    "hash": "08c34a"
   },
@@ -15992,7 +17721,7 @@
    "context": {
     "node": "gradients",
     "file": "src/plugins/pronouns.carto",
-    "line": 35
+    "line": 34
    },
    "hash": "954f93"
   },
@@ -16002,7 +17731,7 @@
    "context": {
     "node": "gradients",
     "file": "src/plugins/pronouns.carto",
-    "line": 35
+    "line": 34
    },
    "hash": "ffba50"
   },
@@ -16012,7 +17741,7 @@
    "context": {
     "node": "overview",
     "file": "src/plugins/pronouns.carto",
-    "line": 11
+    "line": 10
    },
    "hash": "759364"
   },
@@ -16025,7 +17754,7 @@
     ],
     "node": "overview",
     "file": "src/plugins/pronouns.carto",
-    "line": 20
+    "line": 19
    },
    "hash": "f2ec52"
   },
@@ -16035,7 +17764,7 @@
    "context": {
     "node": "overview",
     "file": "src/plugins/pronouns.carto",
-    "line": 12
+    "line": 11
    },
    "hash": "5ac8b1"
   },
@@ -16045,7 +17774,7 @@
    "context": {
     "node": "overview",
     "file": "src/plugins/pronouns.carto",
-    "line": 14
+    "line": 13
    },
    "hash": "49be2a"
   },
@@ -16055,7 +17784,7 @@
    "context": {
     "node": "overview",
     "file": "src/plugins/pronouns.carto",
-    "line": 14
+    "line": 13
    },
    "hash": "e59304"
   },
@@ -16065,7 +17794,7 @@
    "context": {
     "node": "overview",
     "file": "src/plugins/pronouns.carto",
-    "line": 15
+    "line": 14
    },
    "hash": "973385"
   },
@@ -16075,7 +17804,7 @@
    "context": {
     "node": "overview",
     "file": "src/plugins/pronouns.carto",
-    "line": 15
+    "line": 14
    },
    "hash": "9fcf2a"
   },
@@ -16088,7 +17817,7 @@
     ],
     "node": "overview",
     "file": "src/plugins/pronouns.carto",
-    "line": 17
+    "line": 16
    },
    "hash": "b269dc"
   },
@@ -16098,7 +17827,7 @@
    "context": {
     "node": "overview",
     "file": "src/plugins/pronouns.carto",
-    "line": 18
+    "line": 17
    },
    "hash": "ab6461"
   },
@@ -16108,7 +17837,7 @@
    "context": {
     "node": "overview",
     "file": "src/plugins/pronouns.carto",
-    "line": 19
+    "line": 18
    },
    "hash": "64944e"
   },
@@ -16118,7 +17847,7 @@
    "context": {
     "node": "staff",
     "file": "src/plugins/pronouns.carto",
-    "line": 46
+    "line": 45
    },
    "hash": "2b41d0"
   },
@@ -16128,7 +17857,7 @@
    "context": {
     "node": "staff",
     "file": "src/plugins/pronouns.carto",
-    "line": 47
+    "line": 46
    },
    "hash": "2792dc"
   },
@@ -16138,9 +17867,665 @@
    "context": {
     "node": "staff",
     "file": "src/plugins/pronouns.carto",
-    "line": 48
+    "line": 47
    },
    "hash": "90cf1f"
+  },
+  "plugins.shops.shops.buying.1": {
+   "source": "🛒 Chest Shops · Buying",
+   "placeholders": [],
+   "context": {
+    "node": "buying",
+    "file": "src/plugins/shops.carto",
+    "line": 35
+   },
+   "hash": "ad26b9"
+  },
+  "plugins.shops.shops.buying.2": {
+   "source": "Right-click the shop sign with the price anywhere in your inventory. The payment is taken and the item goes straight into your inventory.",
+   "placeholders": [],
+   "context": {
+    "node": "buying",
+    "file": "src/plugins/shops.carto",
+    "line": 36
+   },
+   "hash": "735e8c"
+  },
+  "plugins.shops.shops.buying.3": {
+   "source": "**Sneak** and right-click the sign to look at the stock first. Items are sold in order, so the first one you see is the one you'll get next.",
+   "placeholders": [],
+   "context": {
+    "node": "buying",
+    "file": "src/plugins/shops.carto",
+    "line": 37
+   },
+   "hash": "6b3ef4"
+  },
+  "plugins.shops.shops.buying.4": {
+   "source": "= OUT OF STOCK =",
+   "placeholders": [],
+   "context": {
+    "node": "buying",
+    "file": "src/plugins/shops.carto",
+    "line": 38
+   },
+   "hash": "39e534"
+  },
+  "plugins.shops.shops.buying.5": {
+   "source": "A glowing red sign has nothing left to sell.",
+   "placeholders": [],
+   "context": {
+    "node": "buying",
+    "file": "src/plugins/shops.carto",
+    "line": 38
+   },
+   "hash": "84a808"
+  },
+  "plugins.shops.shops.buying.6": {
+   "source": "SHOP FULL",
+   "placeholders": [],
+   "context": {
+    "node": "buying",
+    "file": "src/plugins/shops.carto",
+    "line": 39
+   },
+   "hash": "08ca8f"
+  },
+  "plugins.shops.shops.buying.7": {
+   "source": "The chest has no room for your payment. Let the owner know.",
+   "placeholders": [],
+   "context": {
+    "node": "buying",
+    "file": "src/plugins/shops.carto",
+    "line": 39
+   },
+   "hash": "9b8ccb"
+  },
+  "plugins.shops.shops.buying.8": {
+   "source": "Make sure you have space in your inventory, or the trade won't go through.",
+   "placeholders": [],
+   "context": {
+    "node": "buying",
+    "file": "src/plugins/shops.carto",
+    "line": 40
+   },
+   "hash": "65b16e"
+  },
+  "plugins.shops.shops.commands.1": {
+   "source": "🛒 Chest Shops · Commands",
+   "placeholders": [],
+   "context": {
+    "node": "commands",
+    "file": "src/plugins/shops.carto",
+    "line": 44
+   },
+   "hash": "222633"
+  },
+  "plugins.shops.shops.commands.2": {
+   "source": "Show how to make a shop.",
+   "placeholders": [],
+   "context": {
+    "node": "commands",
+    "file": "src/plugins/shops.carto",
+    "line": 45
+   },
+   "hash": "10652e"
+  },
+  "plugins.shops.shops.commands.3": {
+   "source": "Set up a shop, then right-click the sign on its chest. Run it again and click one of your shop signs to change its prices.",
+   "placeholders": [],
+   "context": {
+    "node": "commands",
+    "file": "src/plugins/shops.carto",
+    "line": 46
+   },
+   "hash": "24de38"
+  },
+  "plugins.shops.shops.commands.4": {
+   "source": "Stop creating a shop before you click a sign.",
+   "placeholders": [],
+   "context": {
+    "node": "commands",
+    "file": "src/plugins/shops.carto",
+    "line": 47
+   },
+   "hash": "4abeaa"
+  },
+  "plugins.shops.shops.commands.5": {
+   "source": "List your shops with their locations and how many sales each has made.",
+   "placeholders": [],
+   "context": {
+    "node": "commands",
+    "file": "src/plugins/shops.carto",
+    "line": 48
+   },
+   "hash": "f4c313"
+  },
+  "plugins.shops.shops.commands.6": {
+   "source": "Right-click one of your own shop signs to see its stock and sales.",
+   "placeholders": [],
+   "context": {
+    "node": "commands",
+    "file": "src/plugins/shops.carto",
+    "line": 49
+   },
+   "hash": "7b096d"
+  },
+  "plugins.shops.shops.faq_close.1": {
+   "source": "Closing your shop",
+   "placeholders": [],
+   "context": {
+    "node": "faq_close",
+    "file": "src/plugins/shops.carto",
+    "line": 74
+   },
+   "hash": "c0516d"
+  },
+  "plugins.shops.shops.faq_close.2": {
+   "source": "Break the sign. Your chest stays, and you can open it as normal.",
+   "placeholders": [],
+   "context": {
+    "node": "faq_close",
+    "file": "src/plugins/shops.carto",
+    "line": 75
+   },
+   "hash": "731632"
+  },
+  "plugins.shops.shops.faq_close.3": {
+   "source": "Breaking the chest also closes the shop, and everything inside drops on the floor.",
+   "placeholders": [],
+   "context": {
+    "node": "faq_close",
+    "file": "src/plugins/shops.carto",
+    "line": 76
+   },
+   "hash": "290cde"
+  },
+  "plugins.shops.shops.faq_multiple.1": {
+   "source": "Selling more than one thing",
+   "placeholders": [],
+   "context": {
+    "node": "faq_multiple",
+    "file": "src/plugins/shops.carto",
+    "line": 86
+   },
+   "hash": "7960f7"
+  },
+  "plugins.shops.shops.faq_multiple.2": {
+   "source": "Yes. Put a sign on another side of the chest and make it a second shop. Every shop on a chest has to be yours, and they all sell from, and pay into, the same chest.",
+   "placeholders": [],
+   "context": {
+    "node": "faq_multiple",
+    "file": "src/plugins/shops.carto",
+    "line": 87
+   },
+   "hash": "005daa"
+  },
+  "plugins.shops.shops.faq_placed.1": {
+   "source": "\"You can only make a shop from a chest you placed\"",
+   "placeholders": [],
+   "context": {
+    "node": "faq_placed",
+    "file": "src/plugins/shops.carto",
+    "line": 91
+   },
+   "hash": "da106e"
+  },
+  "plugins.shops.shops.faq_placed.2": {
+   "source": "Chests remember who placed them, so nobody can turn your chest into their shop. Place a new chest yourself and use that.",
+   "placeholders": [],
+   "context": {
+    "node": "faq_placed",
+    "file": "src/plugins/shops.carto",
+    "line": 92
+   },
+   "hash": "130192"
+  },
+  "plugins.shops.shops.faq_price.1": {
+   "source": "Changing your prices",
+   "placeholders": [],
+   "context": {
+    "node": "faq_price",
+    "file": "src/plugins/shops.carto",
+    "line": 69
+   },
+   "hash": "59c4f4"
+  },
+  "plugins.shops.shops.faq_price.2": {
+   "source": "Run `/shop create` again with the new prices, then right-click your shop sign. It keeps its sales count.",
+   "placeholders": [],
+   "context": {
+    "node": "faq_price",
+    "file": "src/plugins/shops.carto",
+    "line": 70
+   },
+   "hash": "a8afa2"
+  },
+  "plugins.shops.shops.faq_safe.1": {
+   "source": "Is my stuff safe?",
+   "placeholders": [],
+   "context": {
+    "node": "faq_safe",
+    "file": "src/plugins/shops.carto",
+    "line": 63
+   },
+   "hash": "de9c6b"
+  },
+  "plugins.shops.shops.faq_safe.2": {
+   "source": "Only you can open your shop's chest or break its sign. Hoppers can't pull items out, and explosions, pistons and mobs can't break it. Nobody can put a chest next to yours to make a double chest they can open.",
+   "placeholders": [],
+   "context": {
+    "node": "faq_safe",
+    "file": "src/plugins/shops.carto",
+    "line": 64
+   },
+   "hash": "f5d732"
+  },
+  "plugins.shops.shops.faq_safe.3": {
+   "source": "Staff can open shops to sort out problems.",
+   "placeholders": [],
+   "context": {
+    "node": "faq_safe",
+    "file": "src/plugins/shops.carto",
+    "line": 65
+   },
+   "hash": "28ef83"
+  },
+  "plugins.shops.shops.faq_sales.1": {
+   "source": "Sale notifications",
+   "placeholders": [],
+   "context": {
+    "node": "faq_sales",
+    "file": "src/plugins/shops.carto",
+    "line": 80
+   },
+   "hash": "d40b01"
+  },
+  "plugins.shops.shops.faq_sales.2": {
+   "source": "If you're online you get a message every time something sells, and a warning when a shop runs out of stock.",
+   "placeholders": [],
+   "context": {
+    "node": "faq_sales",
+    "file": "src/plugins/shops.carto",
+    "line": 81
+   },
+   "hash": "204028"
+  },
+  "plugins.shops.shops.faq_sales.3": {
+   "source": "If you're offline, you get a summary of what sold and what you earned when you next join.",
+   "placeholders": [],
+   "context": {
+    "node": "faq_sales",
+    "file": "src/plugins/shops.carto",
+    "line": 82
+   },
+   "hash": "bcceef"
+  },
+  "plugins.shops.shops.faq.1": {
+   "source": "🛒 Chest Shops · FAQ",
+   "placeholders": [],
+   "context": {
+    "node": "faq",
+    "file": "src/plugins/shops.carto",
+    "line": 53
+   },
+   "hash": "41f87e"
+  },
+  "plugins.shops.shops.faq.2": {
+   "source": "Is my stuff safe?",
+   "placeholders": [],
+   "context": {
+    "node": "faq",
+    "file": "src/plugins/shops.carto",
+    "line": 55
+   },
+   "hash": "de9c6b"
+  },
+  "plugins.shops.shops.faq.3": {
+   "source": "How do I change my prices?",
+   "placeholders": [],
+   "context": {
+    "node": "faq",
+    "file": "src/plugins/shops.carto",
+    "line": 56
+   },
+   "hash": "09ce4c"
+  },
+  "plugins.shops.shops.faq.4": {
+   "source": "How do I close my shop?",
+   "placeholders": [],
+   "context": {
+    "node": "faq",
+    "file": "src/plugins/shops.carto",
+    "line": 57
+   },
+   "hash": "6eaf1d"
+  },
+  "plugins.shops.shops.faq.5": {
+   "source": "Will I know when something sells?",
+   "placeholders": [],
+   "context": {
+    "node": "faq",
+    "file": "src/plugins/shops.carto",
+    "line": 58
+   },
+   "hash": "8ae6fa"
+  },
+  "plugins.shops.shops.faq.6": {
+   "source": "Can one chest sell more than one thing?",
+   "placeholders": [],
+   "context": {
+    "node": "faq",
+    "file": "src/plugins/shops.carto",
+    "line": 59
+   },
+   "hash": "a63a97"
+  },
+  "plugins.shops.shops.faq.7": {
+   "source": "\"You can only make a shop from a chest you placed\"",
+   "placeholders": [],
+   "context": {
+    "node": "faq",
+    "file": "src/plugins/shops.carto",
+    "line": 60
+   },
+   "hash": "da106e"
+  },
+  "plugins.shops.shops.overview.1": {
+   "source": "🛒 Chest Shops",
+   "placeholders": [],
+   "context": {
+    "node": "overview",
+    "file": "src/plugins/shops.carto",
+    "line": 10
+   },
+   "hash": "7c8601"
+  },
+  "plugins.shops.shops.overview.10": {
+   "source": "Buying",
+   "placeholders": [],
+   "context": {
+    "node": "overview",
+    "file": "src/plugins/shops.carto",
+    "line": 18
+   },
+   "hash": "e87c8e"
+  },
+  "plugins.shops.shops.overview.11": {
+   "source": "Commands",
+   "placeholders": [],
+   "context": {
+    "node": "overview",
+    "file": "src/plugins/shops.carto",
+    "line": 19
+   },
+   "hash": "b269dc"
+  },
+  "plugins.shops.shops.overview.12": {
+   "source": "FAQ",
+   "placeholders": [],
+   "context": {
+    "node": "overview",
+    "file": "src/plugins/shops.carto",
+    "line": 20
+   },
+   "hash": "dbc468"
+  },
+  "plugins.shops.shops.overview.13": {
+   "source": "Staff",
+   "placeholders": [],
+   "context": {
+    "tags": [
+     "danger"
+    ],
+    "node": "overview",
+    "file": "src/plugins/shops.carto",
+    "line": 21
+   },
+   "hash": "681927"
+  },
+  "plugins.shops.shops.overview.2": {
+   "source": "Sell items from a chest that only you can open. Buyers pay at the sign and get the item straight out of your chest, so nobody can steal your stock.",
+   "placeholders": [],
+   "context": {
+    "node": "overview",
+    "file": "src/plugins/shops.carto",
+    "line": 11
+   },
+   "hash": "a685c4"
+  },
+  "plugins.shops.shops.overview.3": {
+   "source": "Sell",
+   "placeholders": [],
+   "context": {
+    "node": "overview",
+    "file": "src/plugins/shops.carto",
+    "line": 13
+   },
+   "hash": "2ec1e2"
+  },
+  "plugins.shops.shops.overview.4": {
+   "source": "Stock a chest, put a sign on it, run `/shop create` and click the sign.",
+   "placeholders": [],
+   "context": {
+    "node": "overview",
+    "file": "src/plugins/shops.carto",
+    "line": 13
+   },
+   "hash": "ba055e"
+  },
+  "plugins.shops.shops.overview.5": {
+   "source": "Buy",
+   "placeholders": [],
+   "context": {
+    "node": "overview",
+    "file": "src/plugins/shops.carto",
+    "line": 14
+   },
+   "hash": "64e3cb"
+  },
+  "plugins.shops.shops.overview.6": {
+   "source": "Right-click a shop sign with the price in your inventory.",
+   "placeholders": [],
+   "context": {
+    "node": "overview",
+    "file": "src/plugins/shops.carto",
+    "line": 14
+   },
+   "hash": "d08984"
+  },
+  "plugins.shops.shops.overview.7": {
+   "source": "Look first",
+   "placeholders": [],
+   "context": {
+    "node": "overview",
+    "file": "src/plugins/shops.carto",
+    "line": 15
+   },
+   "hash": "d35a7c"
+  },
+  "plugins.shops.shops.overview.8": {
+   "source": "**Sneak** and right-click a shop sign to see exactly what's for sale.",
+   "placeholders": [],
+   "context": {
+    "node": "overview",
+    "file": "src/plugins/shops.carto",
+    "line": 15
+   },
+   "hash": "345f43"
+  },
+  "plugins.shops.shops.overview.9": {
+   "source": "Opening a shop",
+   "placeholders": [],
+   "context": {
+    "tags": [
+     "primary"
+    ],
+    "node": "overview",
+    "file": "src/plugins/shops.carto",
+    "line": 17
+   },
+   "hash": "c1c521"
+  },
+  "plugins.shops.shops.setup.1": {
+   "source": "🛒 Chest Shops · Opening a shop",
+   "placeholders": [],
+   "context": {
+    "node": "setup",
+    "file": "src/plugins/shops.carto",
+    "line": 24
+   },
+   "hash": "ad621c"
+  },
+  "plugins.shops.shops.setup.10": {
+   "source": "Your sign then shows:\n```\nYourName\nSelling 1x Elytra\nCost 1x Diamond\nIn stock: 3\n```",
+   "placeholders": [],
+   "context": {
+    "node": "setup",
+    "file": "src/plugins/shops.carto",
+    "line": 29
+   },
+   "hash": "c2d400"
+  },
+  "plugins.shops.shops.setup.11": {
+   "source": "Payments go into the shop's chest. Open it to collect them, and keep some space free or the shop stops selling.",
+   "placeholders": [],
+   "context": {
+    "node": "setup",
+    "file": "src/plugins/shops.carto",
+    "line": 30
+   },
+   "hash": "1723f3"
+  },
+  "plugins.shops.shops.setup.12": {
+   "source": "You can only turn a chest you placed into a shop.",
+   "placeholders": [],
+   "context": {
+    "node": "setup",
+    "file": "src/plugins/shops.carto",
+    "line": 31
+   },
+   "hash": "0991d2"
+  },
+  "plugins.shops.shops.setup.2": {
+   "source": "1. Stock it",
+   "placeholders": [],
+   "context": {
+    "node": "setup",
+    "file": "src/plugins/shops.carto",
+    "line": 25
+   },
+   "hash": "9249c7"
+  },
+  "plugins.shops.shops.setup.3": {
+   "source": "Fill a chest or barrel with what you're selling. Renamed and enchanted items are fine: buyers get exactly the item that's in the chest.",
+   "placeholders": [],
+   "context": {
+    "node": "setup",
+    "file": "src/plugins/shops.carto",
+    "line": 25
+   },
+   "hash": "52fb55"
+  },
+  "plugins.shops.shops.setup.4": {
+   "source": "2. Add a sign",
+   "placeholders": [],
+   "context": {
+    "node": "setup",
+    "file": "src/plugins/shops.carto",
+    "line": 26
+   },
+   "hash": "d66480"
+  },
+  "plugins.shops.shops.setup.5": {
+   "source": "Put a sign on the front of the chest. What you write on it doesn't matter, it gets replaced.",
+   "placeholders": [],
+   "context": {
+    "node": "setup",
+    "file": "src/plugins/shops.carto",
+    "line": 26
+   },
+   "hash": "f4590d"
+  },
+  "plugins.shops.shops.setup.6": {
+   "source": "3. Set the price",
+   "placeholders": [],
+   "context": {
+    "node": "setup",
+    "file": "src/plugins/shops.carto",
+    "line": 27
+   },
+   "hash": "43ab65"
+  },
+  "plugins.shops.shops.setup.7": {
+   "source": "`/shop create <price item> <price amount> <item> <amount>`\nFor example, `/shop create diamond 1 elytra 1` sells 1 elytra for 1 diamond. Amounts go from 1 to 64.",
+   "placeholders": [],
+   "context": {
+    "node": "setup",
+    "file": "src/plugins/shops.carto",
+    "line": 27
+   },
+   "hash": "d8b474"
+  },
+  "plugins.shops.shops.setup.8": {
+   "source": "4. Click the sign",
+   "placeholders": [],
+   "context": {
+    "node": "setup",
+    "file": "src/plugins/shops.carto",
+    "line": 28
+   },
+   "hash": "b5b027"
+  },
+  "plugins.shops.shops.setup.9": {
+   "source": "Right-click the sign within 60 seconds and it becomes your shop.",
+   "placeholders": [],
+   "context": {
+    "node": "setup",
+    "file": "src/plugins/shops.carto",
+    "line": 28
+   },
+   "hash": "6d7327"
+  },
+  "plugins.shops.shops.staff.1": {
+   "source": "🛒 Chest Shops · Staff",
+   "placeholders": [],
+   "context": {
+    "node": "staff",
+    "file": "src/plugins/shops.carto",
+    "line": 96
+   },
+   "hash": "213dbc"
+  },
+  "plugins.shops.shops.staff.2": {
+   "source": "Members have `pentara.shop`. Admins also have `pentara.shop.admin`, which lets them:",
+   "placeholders": [],
+   "context": {
+    "node": "staff",
+    "file": "src/plugins/shops.carto",
+    "line": 97
+   },
+   "hash": "051f0d"
+  },
+  "plugins.shops.shops.staff.3": {
+   "source": "• open any shop's chest,\n• break any shop sign or chest, which closes that shop,\n• make a shop from a chest someone else placed.",
+   "placeholders": [],
+   "context": {
+    "node": "staff",
+    "file": "src/plugins/shops.carto",
+    "line": 98
+   },
+   "hash": "514118"
+  },
+  "plugins.shops.shops.staff.4": {
+   "source": "Breaking someone's shop sign closes their shop straight away. There's no confirmation and the owner isn't told, so check first.",
+   "placeholders": [],
+   "context": {
+    "node": "staff",
+    "file": "src/plugins/shops.carto",
+    "line": 99
+   },
+   "hash": "00425d"
   },
   "plugins.skinsrestorer.skinsrestorer.commands.1": {
    "source": "👕 SkinsRestorer · Commands",
@@ -16148,7 +18533,7 @@
    "context": {
     "node": "commands",
     "file": "src/plugins/skinsrestorer.carto",
-    "line": 23
+    "line": 22
    },
    "hash": "691833"
   },
@@ -16158,7 +18543,7 @@
    "context": {
     "node": "commands",
     "file": "src/plugins/skinsrestorer.carto",
-    "line": 32
+    "line": 31
    },
    "hash": "1f9071"
   },
@@ -16168,7 +18553,7 @@
    "context": {
     "node": "commands",
     "file": "src/plugins/skinsrestorer.carto",
-    "line": 24
+    "line": 23
    },
    "hash": "d2738d"
   },
@@ -16178,7 +18563,7 @@
    "context": {
     "node": "commands",
     "file": "src/plugins/skinsrestorer.carto",
-    "line": 25
+    "line": 24
    },
    "hash": "fbcd45"
   },
@@ -16188,7 +18573,7 @@
    "context": {
     "node": "commands",
     "file": "src/plugins/skinsrestorer.carto",
-    "line": 26
+    "line": 25
    },
    "hash": "a94eea"
   },
@@ -16198,7 +18583,7 @@
    "context": {
     "node": "commands",
     "file": "src/plugins/skinsrestorer.carto",
-    "line": 27
+    "line": 26
    },
    "hash": "dbe0a4"
   },
@@ -16208,7 +18593,7 @@
    "context": {
     "node": "commands",
     "file": "src/plugins/skinsrestorer.carto",
-    "line": 28
+    "line": 27
    },
    "hash": "cc1290"
   },
@@ -16218,7 +18603,7 @@
    "context": {
     "node": "commands",
     "file": "src/plugins/skinsrestorer.carto",
-    "line": 29
+    "line": 28
    },
    "hash": "da41d0"
   },
@@ -16228,7 +18613,7 @@
    "context": {
     "node": "commands",
     "file": "src/plugins/skinsrestorer.carto",
-    "line": 30
+    "line": 29
    },
    "hash": "2d1923"
   },
@@ -16238,7 +18623,7 @@
    "context": {
     "node": "commands",
     "file": "src/plugins/skinsrestorer.carto",
-    "line": 31
+    "line": 30
    },
    "hash": "654e8f"
   },
@@ -16248,7 +18633,7 @@
    "context": {
     "node": "faq",
     "file": "src/plugins/skinsrestorer.carto",
-    "line": 52
+    "line": 51
    },
    "hash": "b35c49"
   },
@@ -16258,7 +18643,7 @@
    "context": {
     "node": "faq",
     "file": "src/plugins/skinsrestorer.carto",
-    "line": 53
+    "line": 52
    },
    "hash": "4e50ff"
   },
@@ -16268,7 +18653,7 @@
    "context": {
     "node": "favourites",
     "file": "src/plugins/skinsrestorer.carto",
-    "line": 44
+    "line": 43
    },
    "hash": "1e46ca"
   },
@@ -16278,7 +18663,7 @@
    "context": {
     "node": "favourites",
     "file": "src/plugins/skinsrestorer.carto",
-    "line": 45
+    "line": 44
    },
    "hash": "6d6c8d"
   },
@@ -16288,7 +18673,7 @@
    "context": {
     "node": "favourites",
     "file": "src/plugins/skinsrestorer.carto",
-    "line": 46
+    "line": 45
    },
    "hash": "e24f46"
   },
@@ -16298,7 +18683,7 @@
    "context": {
     "node": "favourites",
     "file": "src/plugins/skinsrestorer.carto",
-    "line": 47
+    "line": 46
    },
    "hash": "811c4a"
   },
@@ -16308,7 +18693,7 @@
    "context": {
     "node": "favourites",
     "file": "src/plugins/skinsrestorer.carto",
-    "line": 48
+    "line": 47
    },
    "hash": "da41d0"
   },
@@ -16318,7 +18703,7 @@
    "context": {
     "node": "overview",
     "file": "src/plugins/skinsrestorer.carto",
-    "line": 11
+    "line": 10
    },
    "hash": "fc5abd"
   },
@@ -16328,7 +18713,7 @@
    "context": {
     "node": "overview",
     "file": "src/plugins/skinsrestorer.carto",
-    "line": 20
+    "line": 19
    },
    "hash": "b35c49"
   },
@@ -16338,7 +18723,7 @@
    "context": {
     "node": "overview",
     "file": "src/plugins/skinsrestorer.carto",
-    "line": 12
+    "line": 11
    },
    "hash": "716ac1"
   },
@@ -16348,7 +18733,7 @@
    "context": {
     "node": "overview",
     "file": "src/plugins/skinsrestorer.carto",
-    "line": 14
+    "line": 13
    },
    "hash": "0924a6"
   },
@@ -16358,7 +18743,7 @@
    "context": {
     "node": "overview",
     "file": "src/plugins/skinsrestorer.carto",
-    "line": 14
+    "line": 13
    },
    "hash": "107b7f"
   },
@@ -16368,7 +18753,7 @@
    "context": {
     "node": "overview",
     "file": "src/plugins/skinsrestorer.carto",
-    "line": 15
+    "line": 14
    },
    "hash": "1d44ac"
   },
@@ -16378,7 +18763,7 @@
    "context": {
     "node": "overview",
     "file": "src/plugins/skinsrestorer.carto",
-    "line": 15
+    "line": 14
    },
    "hash": "d2b490"
   },
@@ -16391,7 +18776,7 @@
     ],
     "node": "overview",
     "file": "src/plugins/skinsrestorer.carto",
-    "line": 17
+    "line": 16
    },
    "hash": "b269dc"
   },
@@ -16401,7 +18786,7 @@
    "context": {
     "node": "overview",
     "file": "src/plugins/skinsrestorer.carto",
-    "line": 18
+    "line": 17
    },
    "hash": "209818"
   },
@@ -16411,7 +18796,7 @@
    "context": {
     "node": "overview",
     "file": "src/plugins/skinsrestorer.carto",
-    "line": 19
+    "line": 18
    },
    "hash": "6621b5"
   },
@@ -16421,7 +18806,7 @@
    "context": {
     "node": "url",
     "file": "src/plugins/skinsrestorer.carto",
-    "line": 36
+    "line": 35
    },
    "hash": "1fbee5"
   },
@@ -16431,7 +18816,7 @@
    "context": {
     "node": "url",
     "file": "src/plugins/skinsrestorer.carto",
-    "line": 37
+    "line": 36
    },
    "hash": "47a0b4"
   },
@@ -16441,7 +18826,7 @@
    "context": {
     "node": "url",
     "file": "src/plugins/skinsrestorer.carto",
-    "line": 38
+    "line": 37
    },
    "hash": "0acc40"
   },
@@ -16451,7 +18836,7 @@
    "context": {
     "node": "url",
     "file": "src/plugins/skinsrestorer.carto",
-    "line": 39
+    "line": 38
    },
    "hash": "d88f0c"
   },
@@ -16461,7 +18846,7 @@
    "context": {
     "node": "url",
     "file": "src/plugins/skinsrestorer.carto",
-    "line": 40
+    "line": 39
    },
    "hash": "189e9f"
   },
@@ -16471,7 +18856,7 @@
    "context": {
     "node": "commands",
     "file": "src/plugins/slashhome.carto",
-    "line": 26
+    "line": 25
    },
    "hash": "0737db"
   },
@@ -16481,7 +18866,7 @@
    "context": {
     "node": "commands",
     "file": "src/plugins/slashhome.carto",
-    "line": 27
+    "line": 26
    },
    "hash": "5d97da"
   },
@@ -16491,7 +18876,7 @@
    "context": {
     "node": "commands",
     "file": "src/plugins/slashhome.carto",
-    "line": 28
+    "line": 27
    },
    "hash": "928950"
   },
@@ -16501,7 +18886,7 @@
    "context": {
     "node": "commands",
     "file": "src/plugins/slashhome.carto",
-    "line": 29
+    "line": 28
    },
    "hash": "83e78c"
   },
@@ -16511,7 +18896,7 @@
    "context": {
     "node": "commands",
     "file": "src/plugins/slashhome.carto",
-    "line": 30
+    "line": 29
    },
    "hash": "47e3bc"
   },
@@ -16521,7 +18906,7 @@
    "context": {
     "node": "commands",
     "file": "src/plugins/slashhome.carto",
-    "line": 31
+    "line": 30
    },
    "hash": "347851"
   },
@@ -16531,7 +18916,7 @@
    "context": {
     "node": "commands",
     "file": "src/plugins/slashhome.carto",
-    "line": 32
+    "line": 31
    },
    "hash": "56d100"
   },
@@ -16541,7 +18926,7 @@
    "context": {
     "node": "commands",
     "file": "src/plugins/slashhome.carto",
-    "line": 33
+    "line": 32
    },
    "hash": "90e364"
   },
@@ -16551,7 +18936,7 @@
    "context": {
     "node": "faq_default",
     "file": "src/plugins/slashhome.carto",
-    "line": 63
+    "line": 62
    },
    "hash": "2f4c8d"
   },
@@ -16561,7 +18946,7 @@
    "context": {
     "node": "faq_default",
     "file": "src/plugins/slashhome.carto",
-    "line": 64
+    "line": 63
    },
    "hash": "a3ad40"
   },
@@ -16571,7 +18956,7 @@
    "context": {
     "node": "faq_limit",
     "file": "src/plugins/slashhome.carto",
-    "line": 79
+    "line": 78
    },
    "hash": "11109e"
   },
@@ -16581,7 +18966,7 @@
    "context": {
     "node": "faq_limit",
     "file": "src/plugins/slashhome.carto",
-    "line": 80
+    "line": 79
    },
    "hash": "818f5a"
   },
@@ -16591,7 +18976,7 @@
    "context": {
     "node": "faq_move",
     "file": "src/plugins/slashhome.carto",
-    "line": 84
+    "line": 83
    },
    "hash": "e56e66"
   },
@@ -16601,7 +18986,7 @@
    "context": {
     "node": "faq_move",
     "file": "src/plugins/slashhome.carto",
-    "line": 85
+    "line": 84
    },
    "hash": "c85a43"
   },
@@ -16611,7 +18996,7 @@
    "context": {
     "node": "faq_move",
     "file": "src/plugins/slashhome.carto",
-    "line": 86
+    "line": 85
    },
    "hash": "5dd640"
   },
@@ -16621,7 +19006,7 @@
    "context": {
     "node": "faq_moved",
     "file": "src/plugins/slashhome.carto",
-    "line": 74
+    "line": 73
    },
    "hash": "634960"
   },
@@ -16631,7 +19016,7 @@
    "context": {
     "node": "faq_moved",
     "file": "src/plugins/slashhome.carto",
-    "line": 75
+    "line": 74
    },
    "hash": "c9f61a"
   },
@@ -16641,7 +19026,7 @@
    "context": {
     "node": "faq_unsafe",
     "file": "src/plugins/slashhome.carto",
-    "line": 68
+    "line": 67
    },
    "hash": "0548ef"
   },
@@ -16651,7 +19036,7 @@
    "context": {
     "node": "faq_unsafe",
     "file": "src/plugins/slashhome.carto",
-    "line": 69
+    "line": 68
    },
    "hash": "0e9859"
   },
@@ -16661,7 +19046,7 @@
    "context": {
     "node": "faq_unsafe",
     "file": "src/plugins/slashhome.carto",
-    "line": 70
+    "line": 69
    },
    "hash": "d60966"
   },
@@ -16671,7 +19056,7 @@
    "context": {
     "node": "faq",
     "file": "src/plugins/slashhome.carto",
-    "line": 54
+    "line": 53
    },
    "hash": "7c66ef"
   },
@@ -16681,7 +19066,7 @@
    "context": {
     "node": "faq",
     "file": "src/plugins/slashhome.carto",
-    "line": 56
+    "line": 55
    },
    "hash": "2f4c8d"
   },
@@ -16691,7 +19076,7 @@
    "context": {
     "node": "faq",
     "file": "src/plugins/slashhome.carto",
-    "line": 57
+    "line": 56
    },
    "hash": "0548ef"
   },
@@ -16701,7 +19086,7 @@
    "context": {
     "node": "faq",
     "file": "src/plugins/slashhome.carto",
-    "line": 58
+    "line": 57
    },
    "hash": "634960"
   },
@@ -16711,7 +19096,7 @@
    "context": {
     "node": "faq",
     "file": "src/plugins/slashhome.carto",
-    "line": 59
+    "line": 58
    },
    "hash": "2f7741"
   },
@@ -16721,7 +19106,7 @@
    "context": {
     "node": "faq",
     "file": "src/plugins/slashhome.carto",
-    "line": 60
+    "line": 59
    },
    "hash": "50aada"
   },
@@ -16731,7 +19116,7 @@
    "context": {
     "node": "overview",
     "file": "src/plugins/slashhome.carto",
-    "line": 11
+    "line": 10
    },
    "hash": "608686"
   },
@@ -16744,7 +19129,7 @@
     ],
     "node": "overview",
     "file": "src/plugins/slashhome.carto",
-    "line": 19
+    "line": 18
    },
    "hash": "b269dc"
   },
@@ -16754,7 +19139,7 @@
    "context": {
     "node": "overview",
     "file": "src/plugins/slashhome.carto",
-    "line": 20
+    "line": 19
    },
    "hash": "3e1540"
   },
@@ -16764,7 +19149,7 @@
    "context": {
     "node": "overview",
     "file": "src/plugins/slashhome.carto",
-    "line": 21
+    "line": 20
    },
    "hash": "133127"
   },
@@ -16774,7 +19159,7 @@
    "context": {
     "node": "overview",
     "file": "src/plugins/slashhome.carto",
-    "line": 22
+    "line": 21
    },
    "hash": "dbc468"
   },
@@ -16787,7 +19172,7 @@
     ],
     "node": "overview",
     "file": "src/plugins/slashhome.carto",
-    "line": 23
+    "line": 22
    },
    "hash": "f2ec52"
   },
@@ -16797,7 +19182,7 @@
    "context": {
     "node": "overview",
     "file": "src/plugins/slashhome.carto",
-    "line": 12
+    "line": 11
    },
    "hash": "6cd29f"
   },
@@ -16807,7 +19192,7 @@
    "context": {
     "node": "overview",
     "file": "src/plugins/slashhome.carto",
-    "line": 14
+    "line": 13
    },
    "hash": "a42d39"
   },
@@ -16817,7 +19202,7 @@
    "context": {
     "node": "overview",
     "file": "src/plugins/slashhome.carto",
-    "line": 14
+    "line": 13
    },
    "hash": "6261ab"
   },
@@ -16827,7 +19212,7 @@
    "context": {
     "node": "overview",
     "file": "src/plugins/slashhome.carto",
-    "line": 15
+    "line": 14
    },
    "hash": "111a4d"
   },
@@ -16837,7 +19222,7 @@
    "context": {
     "node": "overview",
     "file": "src/plugins/slashhome.carto",
-    "line": 15
+    "line": 14
    },
    "hash": "c538b3"
   },
@@ -16847,7 +19232,7 @@
    "context": {
     "node": "overview",
     "file": "src/plugins/slashhome.carto",
-    "line": 16
+    "line": 15
    },
    "hash": "0924a6"
   },
@@ -16857,7 +19242,7 @@
    "context": {
     "node": "overview",
     "file": "src/plugins/slashhome.carto",
-    "line": 16
+    "line": 15
    },
    "hash": "b21858"
   },
@@ -16867,7 +19252,7 @@
    "context": {
     "node": "overview",
     "file": "src/plugins/slashhome.carto",
-    "line": 17
+    "line": 16
    },
    "hash": "57b358"
   },
@@ -16877,7 +19262,7 @@
    "context": {
     "node": "sharing",
     "file": "src/plugins/slashhome.carto",
-    "line": 37
+    "line": 36
    },
    "hash": "6e7c12"
   },
@@ -16887,7 +19272,7 @@
    "context": {
     "node": "sharing",
     "file": "src/plugins/slashhome.carto",
-    "line": 38
+    "line": 37
    },
    "hash": "8e953d"
   },
@@ -16897,7 +19282,7 @@
    "context": {
     "node": "sharing",
     "file": "src/plugins/slashhome.carto",
-    "line": 39
+    "line": 38
    },
    "hash": "c34fc9"
   },
@@ -16907,7 +19292,7 @@
    "context": {
     "node": "sharing",
     "file": "src/plugins/slashhome.carto",
-    "line": 40
+    "line": 39
    },
    "hash": "785366"
   },
@@ -16917,7 +19302,7 @@
    "context": {
     "node": "sharing",
     "file": "src/plugins/slashhome.carto",
-    "line": 41
+    "line": 40
    },
    "hash": "20fdbd"
   },
@@ -16927,7 +19312,7 @@
    "context": {
     "node": "sharing",
     "file": "src/plugins/slashhome.carto",
-    "line": 42
+    "line": 41
    },
    "hash": "b9c838"
   },
@@ -16937,7 +19322,7 @@
    "context": {
     "node": "staff",
     "file": "src/plugins/slashhome.carto",
-    "line": 90
+    "line": 89
    },
    "hash": "292402"
   },
@@ -16947,7 +19332,7 @@
    "context": {
     "node": "staff",
     "file": "src/plugins/slashhome.carto",
-    "line": 91
+    "line": 90
    },
    "hash": "81d541"
   },
@@ -16957,7 +19342,7 @@
    "context": {
     "node": "staff",
     "file": "src/plugins/slashhome.carto",
-    "line": 92
+    "line": 91
    },
    "hash": "dd65b9"
   },
@@ -16967,7 +19352,7 @@
    "context": {
     "node": "staff",
     "file": "src/plugins/slashhome.carto",
-    "line": 93
+    "line": 92
    },
    "hash": "ffa7e5"
   },
@@ -16977,7 +19362,7 @@
    "context": {
     "node": "staff",
     "file": "src/plugins/slashhome.carto",
-    "line": 94
+    "line": 93
    },
    "hash": "427166"
   },
@@ -16987,7 +19372,7 @@
    "context": {
     "node": "staff",
     "file": "src/plugins/slashhome.carto",
-    "line": 95
+    "line": 94
    },
    "hash": "39a216"
   },
@@ -16997,7 +19382,7 @@
    "context": {
     "node": "staff",
     "file": "src/plugins/slashhome.carto",
-    "line": 96
+    "line": 95
    },
    "hash": "8da4b6"
   },
@@ -17007,7 +19392,7 @@
    "context": {
     "node": "staff",
     "file": "src/plugins/slashhome.carto",
-    "line": 97
+    "line": 96
    },
    "hash": "2ba8f3"
   },
@@ -17017,7 +19402,7 @@
    "context": {
     "node": "staff",
     "file": "src/plugins/slashhome.carto",
-    "line": 98
+    "line": 97
    },
    "hash": "978655"
   },
@@ -17027,7 +19412,7 @@
    "context": {
     "node": "tags",
     "file": "src/plugins/slashhome.carto",
-    "line": 46
+    "line": 45
    },
    "hash": "fdb3ae"
   },
@@ -17037,7 +19422,7 @@
    "context": {
     "node": "tags",
     "file": "src/plugins/slashhome.carto",
-    "line": 47
+    "line": 46
    },
    "hash": "422d05"
   },
@@ -17047,7 +19432,7 @@
    "context": {
     "node": "tags",
     "file": "src/plugins/slashhome.carto",
-    "line": 48
+    "line": 47
    },
    "hash": "8b6d72"
   },
@@ -17057,7 +19442,7 @@
    "context": {
     "node": "tags",
     "file": "src/plugins/slashhome.carto",
-    "line": 49
+    "line": 48
    },
    "hash": "d5e863"
   },
@@ -17067,7 +19452,7 @@
    "context": {
     "node": "tags",
     "file": "src/plugins/slashhome.carto",
-    "line": 50
+    "line": 49
    },
    "hash": "85e32b"
   },
@@ -17077,7 +19462,7 @@
    "context": {
     "node": "commands",
     "file": "src/plugins/veinminer.carto",
-    "line": 25
+    "line": 24
    },
    "hash": "55c4a3"
   },
@@ -17087,7 +19472,7 @@
    "context": {
     "node": "commands",
     "file": "src/plugins/veinminer.carto",
-    "line": 26
+    "line": 25
    },
    "hash": "bc8c09"
   },
@@ -17097,7 +19482,7 @@
    "context": {
     "node": "commands",
     "file": "src/plugins/veinminer.carto",
-    "line": 27
+    "line": 26
    },
    "hash": "cb1852"
   },
@@ -17107,7 +19492,7 @@
    "context": {
     "node": "commands",
     "file": "src/plugins/veinminer.carto",
-    "line": 28
+    "line": 27
    },
    "hash": "aea9a4"
   },
@@ -17117,7 +19502,7 @@
    "context": {
     "node": "modes",
     "file": "src/plugins/veinminer.carto",
-    "line": 52
+    "line": 51
    },
    "hash": "ab66bd"
   },
@@ -17127,7 +19512,7 @@
    "context": {
     "node": "modes",
     "file": "src/plugins/veinminer.carto",
-    "line": 57
+    "line": 56
    },
    "hash": "2fe3c2"
   },
@@ -17137,7 +19522,7 @@
    "context": {
     "node": "modes",
     "file": "src/plugins/veinminer.carto",
-    "line": 57
+    "line": 56
    },
    "hash": "83a90b"
   },
@@ -17147,7 +19532,7 @@
    "context": {
     "node": "modes",
     "file": "src/plugins/veinminer.carto",
-    "line": 58
+    "line": 57
    },
    "hash": "493898"
   },
@@ -17157,7 +19542,7 @@
    "context": {
     "node": "modes",
     "file": "src/plugins/veinminer.carto",
-    "line": 59
+    "line": 58
    },
    "hash": "a84c2a"
   },
@@ -17167,7 +19552,7 @@
    "context": {
     "node": "modes",
     "file": "src/plugins/veinminer.carto",
-    "line": 53
+    "line": 52
    },
    "hash": "d0dfbf"
   },
@@ -17177,7 +19562,7 @@
    "context": {
     "node": "modes",
     "file": "src/plugins/veinminer.carto",
-    "line": 53
+    "line": 52
    },
    "hash": "fe87ec"
   },
@@ -17187,7 +19572,7 @@
    "context": {
     "node": "modes",
     "file": "src/plugins/veinminer.carto",
-    "line": 54
+    "line": 53
    },
    "hash": "de6e71"
   },
@@ -17197,7 +19582,7 @@
    "context": {
     "node": "modes",
     "file": "src/plugins/veinminer.carto",
-    "line": 54
+    "line": 53
    },
    "hash": "3eadae"
   },
@@ -17207,7 +19592,7 @@
    "context": {
     "node": "modes",
     "file": "src/plugins/veinminer.carto",
-    "line": 55
+    "line": 54
    },
    "hash": "f92878"
   },
@@ -17217,7 +19602,7 @@
    "context": {
     "node": "modes",
     "file": "src/plugins/veinminer.carto",
-    "line": 55
+    "line": 54
    },
    "hash": "06887c"
   },
@@ -17227,7 +19612,7 @@
    "context": {
     "node": "modes",
     "file": "src/plugins/veinminer.carto",
-    "line": 56
+    "line": 55
    },
    "hash": "53ae13"
   },
@@ -17237,7 +19622,7 @@
    "context": {
     "node": "modes",
     "file": "src/plugins/veinminer.carto",
-    "line": 56
+    "line": 55
    },
    "hash": "53586a"
   },
@@ -17247,7 +19632,7 @@
    "context": {
     "node": "overview",
     "file": "src/plugins/veinminer.carto",
-    "line": 11
+    "line": 10
    },
    "hash": "a69b44"
   },
@@ -17257,7 +19642,7 @@
    "context": {
     "node": "overview",
     "file": "src/plugins/veinminer.carto",
-    "line": 20
+    "line": 19
    },
    "hash": "efe90a"
   },
@@ -17267,7 +19652,7 @@
    "context": {
     "node": "overview",
     "file": "src/plugins/veinminer.carto",
-    "line": 21
+    "line": 20
    },
    "hash": "160a13"
   },
@@ -17277,7 +19662,7 @@
    "context": {
     "node": "overview",
     "file": "src/plugins/veinminer.carto",
-    "line": 22
+    "line": 21
    },
    "hash": "d8e94a"
   },
@@ -17287,7 +19672,7 @@
    "context": {
     "node": "overview",
     "file": "src/plugins/veinminer.carto",
-    "line": 12
+    "line": 11
    },
    "hash": "0c5edc"
   },
@@ -17297,7 +19682,7 @@
    "context": {
     "node": "overview",
     "file": "src/plugins/veinminer.carto",
-    "line": 14
+    "line": 13
    },
    "hash": "7470bd"
   },
@@ -17307,7 +19692,7 @@
    "context": {
     "node": "overview",
     "file": "src/plugins/veinminer.carto",
-    "line": 14
+    "line": 13
    },
    "hash": "30d285"
   },
@@ -17317,7 +19702,7 @@
    "context": {
     "node": "overview",
     "file": "src/plugins/veinminer.carto",
-    "line": 15
+    "line": 14
    },
    "hash": "9b3b79"
   },
@@ -17327,7 +19712,7 @@
    "context": {
     "node": "overview",
     "file": "src/plugins/veinminer.carto",
-    "line": 15
+    "line": 14
    },
    "hash": "f257fe"
   },
@@ -17337,7 +19722,7 @@
    "context": {
     "node": "overview",
     "file": "src/plugins/veinminer.carto",
-    "line": 16
+    "line": 15
    },
    "hash": "54e328"
   },
@@ -17347,7 +19732,7 @@
    "context": {
     "node": "overview",
     "file": "src/plugins/veinminer.carto",
-    "line": 17
+    "line": 16
    },
    "hash": "672118"
   },
@@ -17360,7 +19745,7 @@
     ],
     "node": "overview",
     "file": "src/plugins/veinminer.carto",
-    "line": 19
+    "line": 18
    },
    "hash": "b269dc"
   },
@@ -17370,7 +19755,7 @@
    "context": {
     "node": "patterns",
     "file": "src/plugins/veinminer.carto",
-    "line": 43
+    "line": 42
    },
    "hash": "f94771"
   },
@@ -17380,7 +19765,7 @@
    "context": {
     "node": "patterns",
     "file": "src/plugins/veinminer.carto",
-    "line": 44
+    "line": 43
    },
    "hash": "c3d51b"
   },
@@ -17390,7 +19775,7 @@
    "context": {
     "node": "patterns",
     "file": "src/plugins/veinminer.carto",
-    "line": 44
+    "line": 43
    },
    "hash": "2c2523"
   },
@@ -17400,7 +19785,7 @@
    "context": {
     "node": "patterns",
     "file": "src/plugins/veinminer.carto",
-    "line": 45
+    "line": 44
    },
    "hash": "ee197e"
   },
@@ -17410,7 +19795,7 @@
    "context": {
     "node": "patterns",
     "file": "src/plugins/veinminer.carto",
-    "line": 45
+    "line": 44
    },
    "hash": "5de30e"
   },
@@ -17420,7 +19805,7 @@
    "context": {
     "node": "patterns",
     "file": "src/plugins/veinminer.carto",
-    "line": 46
+    "line": 45
    },
    "hash": "1f6e24"
   },
@@ -17430,7 +19815,7 @@
    "context": {
     "node": "patterns",
     "file": "src/plugins/veinminer.carto",
-    "line": 46
+    "line": 45
    },
    "hash": "57ffba"
   },
@@ -17440,7 +19825,7 @@
    "context": {
     "node": "patterns",
     "file": "src/plugins/veinminer.carto",
-    "line": 47
+    "line": 46
    },
    "hash": "88e8bf"
   },
@@ -17450,7 +19835,7 @@
    "context": {
     "node": "patterns",
     "file": "src/plugins/veinminer.carto",
-    "line": 48
+    "line": 47
    },
    "hash": "236d55"
   },
@@ -17460,7 +19845,7 @@
    "context": {
     "node": "tools",
     "file": "src/plugins/veinminer.carto",
-    "line": 32
+    "line": 31
    },
    "hash": "d0fb23"
   },
@@ -17470,7 +19855,7 @@
    "context": {
     "node": "tools",
     "file": "src/plugins/veinminer.carto",
-    "line": 37
+    "line": 36
    },
    "hash": "01bf40"
   },
@@ -17480,7 +19865,7 @@
    "context": {
     "node": "tools",
     "file": "src/plugins/veinminer.carto",
-    "line": 37
+    "line": 36
    },
    "hash": "899713"
   },
@@ -17490,7 +19875,7 @@
    "context": {
     "node": "tools",
     "file": "src/plugins/veinminer.carto",
-    "line": 38
+    "line": 37
    },
    "hash": "86109e"
   },
@@ -17500,7 +19885,7 @@
    "context": {
     "node": "tools",
     "file": "src/plugins/veinminer.carto",
-    "line": 38
+    "line": 37
    },
    "hash": "698eb7"
   },
@@ -17510,7 +19895,7 @@
    "context": {
     "node": "tools",
     "file": "src/plugins/veinminer.carto",
-    "line": 39
+    "line": 38
    },
    "hash": "acd558"
   },
@@ -17520,7 +19905,7 @@
    "context": {
     "node": "tools",
     "file": "src/plugins/veinminer.carto",
-    "line": 33
+    "line": 32
    },
    "hash": "d24e6c"
   },
@@ -17530,7 +19915,7 @@
    "context": {
     "node": "tools",
     "file": "src/plugins/veinminer.carto",
-    "line": 33
+    "line": 32
    },
    "hash": "d4ef42"
   },
@@ -17540,7 +19925,7 @@
    "context": {
     "node": "tools",
     "file": "src/plugins/veinminer.carto",
-    "line": 34
+    "line": 33
    },
    "hash": "099119"
   },
@@ -17550,7 +19935,7 @@
    "context": {
     "node": "tools",
     "file": "src/plugins/veinminer.carto",
-    "line": 34
+    "line": 33
    },
    "hash": "6a702e"
   },
@@ -17560,7 +19945,7 @@
    "context": {
     "node": "tools",
     "file": "src/plugins/veinminer.carto",
-    "line": 35
+    "line": 34
    },
    "hash": "f04853"
   },
@@ -17570,7 +19955,7 @@
    "context": {
     "node": "tools",
     "file": "src/plugins/veinminer.carto",
-    "line": 35
+    "line": 34
    },
    "hash": "be3f33"
   },
@@ -17580,7 +19965,7 @@
    "context": {
     "node": "tools",
     "file": "src/plugins/veinminer.carto",
-    "line": 36
+    "line": 35
    },
    "hash": "1866ce"
   },
@@ -17590,7 +19975,7 @@
    "context": {
     "node": "tools",
     "file": "src/plugins/veinminer.carto",
-    "line": 36
+    "line": 35
    },
    "hash": "c13efc"
   }
@@ -17598,30 +19983,7 @@
  "entries": [
   "help.menu.pluginhelp"
  ],
- "docs": {
-  "help.menu.pluginhelp": "The /pluginhelp entry point. Add one option per plugin.\nEndless: it only stops when the member presses Close (handled by Kevin).",
-  "help.ui.back": "Kevin adds a Back and a Home button to every page except the menu.\nEach plugin map handles them with:\n    on back -> back\n    on home -> end",
-  "help.ui.Command": "A command, shown as a field: usage as the heading, then what it does.",
-  "help.ui.has_permission": "Ask Kevin whether the member has a Discord permission, by its\ndiscord.js name (\"ManageMessages\", \"Administrator\", …).",
-  "help.ui.Image": "A large image at the bottom of the embed.",
-  "help.ui.Link": "A link button under the embed.",
-  "help.ui.Option": "Every choice option becomes a button (or a drop-down entry when there\nare more than 20). `description` only shows in the drop-down.\nOption tags pick the button colour: #primary, #success or #danger.",
-  "help.ui.Page": "What Kevin's /pluginhelp knows how to draw. Every page is one embed.\nNode kind: the embed's title, description and colour.",
-  "help.ui.Para": "A paragraph added to the embed's description.",
-  "help.ui.Section": "An embed field with a heading.",
-  "help.ui.Tip": "\"💡 …\" in the description.",
-  "help.ui.Warning": "\"⚠️ …\" in the description.",
-  "plugins.afk.afk": "AfkPlugin: shows when players are away.",
-  "plugins.attune.attune": "Attune: craftable traits with permanent progression.",
-  "plugins.boxbox.boxbox": "BoxBox: ice boat racing.",
-  "plugins.chatdesign.chatdesign": "ChatDesign: the server's chat formatting.",
-  "plugins.gsit.gsit": "GSit: sit, lay, crawl and pose.",
-  "plugins.pentara.pentara": "PentaraPlugin: the server's own plugin.",
-  "plugins.pronouns.pronouns": "PronounsPlugin: show your pronouns next to your name.",
-  "plugins.skinsrestorer.skinsrestorer": "SkinsRestorer: change your skin in-game.",
-  "plugins.slashhome.slashhome": "SlashHome: save places and teleport back to them, and share them with friends.",
-  "plugins.veinminer.veinminer": "VeinMiner: break a whole vein of ore or a whole tree at once."
- },
+ "docs": {},
  "migrations": [],
  "runtime": {
   "max_call_depth": 64,

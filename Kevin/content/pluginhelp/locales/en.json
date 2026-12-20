@@ -52,8 +52,8 @@
       "status": "source"
     },
     "help.menu.pluginhelp.menu.19": {
-      "text": "Double doors and other server features",
-      "source_hash": "9d99ee",
+      "text": "Sell items from a locked chest, or buy from someone's shop",
+      "source_hash": "37ab28",
       "status": "source"
     },
     "help.menu.pluginhelp.menu.2": {
@@ -79,6 +79,16 @@
     "help.menu.pluginhelp.menu.23": {
       "text": "Ice boat racing",
       "source_hash": "4b3e6a",
+      "status": "source"
+    },
+    "help.menu.pluginhelp.menu.24": {
+      "text": "Chest Shops",
+      "source_hash": "8399eb",
+      "status": "source"
+    },
+    "help.menu.pluginhelp.menu.25": {
+      "text": "Double doors, chest shops and other server features",
+      "source_hash": "cc9fe6",
       "status": "source"
     },
     "help.menu.pluginhelp.menu.3": {
@@ -1891,9 +1901,14 @@
       "source_hash": "76ca9c",
       "status": "source"
     },
+    "plugins.pentara.pentara.overview.10": {
+      "text": "Chest shops",
+      "source_hash": "6b1e28",
+      "status": "source"
+    },
     "plugins.pentara.pentara.overview.2": {
-      "text": "PentaraSMP's own plugin. Most of it works behind the scenes. The part you'll notice is double doors.",
-      "source_hash": "f66d46",
+      "text": "PentaraSMP's own plugin. Most of it works behind the scenes. The parts you'll notice are double doors and chest shops.",
+      "source_hash": "55b025",
       "status": "source"
     },
     "plugins.pentara.pentara.overview.3": {
@@ -1919,6 +1934,16 @@
     "plugins.pentara.pentara.overview.7": {
       "text": "Staff: event dimensions",
       "source_hash": "749669",
+      "status": "source"
+    },
+    "plugins.pentara.pentara.overview.8": {
+      "text": "🛒 Chest shops",
+      "source_hash": "d9d483",
+      "status": "source"
+    },
+    "plugins.pentara.pentara.overview.9": {
+      "text": "Sell items from a chest only you can open. Buyers pay at a sign on the front.",
+      "source_hash": "1140df",
       "status": "source"
     },
     "plugins.pentara.pentara.staff.1": {
@@ -2094,6 +2119,331 @@
     "plugins.pronouns.pronouns.staff.3": {
       "text": "Admins skip the pronoun filter and the 7-colour gradient limit.",
       "source_hash": "90cf1f",
+      "status": "source"
+    },
+    "plugins.shops.shops.buying.1": {
+      "text": "🛒 Chest Shops · Buying",
+      "source_hash": "ad26b9",
+      "status": "source"
+    },
+    "plugins.shops.shops.buying.2": {
+      "text": "Right-click the shop sign with the price anywhere in your inventory. The payment is taken and the item goes straight into your inventory.",
+      "source_hash": "735e8c",
+      "status": "source"
+    },
+    "plugins.shops.shops.buying.3": {
+      "text": "**Sneak** and right-click the sign to look at the stock first. Items are sold in order, so the first one you see is the one you'll get next.",
+      "source_hash": "6b3ef4",
+      "status": "source"
+    },
+    "plugins.shops.shops.buying.4": {
+      "text": "= OUT OF STOCK =",
+      "source_hash": "39e534",
+      "status": "source"
+    },
+    "plugins.shops.shops.buying.5": {
+      "text": "A glowing red sign has nothing left to sell.",
+      "source_hash": "84a808",
+      "status": "source"
+    },
+    "plugins.shops.shops.buying.6": {
+      "text": "SHOP FULL",
+      "source_hash": "08ca8f",
+      "status": "source"
+    },
+    "plugins.shops.shops.buying.7": {
+      "text": "The chest has no room for your payment. Let the owner know.",
+      "source_hash": "9b8ccb",
+      "status": "source"
+    },
+    "plugins.shops.shops.buying.8": {
+      "text": "Make sure you have space in your inventory, or the trade won't go through.",
+      "source_hash": "65b16e",
+      "status": "source"
+    },
+    "plugins.shops.shops.commands.1": {
+      "text": "🛒 Chest Shops · Commands",
+      "source_hash": "222633",
+      "status": "source"
+    },
+    "plugins.shops.shops.commands.2": {
+      "text": "Show how to make a shop.",
+      "source_hash": "10652e",
+      "status": "source"
+    },
+    "plugins.shops.shops.commands.3": {
+      "text": "Set up a shop, then right-click the sign on its chest. Run it again and click one of your shop signs to change its prices.",
+      "source_hash": "24de38",
+      "status": "source"
+    },
+    "plugins.shops.shops.commands.4": {
+      "text": "Stop creating a shop before you click a sign.",
+      "source_hash": "4abeaa",
+      "status": "source"
+    },
+    "plugins.shops.shops.commands.5": {
+      "text": "List your shops with their locations and how many sales each has made.",
+      "source_hash": "f4c313",
+      "status": "source"
+    },
+    "plugins.shops.shops.commands.6": {
+      "text": "Right-click one of your own shop signs to see its stock and sales.",
+      "source_hash": "7b096d",
+      "status": "source"
+    },
+    "plugins.shops.shops.faq.1": {
+      "text": "🛒 Chest Shops · FAQ",
+      "source_hash": "41f87e",
+      "status": "source"
+    },
+    "plugins.shops.shops.faq.2": {
+      "text": "Is my stuff safe?",
+      "source_hash": "de9c6b",
+      "status": "source"
+    },
+    "plugins.shops.shops.faq.3": {
+      "text": "How do I change my prices?",
+      "source_hash": "09ce4c",
+      "status": "source"
+    },
+    "plugins.shops.shops.faq.4": {
+      "text": "How do I close my shop?",
+      "source_hash": "6eaf1d",
+      "status": "source"
+    },
+    "plugins.shops.shops.faq.5": {
+      "text": "Will I know when something sells?",
+      "source_hash": "8ae6fa",
+      "status": "source"
+    },
+    "plugins.shops.shops.faq.6": {
+      "text": "Can one chest sell more than one thing?",
+      "source_hash": "a63a97",
+      "status": "source"
+    },
+    "plugins.shops.shops.faq.7": {
+      "text": "\"You can only make a shop from a chest you placed\"",
+      "source_hash": "da106e",
+      "status": "source"
+    },
+    "plugins.shops.shops.faq_close.1": {
+      "text": "Closing your shop",
+      "source_hash": "c0516d",
+      "status": "source"
+    },
+    "plugins.shops.shops.faq_close.2": {
+      "text": "Break the sign. Your chest stays, and you can open it as normal.",
+      "source_hash": "731632",
+      "status": "source"
+    },
+    "plugins.shops.shops.faq_close.3": {
+      "text": "Breaking the chest also closes the shop, and everything inside drops on the floor.",
+      "source_hash": "290cde",
+      "status": "source"
+    },
+    "plugins.shops.shops.faq_multiple.1": {
+      "text": "Selling more than one thing",
+      "source_hash": "7960f7",
+      "status": "source"
+    },
+    "plugins.shops.shops.faq_multiple.2": {
+      "text": "Yes. Put a sign on another side of the chest and make it a second shop. Every shop on a chest has to be yours, and they all sell from, and pay into, the same chest.",
+      "source_hash": "005daa",
+      "status": "source"
+    },
+    "plugins.shops.shops.faq_placed.1": {
+      "text": "\"You can only make a shop from a chest you placed\"",
+      "source_hash": "da106e",
+      "status": "source"
+    },
+    "plugins.shops.shops.faq_placed.2": {
+      "text": "Chests remember who placed them, so nobody can turn your chest into their shop. Place a new chest yourself and use that.",
+      "source_hash": "130192",
+      "status": "source"
+    },
+    "plugins.shops.shops.faq_price.1": {
+      "text": "Changing your prices",
+      "source_hash": "59c4f4",
+      "status": "source"
+    },
+    "plugins.shops.shops.faq_price.2": {
+      "text": "Run `/shop create` again with the new prices, then right-click your shop sign. It keeps its sales count.",
+      "source_hash": "a8afa2",
+      "status": "source"
+    },
+    "plugins.shops.shops.faq_safe.1": {
+      "text": "Is my stuff safe?",
+      "source_hash": "de9c6b",
+      "status": "source"
+    },
+    "plugins.shops.shops.faq_safe.2": {
+      "text": "Only you can open your shop's chest or break its sign. Hoppers can't pull items out, and explosions, pistons and mobs can't break it. Nobody can put a chest next to yours to make a double chest they can open.",
+      "source_hash": "f5d732",
+      "status": "source"
+    },
+    "plugins.shops.shops.faq_safe.3": {
+      "text": "Staff can open shops to sort out problems.",
+      "source_hash": "28ef83",
+      "status": "source"
+    },
+    "plugins.shops.shops.faq_sales.1": {
+      "text": "Sale notifications",
+      "source_hash": "d40b01",
+      "status": "source"
+    },
+    "plugins.shops.shops.faq_sales.2": {
+      "text": "If you're online you get a message every time something sells, and a warning when a shop runs out of stock.",
+      "source_hash": "204028",
+      "status": "source"
+    },
+    "plugins.shops.shops.faq_sales.3": {
+      "text": "If you're offline, you get a summary of what sold and what you earned when you next join.",
+      "source_hash": "bcceef",
+      "status": "source"
+    },
+    "plugins.shops.shops.overview.1": {
+      "text": "🛒 Chest Shops",
+      "source_hash": "7c8601",
+      "status": "source"
+    },
+    "plugins.shops.shops.overview.10": {
+      "text": "Buying",
+      "source_hash": "e87c8e",
+      "status": "source"
+    },
+    "plugins.shops.shops.overview.11": {
+      "text": "Commands",
+      "source_hash": "b269dc",
+      "status": "source"
+    },
+    "plugins.shops.shops.overview.12": {
+      "text": "FAQ",
+      "source_hash": "dbc468",
+      "status": "source"
+    },
+    "plugins.shops.shops.overview.13": {
+      "text": "Staff",
+      "source_hash": "681927",
+      "status": "source"
+    },
+    "plugins.shops.shops.overview.2": {
+      "text": "Sell items from a chest that only you can open. Buyers pay at the sign and get the item straight out of your chest, so nobody can steal your stock.",
+      "source_hash": "a685c4",
+      "status": "source"
+    },
+    "plugins.shops.shops.overview.3": {
+      "text": "Sell",
+      "source_hash": "2ec1e2",
+      "status": "source"
+    },
+    "plugins.shops.shops.overview.4": {
+      "text": "Stock a chest, put a sign on it, run `/shop create` and click the sign.",
+      "source_hash": "ba055e",
+      "status": "source"
+    },
+    "plugins.shops.shops.overview.5": {
+      "text": "Buy",
+      "source_hash": "64e3cb",
+      "status": "source"
+    },
+    "plugins.shops.shops.overview.6": {
+      "text": "Right-click a shop sign with the price in your inventory.",
+      "source_hash": "d08984",
+      "status": "source"
+    },
+    "plugins.shops.shops.overview.7": {
+      "text": "Look first",
+      "source_hash": "d35a7c",
+      "status": "source"
+    },
+    "plugins.shops.shops.overview.8": {
+      "text": "**Sneak** and right-click a shop sign to see exactly what's for sale.",
+      "source_hash": "345f43",
+      "status": "source"
+    },
+    "plugins.shops.shops.overview.9": {
+      "text": "Opening a shop",
+      "source_hash": "c1c521",
+      "status": "source"
+    },
+    "plugins.shops.shops.setup.1": {
+      "text": "🛒 Chest Shops · Opening a shop",
+      "source_hash": "ad621c",
+      "status": "source"
+    },
+    "plugins.shops.shops.setup.10": {
+      "text": "Your sign then shows:\n```\nYourName\nSelling 1x Elytra\nCost 1x Diamond\nIn stock: 3\n```",
+      "source_hash": "c2d400",
+      "status": "source"
+    },
+    "plugins.shops.shops.setup.11": {
+      "text": "Payments go into the shop's chest. Open it to collect them, and keep some space free or the shop stops selling.",
+      "source_hash": "1723f3",
+      "status": "source"
+    },
+    "plugins.shops.shops.setup.12": {
+      "text": "You can only turn a chest you placed into a shop.",
+      "source_hash": "0991d2",
+      "status": "source"
+    },
+    "plugins.shops.shops.setup.2": {
+      "text": "1. Stock it",
+      "source_hash": "9249c7",
+      "status": "source"
+    },
+    "plugins.shops.shops.setup.3": {
+      "text": "Fill a chest or barrel with what you're selling. Renamed and enchanted items are fine: buyers get exactly the item that's in the chest.",
+      "source_hash": "52fb55",
+      "status": "source"
+    },
+    "plugins.shops.shops.setup.4": {
+      "text": "2. Add a sign",
+      "source_hash": "d66480",
+      "status": "source"
+    },
+    "plugins.shops.shops.setup.5": {
+      "text": "Put a sign on the front of the chest. What you write on it doesn't matter, it gets replaced.",
+      "source_hash": "f4590d",
+      "status": "source"
+    },
+    "plugins.shops.shops.setup.6": {
+      "text": "3. Set the price",
+      "source_hash": "43ab65",
+      "status": "source"
+    },
+    "plugins.shops.shops.setup.7": {
+      "text": "`/shop create <price item> <price amount> <item> <amount>`\nFor example, `/shop create diamond 1 elytra 1` sells 1 elytra for 1 diamond. Amounts go from 1 to 64.",
+      "source_hash": "d8b474",
+      "status": "source"
+    },
+    "plugins.shops.shops.setup.8": {
+      "text": "4. Click the sign",
+      "source_hash": "b5b027",
+      "status": "source"
+    },
+    "plugins.shops.shops.setup.9": {
+      "text": "Right-click the sign within 60 seconds and it becomes your shop.",
+      "source_hash": "6d7327",
+      "status": "source"
+    },
+    "plugins.shops.shops.staff.1": {
+      "text": "🛒 Chest Shops · Staff",
+      "source_hash": "213dbc",
+      "status": "source"
+    },
+    "plugins.shops.shops.staff.2": {
+      "text": "Members have `pentara.shop`. Admins also have `pentara.shop.admin`, which lets them:",
+      "source_hash": "051f0d",
+      "status": "source"
+    },
+    "plugins.shops.shops.staff.3": {
+      "text": "• open any shop's chest,\n• break any shop sign or chest, which closes that shop,\n• make a shop from a chest someone else placed.",
+      "source_hash": "514118",
+      "status": "source"
+    },
+    "plugins.shops.shops.staff.4": {
+      "text": "Breaking someone's shop sign closes their shop straight away. There's no confirmation and the owner isn't told, so check first.",
+      "source_hash": "00425d",
       "status": "source"
     },
     "plugins.skinsrestorer.skinsrestorer.commands.1": {

@@ -1,0 +1,100 @@
+module plugins.shops
+
+import help.ui.{Page, Para, Section, Command, Tip, Warning, Option, back, home, has_permission}
+
+pub map shops
+    on back -> back
+    on home -> end
+
+    node overview: Page
+        title = "🛒 Chest Shops"
+        description = "Sell items from a chest that only you can open. Buyers pay at the sign and get the item straight out of your chest, so nobody can steal your stock."
+        color = "#00a19b"
+        Section("Sell", "Stock a chest, put a sign on it, run `/shop create` and click the sign.", inline: true)
+        Section("Buy", "Right-click a shop sign with the price in your inventory.", inline: true)
+        Section("Look first", "**Sneak** and right-click a shop sign to see exactly what's for sale.", inline: true)
+        choice
+            > (emoji: "🏗️") "Opening a shop" #primary -> setup
+            > (emoji: "🛍️") "Buying" -> buying
+            > (emoji: "📜") "Commands" -> commands
+            > (emoji: "❓") "FAQ" -> faq
+            > (emoji: "🛡️") "Staff" if has_permission("ManageMessages") #danger -> staff
+
+    node setup: Page
+        title = "🛒 Chest Shops · Opening a shop"
+        Section("1. Stock it", "Fill a chest or barrel with what you're selling. Renamed and enchanted items are fine: buyers get exactly the item that's in the chest.")
+        Section("2. Add a sign", "Put a sign on the front of the chest. What you write on it doesn't matter, it gets replaced.")
+        Section("3. Set the price", "`/shop create <price item> <price amount> <item> <amount>`\nFor example, `/shop create diamond 1 elytra 1` sells 1 elytra for 1 diamond. Amounts go from 1 to 64.")
+        Section("4. Click the sign", "Right-click the sign within 60 seconds and it becomes your shop.")
+        Para("Your sign then shows:\n```\nYourName\nSelling 1x Elytra\nCost 1x Diamond\nIn stock: 3\n```")
+        Tip("Payments go into the shop's chest. Open it to collect them, and keep some space free or the shop stops selling.")
+        Warning("You can only turn a chest you placed into a shop.")
+        await
+
+    node buying: Page
+        title = "🛒 Chest Shops · Buying"
+        Para("Right-click the shop sign with the price anywhere in your inventory. The payment is taken and the item goes straight into your inventory.")
+        Para("**Sneak** and right-click the sign to look at the stock first. Items are sold in order, so the first one you see is the one you'll get next.")
+        Section("= OUT OF STOCK =", "A glowing red sign has nothing left to sell.", inline: true)
+        Section("SHOP FULL", "The chest has no room for your payment. Let the owner know.", inline: true)
+        Tip("Make sure you have space in your inventory, or the trade won't go through.")
+        await
+
+    node commands: Page
+        title = "🛒 Chest Shops · Commands"
+        Command("/shop", "Show how to make a shop.", permission: "pentara.shop")
+        Command("/shop create <price item> <price amount> <item> <amount>", "Set up a shop, then right-click the sign on its chest. Run it again and click one of your shop signs to change its prices.", permission: "pentara.shop")
+        Command("/shop cancel", "Stop creating a shop before you click a sign.", permission: "pentara.shop")
+        Command("/shop list", "List your shops with their locations and how many sales each has made.", permission: "pentara.shop")
+        Tip("Right-click one of your own shop signs to see its stock and sales.")
+        await
+
+    node faq: Page
+        title = "🛒 Chest Shops · FAQ"
+        choice
+            > "Is my stuff safe?" -> faq_safe
+            > "How do I change my prices?" -> faq_price
+            > "How do I close my shop?" -> faq_close
+            > "Will I know when something sells?" -> faq_sales
+            > "Can one chest sell more than one thing?" -> faq_multiple
+            > "\"You can only make a shop from a chest you placed\"" -> faq_placed
+
+    node faq_safe: Page
+        title = "Is my stuff safe?"
+        Para("Only you can open your shop's chest or break its sign. Hoppers can't pull items out, and explosions, pistons and mobs can't break it. Nobody can put a chest next to yours to make a double chest they can open.")
+        Para("Staff can open shops to sort out problems.")
+        await
+
+    node faq_price: Page
+        title = "Changing your prices"
+        Para("Run `/shop create` again with the new prices, then right-click your shop sign. It keeps its sales count.")
+        await
+
+    node faq_close: Page
+        title = "Closing your shop"
+        Para("Break the sign. Your chest stays, and you can open it as normal.")
+        Warning("Breaking the chest also closes the shop, and everything inside drops on the floor.")
+        await
+
+    node faq_sales: Page
+        title = "Sale notifications"
+        Para("If you're online you get a message every time something sells, and a warning when a shop runs out of stock.")
+        Para("If you're offline, you get a summary of what sold and what you earned when you next join.")
+        await
+
+    node faq_multiple: Page
+        title = "Selling more than one thing"
+        Para("Yes. Put a sign on another side of the chest and make it a second shop. Every shop on a chest has to be yours, and they all sell from, and pay into, the same chest.")
+        await
+
+    node faq_placed: Page
+        title = "\"You can only make a shop from a chest you placed\""
+        Para("Chests remember who placed them, so nobody can turn your chest into their shop. Place a new chest yourself and use that.")
+        await
+
+    node staff: Page
+        title = "🛒 Chest Shops · Staff"
+        description = "Members have `pentara.shop`. Admins also have `pentara.shop.admin`, which lets them:"
+        Para("• open any shop's chest,\n• break any shop sign or chest, which closes that shop,\n• make a shop from a chest someone else placed.")
+        Warning("Breaking someone's shop sign closes their shop straight away. There's no confirmation and the owner isn't told, so check first.")
+        await

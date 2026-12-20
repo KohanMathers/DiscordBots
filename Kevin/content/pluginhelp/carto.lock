@@ -2,7 +2,7 @@
  "version": 1,
  "scopes": {
   "help.menu.pluginhelp.menu": {
-   "next": 24,
+   "next": 26,
    "strings": [
     {
      "id": "help.menu.pluginhelp.menu.1",
@@ -90,33 +90,43 @@
      "hash": "32c1c1"
     },
     {
-     "id": "help.menu.pluginhelp.menu.18",
+     "id": "help.menu.pluginhelp.menu.24",
      "ordinal": 18,
-     "hash": "99ef63"
+     "hash": "8399eb"
     },
     {
      "id": "help.menu.pluginhelp.menu.19",
      "ordinal": 19,
-     "hash": "9d99ee"
+     "hash": "37ab28"
+    },
+    {
+     "id": "help.menu.pluginhelp.menu.18",
+     "ordinal": 20,
+     "hash": "99ef63"
+    },
+    {
+     "id": "help.menu.pluginhelp.menu.25",
+     "ordinal": 21,
+     "hash": "cc9fe6"
     },
     {
      "id": "help.menu.pluginhelp.menu.20",
-     "ordinal": 20,
+     "ordinal": 22,
      "hash": "875e05"
     },
     {
      "id": "help.menu.pluginhelp.menu.21",
-     "ordinal": 21,
+     "ordinal": 23,
      "hash": "afa72d"
     },
     {
      "id": "help.menu.pluginhelp.menu.22",
-     "ordinal": 22,
+     "ordinal": 24,
      "hash": "66906e"
     },
     {
      "id": "help.menu.pluginhelp.menu.23",
-     "ordinal": 23,
+     "ordinal": 25,
      "hash": "4b3e6a"
     }
    ]
@@ -2062,7 +2072,7 @@
    ]
   },
   "plugins.pentara.pentara.overview": {
-   "next": 8,
+   "next": 11,
    "strings": [
     {
      "id": "plugins.pentara.pentara.overview.1",
@@ -2072,7 +2082,7 @@
     {
      "id": "plugins.pentara.pentara.overview.2",
      "ordinal": 2,
-     "hash": "f66d46"
+     "hash": "55b025"
     },
     {
      "id": "plugins.pentara.pentara.overview.3",
@@ -2090,13 +2100,28 @@
      "hash": "785c48"
     },
     {
-     "id": "plugins.pentara.pentara.overview.6",
+     "id": "plugins.pentara.pentara.overview.8",
      "ordinal": 6,
+     "hash": "d9d483"
+    },
+    {
+     "id": "plugins.pentara.pentara.overview.9",
+     "ordinal": 7,
+     "hash": "1140df"
+    },
+    {
+     "id": "plugins.pentara.pentara.overview.6",
+     "ordinal": 8,
      "hash": "75eb55"
     },
     {
+     "id": "plugins.pentara.pentara.overview.10",
+     "ordinal": 9,
+     "hash": "6b1e28"
+    },
+    {
      "id": "plugins.pentara.pentara.overview.7",
-     "ordinal": 7,
+     "ordinal": 10,
      "hash": "749669"
     }
    ]
@@ -2323,6 +2348,391 @@
      "id": "plugins.pronouns.pronouns.staff.3",
      "ordinal": 3,
      "hash": "90cf1f"
+    }
+   ]
+  },
+  "plugins.shops.shops.overview": {
+   "next": 14,
+   "strings": [
+    {
+     "id": "plugins.shops.shops.overview.1",
+     "ordinal": 1,
+     "hash": "7c8601"
+    },
+    {
+     "id": "plugins.shops.shops.overview.2",
+     "ordinal": 2,
+     "hash": "a685c4"
+    },
+    {
+     "id": "plugins.shops.shops.overview.3",
+     "ordinal": 3,
+     "hash": "2ec1e2"
+    },
+    {
+     "id": "plugins.shops.shops.overview.4",
+     "ordinal": 4,
+     "hash": "ba055e"
+    },
+    {
+     "id": "plugins.shops.shops.overview.5",
+     "ordinal": 5,
+     "hash": "64e3cb"
+    },
+    {
+     "id": "plugins.shops.shops.overview.6",
+     "ordinal": 6,
+     "hash": "d08984"
+    },
+    {
+     "id": "plugins.shops.shops.overview.7",
+     "ordinal": 7,
+     "hash": "d35a7c"
+    },
+    {
+     "id": "plugins.shops.shops.overview.8",
+     "ordinal": 8,
+     "hash": "345f43"
+    },
+    {
+     "id": "plugins.shops.shops.overview.9",
+     "ordinal": 9,
+     "hash": "c1c521"
+    },
+    {
+     "id": "plugins.shops.shops.overview.10",
+     "ordinal": 10,
+     "hash": "e87c8e"
+    },
+    {
+     "id": "plugins.shops.shops.overview.11",
+     "ordinal": 11,
+     "hash": "b269dc"
+    },
+    {
+     "id": "plugins.shops.shops.overview.12",
+     "ordinal": 12,
+     "hash": "dbc468"
+    },
+    {
+     "id": "plugins.shops.shops.overview.13",
+     "ordinal": 13,
+     "hash": "681927"
+    }
+   ]
+  },
+  "plugins.shops.shops.setup": {
+   "next": 13,
+   "strings": [
+    {
+     "id": "plugins.shops.shops.setup.1",
+     "ordinal": 1,
+     "hash": "ad621c"
+    },
+    {
+     "id": "plugins.shops.shops.setup.2",
+     "ordinal": 2,
+     "hash": "9249c7"
+    },
+    {
+     "id": "plugins.shops.shops.setup.3",
+     "ordinal": 3,
+     "hash": "52fb55"
+    },
+    {
+     "id": "plugins.shops.shops.setup.4",
+     "ordinal": 4,
+     "hash": "d66480"
+    },
+    {
+     "id": "plugins.shops.shops.setup.5",
+     "ordinal": 5,
+     "hash": "f4590d"
+    },
+    {
+     "id": "plugins.shops.shops.setup.6",
+     "ordinal": 6,
+     "hash": "43ab65"
+    },
+    {
+     "id": "plugins.shops.shops.setup.7",
+     "ordinal": 7,
+     "hash": "d8b474"
+    },
+    {
+     "id": "plugins.shops.shops.setup.8",
+     "ordinal": 8,
+     "hash": "b5b027"
+    },
+    {
+     "id": "plugins.shops.shops.setup.9",
+     "ordinal": 9,
+     "hash": "6d7327"
+    },
+    {
+     "id": "plugins.shops.shops.setup.10",
+     "ordinal": 10,
+     "hash": "c2d400"
+    },
+    {
+     "id": "plugins.shops.shops.setup.11",
+     "ordinal": 11,
+     "hash": "1723f3"
+    },
+    {
+     "id": "plugins.shops.shops.setup.12",
+     "ordinal": 12,
+     "hash": "0991d2"
+    }
+   ]
+  },
+  "plugins.shops.shops.buying": {
+   "next": 9,
+   "strings": [
+    {
+     "id": "plugins.shops.shops.buying.1",
+     "ordinal": 1,
+     "hash": "ad26b9"
+    },
+    {
+     "id": "plugins.shops.shops.buying.2",
+     "ordinal": 2,
+     "hash": "735e8c"
+    },
+    {
+     "id": "plugins.shops.shops.buying.3",
+     "ordinal": 3,
+     "hash": "6b3ef4"
+    },
+    {
+     "id": "plugins.shops.shops.buying.4",
+     "ordinal": 4,
+     "hash": "39e534"
+    },
+    {
+     "id": "plugins.shops.shops.buying.5",
+     "ordinal": 5,
+     "hash": "84a808"
+    },
+    {
+     "id": "plugins.shops.shops.buying.6",
+     "ordinal": 6,
+     "hash": "08ca8f"
+    },
+    {
+     "id": "plugins.shops.shops.buying.7",
+     "ordinal": 7,
+     "hash": "9b8ccb"
+    },
+    {
+     "id": "plugins.shops.shops.buying.8",
+     "ordinal": 8,
+     "hash": "65b16e"
+    }
+   ]
+  },
+  "plugins.shops.shops.commands": {
+   "next": 7,
+   "strings": [
+    {
+     "id": "plugins.shops.shops.commands.1",
+     "ordinal": 1,
+     "hash": "222633"
+    },
+    {
+     "id": "plugins.shops.shops.commands.2",
+     "ordinal": 2,
+     "hash": "10652e"
+    },
+    {
+     "id": "plugins.shops.shops.commands.3",
+     "ordinal": 3,
+     "hash": "24de38"
+    },
+    {
+     "id": "plugins.shops.shops.commands.4",
+     "ordinal": 4,
+     "hash": "4abeaa"
+    },
+    {
+     "id": "plugins.shops.shops.commands.5",
+     "ordinal": 5,
+     "hash": "f4c313"
+    },
+    {
+     "id": "plugins.shops.shops.commands.6",
+     "ordinal": 6,
+     "hash": "7b096d"
+    }
+   ]
+  },
+  "plugins.shops.shops.faq": {
+   "next": 8,
+   "strings": [
+    {
+     "id": "plugins.shops.shops.faq.1",
+     "ordinal": 1,
+     "hash": "41f87e"
+    },
+    {
+     "id": "plugins.shops.shops.faq.2",
+     "ordinal": 2,
+     "hash": "de9c6b"
+    },
+    {
+     "id": "plugins.shops.shops.faq.3",
+     "ordinal": 3,
+     "hash": "09ce4c"
+    },
+    {
+     "id": "plugins.shops.shops.faq.4",
+     "ordinal": 4,
+     "hash": "6eaf1d"
+    },
+    {
+     "id": "plugins.shops.shops.faq.5",
+     "ordinal": 5,
+     "hash": "8ae6fa"
+    },
+    {
+     "id": "plugins.shops.shops.faq.6",
+     "ordinal": 6,
+     "hash": "a63a97"
+    },
+    {
+     "id": "plugins.shops.shops.faq.7",
+     "ordinal": 7,
+     "hash": "da106e"
+    }
+   ]
+  },
+  "plugins.shops.shops.faq_safe": {
+   "next": 4,
+   "strings": [
+    {
+     "id": "plugins.shops.shops.faq_safe.1",
+     "ordinal": 1,
+     "hash": "de9c6b"
+    },
+    {
+     "id": "plugins.shops.shops.faq_safe.2",
+     "ordinal": 2,
+     "hash": "f5d732"
+    },
+    {
+     "id": "plugins.shops.shops.faq_safe.3",
+     "ordinal": 3,
+     "hash": "28ef83"
+    }
+   ]
+  },
+  "plugins.shops.shops.faq_price": {
+   "next": 3,
+   "strings": [
+    {
+     "id": "plugins.shops.shops.faq_price.1",
+     "ordinal": 1,
+     "hash": "59c4f4"
+    },
+    {
+     "id": "plugins.shops.shops.faq_price.2",
+     "ordinal": 2,
+     "hash": "a8afa2"
+    }
+   ]
+  },
+  "plugins.shops.shops.faq_close": {
+   "next": 4,
+   "strings": [
+    {
+     "id": "plugins.shops.shops.faq_close.1",
+     "ordinal": 1,
+     "hash": "c0516d"
+    },
+    {
+     "id": "plugins.shops.shops.faq_close.2",
+     "ordinal": 2,
+     "hash": "731632"
+    },
+    {
+     "id": "plugins.shops.shops.faq_close.3",
+     "ordinal": 3,
+     "hash": "290cde"
+    }
+   ]
+  },
+  "plugins.shops.shops.faq_sales": {
+   "next": 4,
+   "strings": [
+    {
+     "id": "plugins.shops.shops.faq_sales.1",
+     "ordinal": 1,
+     "hash": "d40b01"
+    },
+    {
+     "id": "plugins.shops.shops.faq_sales.2",
+     "ordinal": 2,
+     "hash": "204028"
+    },
+    {
+     "id": "plugins.shops.shops.faq_sales.3",
+     "ordinal": 3,
+     "hash": "bcceef"
+    }
+   ]
+  },
+  "plugins.shops.shops.faq_multiple": {
+   "next": 3,
+   "strings": [
+    {
+     "id": "plugins.shops.shops.faq_multiple.1",
+     "ordinal": 1,
+     "hash": "7960f7"
+    },
+    {
+     "id": "plugins.shops.shops.faq_multiple.2",
+     "ordinal": 2,
+     "hash": "005daa"
+    }
+   ]
+  },
+  "plugins.shops.shops.faq_placed": {
+   "next": 3,
+   "strings": [
+    {
+     "id": "plugins.shops.shops.faq_placed.1",
+     "ordinal": 1,
+     "hash": "da106e"
+    },
+    {
+     "id": "plugins.shops.shops.faq_placed.2",
+     "ordinal": 2,
+     "hash": "130192"
+    }
+   ]
+  },
+  "plugins.shops.shops.staff": {
+   "next": 5,
+   "strings": [
+    {
+     "id": "plugins.shops.shops.staff.1",
+     "ordinal": 1,
+     "hash": "213dbc"
+    },
+    {
+     "id": "plugins.shops.shops.staff.2",
+     "ordinal": 2,
+     "hash": "051f0d"
+    },
+    {
+     "id": "plugins.shops.shops.staff.3",
+     "ordinal": 3,
+     "hash": "514118"
+    },
+    {
+     "id": "plugins.shops.shops.staff.4",
+     "ordinal": 4,
+     "hash": "00425d"
     }
    ]
   },

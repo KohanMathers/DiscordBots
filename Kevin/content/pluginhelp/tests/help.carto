@@ -1,15 +1,15 @@
 import help.menu.pluginhelp
-import help.ui.{Command, Para, Section, back, home, has_permission}
+import help.ui.{Command, Para, Section, Warning, back, home, has_permission}
 
 test "menu lists every plugin"
     start pluginhelp
-    expect choices ["SlashHome", "Pronouns", "ChatDesign", "GSit", "VeinMiner", "SkinsRestorer", "Attune", "PentaraPlugin", "AFK", "BoxBox"]
+    expect choices ["SlashHome", "Pronouns", "ChatDesign", "GSit", "VeinMiner", "SkinsRestorer", "Attune", "Chest Shops", "PentaraPlugin", "AFK", "BoxBox"]
 
 test "back from a plugin's first page returns to the menu"
     start pluginhelp
     choose "SlashHome"
     send back
-    expect choices ["SlashHome", "Pronouns", "ChatDesign", "GSit", "VeinMiner", "SkinsRestorer", "Attune", "PentaraPlugin", "AFK", "BoxBox"]
+    expect choices ["SlashHome", "Pronouns", "ChatDesign", "GSit", "VeinMiner", "SkinsRestorer", "Attune", "Chest Shops", "PentaraPlugin", "AFK", "BoxBox"]
 
 test "back inside a plugin goes to the previous page"
     start pluginhelp
@@ -24,7 +24,7 @@ test "home from deep inside a plugin returns to the menu"
     choose "FAQ"
     choose "Where did my inventory go?"
     send home
-    expect choices ["SlashHome", "Pronouns", "ChatDesign", "GSit", "VeinMiner", "SkinsRestorer", "Attune", "PentaraPlugin", "AFK", "BoxBox"]
+    expect choices ["SlashHome", "Pronouns", "ChatDesign", "GSit", "VeinMiner", "SkinsRestorer", "Attune", "Chest Shops", "PentaraPlugin", "AFK", "BoxBox"]
 
 test "back and home work in every plugin"
     start pluginhelp
@@ -59,7 +59,10 @@ test "members don't see staff pages"
     expect choices ["Can I change my nickname?", "*locked*"]
     send home
     choose "PentaraPlugin"
-    expect choices ["My double door doesn't open together"]
+    expect choices ["My double door doesn't open together", "Chest shops"]
+    send home
+    choose "Chest Shops"
+    expect choices ["Opening a shop", "Buying", "Commands", "FAQ"]
     send home
     choose "BoxBox"
     expect choices ["Getting started", "Racing commands", "Race modes", "Race engineers and radio", "Teams", "Your driver profile", "Rules and penalties", "Replays and leaderboards", "FAQ"]
@@ -82,6 +85,10 @@ test "staff see staff pages"
     choose "PentaraPlugin"
     choose "Staff: event dimensions"
     expect beat Command(usage: "/eventdim create <id>", permission: "pentara.eventdimensions")
+    send home
+    choose "Chest Shops"
+    choose "Staff"
+    expect beat Warning(text: "*no confirmation*")
     send home
     choose "BoxBox"
     choose "Staff commands"
@@ -275,3 +282,46 @@ test "boxbox faq"
     send back
     choose "How do I restart a lap?"
     expect beat Para(text: "*F*")
+
+test "chest shops pages"
+    start pluginhelp
+    choose "Chest Shops"
+    expect beat Section(heading: "Look first", text: "*Sneak*")
+    choose "Opening a shop"
+    expect beat Section(heading: "3. Set the price", text: "*/shop create diamond 1 elytra 1*")
+    expect beat Warning(text: "*chest you placed*")
+    send back
+    choose "Buying"
+    expect beat Section(heading: "= OUT OF STOCK =")
+    send back
+    choose "Commands"
+    expect beat Command(usage: "/shop create <price item> <price amount> <item> <amount>", permission: "pentara.shop")
+    expect beat Command(usage: "/shop list", permission: "pentara.shop")
+
+test "chest shops faq"
+    start pluginhelp
+    choose "Chest Shops"
+    choose "FAQ"
+    choose "Is my stuff safe?"
+    expect beat Para(text: "*Hoppers*")
+    send back
+    choose "How do I change my prices?"
+    send back
+    choose "How do I close my shop?"
+    expect beat Warning(text: "*drops*")
+    send back
+    choose "Will I know when something sells?"
+    expect beat Para(text: "*offline*")
+    send back
+    choose "Can one chest sell more than one thing?"
+    send back
+    choose "*chest you placed*"
+    expect beat Para(text: "*remember who placed*")
+
+test "pentara links to chest shops"
+    start pluginhelp
+    choose "PentaraPlugin"
+    choose "Chest shops"
+    expect beat Section(heading: "Buy")
+    send back
+    expect choices ["My double door doesn't open together", "Chest shops"]

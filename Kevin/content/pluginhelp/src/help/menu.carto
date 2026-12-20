@@ -9,6 +9,7 @@ import plugins.veinminer.veinminer
 import plugins.skinsrestorer.skinsrestorer
 import plugins.attune.attune
 import plugins.pentara.pentara
+import plugins.shops.shops
 import plugins.afk.afk
 import plugins.boxbox.boxbox
 
@@ -40,7 +41,10 @@ pub map pluginhelp
             > (emoji: "✨", description: "Craftable traits, mastery and evolutions") "Attune"
                 call attune()
                 -> self
-            > (emoji: "🏰", description: "Double doors and other server features") "PentaraPlugin"
+            > (emoji: "🛒", description: "Sell items from a locked chest, or buy from someone's shop") "Chest Shops"
+                call shops()
+                -> self
+            > (emoji: "🏰", description: "Double doors, chest shops and other server features") "PentaraPlugin"
                 call pentara()
                 -> self
             > (emoji: "💤", description: "Mark yourself as away") "AFK"
