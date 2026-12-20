@@ -1,4 +1,5 @@
-plugins/
+plugins/*
+!plugins/lavasrc-plugin-7000dd7.jar
 logs/
-*.jar
+Lavalink.jar
 .env

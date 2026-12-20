@@ -6,13 +6,13 @@ Playback runs on [Lavalink](https://lavalink.dev), so the bot needs a Lavalink s
 
 ## What it plays
 
-| Source                               | Links                              | Search                                   |
-| ------------------------------------ | ---------------------------------- | ---------------------------------------- |
-| YouTube / YouTube Music              | videos, playlists, mixes           | yes (YouTube Music is the default)       |
-| Spotify                              | tracks, albums, playlists, artists | yes (needs Spotify API keys in Lavalink) |
-| Apple Music                          | tracks, albums, playlists          | yes                                      |
-| SoundCloud                           | tracks, sets                       | yes                                      |
-| Bandcamp, Twitch, Vimeo, direct MP3s | yes                                | no                                       |
+| Source                               | Links                     | Search                                                     |
+| ------------------------------------ | ------------------------- | ---------------------------------------------------------- |
+| YouTube / YouTube Music              | videos, playlists, mixes  | yes (YouTube Music is the default)                         |
+| Spotify                              | tracks, albums, playlists | yes (needs Spotify keys from a Premium account, see below) |
+| Apple Music                          | tracks, albums, playlists | yes (needs a media API token, see below)                   |
+| SoundCloud                           | tracks, sets              | broken in Lavalink 4.3.0, see below                        |
+| Bandcamp, Twitch, Vimeo, direct MP3s | yes                       | no                                                         |
 
 Spotify and Apple Music only provide metadata, so each song is matched on YouTube (by ISRC when possible) and played from there. That's how every Lavalink bot handles them.
 
@@ -78,22 +78,35 @@ Every song posts a now playing message with buttons: previous, pause/resume, ski
 Lavalink needs Java 17 or newer and about 512 MB to 1 GB of RAM. Pick one:
 
 - **Docker**: `cd lavalink && docker compose up -d`. To set a password and Spotify keys, put `LAVALINK_PASSWORD`, `SPOTIFY_CLIENT_ID` and `SPOTIFY_CLIENT_SECRET` in a `lavalink/.env` file.
-- **Pterodactyl**: make a server from a Lavalink egg (the parkervcp eggs repo has one), upload `lavalink/application.yml` over its default, and set the password.
-- **By hand**: download `Lavalink.jar` from https://github.com/lavalink-devs/Lavalink/releases, put `lavalink/application.yml` next to it, and run `java -jar Lavalink.jar`.
+- **Pterodactyl**: make a server from a Lavalink egg (the parkervcp eggs repo has one), upload `lavalink/application.yml` over its default, upload `lavalink/plugins/lavasrc-plugin-7000dd7.jar` into the server's `plugins/` folder (create it if it isn't there), and set the password.
+- **By hand**: download `Lavalink.jar` from https://github.com/lavalink-devs/Lavalink/releases, put `lavalink/application.yml` and the `lavalink/plugins/` folder next to it, and run `java -jar Lavalink.jar`.
 
-The plugins download themselves on first start. Then:
+The YouTube and lyrics plugins download themselves on first start. LavaSrc (Spotify and Apple Music) is the exception: we run a patched build from `lavalink/plugins/`, because the official 4.8.3 release loads every Spotify playlist with 0 songs (Spotify renamed the fields it reads).
+
+Then:
 
 - Change the password in `application.yml` (or `LAVALINK_SERVER_PASSWORD`), and set the same value as `LAVALINK_PASSWORD` for the bot.
-- **Spotify**: create a free app at https://developer.spotify.com/dashboard and put its client ID and secret under `plugins.lavasrc.spotify`. Without them, Spotify links won't load: the anonymous fallback no longer works ("Failed to retrieve secret from Spotify" in the Lavalink log). Everything else still works.
+- **Spotify**: create an app at https://developer.spotify.com/dashboard and put its client ID and secret under `plugins.lavasrc.spotify`. **The Spotify account that owns the app must have Premium.** Otherwise every request fails with "Active premium subscription required for the owner of the app" in the Lavalink log. If you've just upgraded, it can take a few hours to start working. Without working keys, Spotify links won't load (the keyless fallback no longer works either). Everything else still works. Spotify **artist** links don't work: Spotify blocks that endpoint for development-mode apps.
+- **Apple Music**: needs a media API token, and you can get one for free without an Apple developer account:
+  1. Open https://music.apple.com in Chrome, Edge or Firefox, press F12 to open DevTools, then reload the page so all its scripts load.
+  2. Open the **Debugger** tab (Firefox) or **Sources** tab (Chrome/Edge), click once inside it so it has focus, then press **Ctrl+Shift+F** (Cmd+Option+F on a Mac) to search every loaded file. If DevTools isn't focused, Firefox opens its own window for that shortcut instead. In Firefox you can also click the **Search** tab at the top of the Debugger's left sidebar.
+  3. Turn on regex search (the `.*` button next to the search box) and search for `"(ey[\w-]+)\.([\w-]+)\.([\w-]+)"`. The match is in an `index-….js` file.
+  4. Copy the long string starting with `ey` (without the quotes), and put it in `application.yml` under `plugins.lavasrc.applemusic` as `mediaAPIToken: "ey…"` (or set `PLUGINS_LAVASRC_APPLEMUSIC_MEDIAAPITOKEN`). Then restart Lavalink.
+
+  These tokens expire eventually. When Apple Music links stop loading, get a new one the same way.
 - **SoundCloud**: as of Lavalink 4.3.0, SoundCloud search and links fail with "Did not detect any supported formats". The bug is in Lavalink, not the bot. It should come back once Lavalink ships a fix, so update Lavalink when a new release comes out.
 
-#### When YouTube stops working
+#### YouTube sign-in and cipher (required)
 
-YouTube regularly breaks third-party players. If songs fail with "Sign in to confirm you're not a bot" or similar:
+Every song plays from YouTube, including Spotify and Apple Music links, which only provide song details. YouTube now blocks most anonymous playback, so `application.yml` comes set up with two things that are both needed:
 
-1. Update the `youtube-plugin` version in `application.yml` to the newest release (https://github.com/lavalink-devs/youtube-source/releases) and restart Lavalink. This fixes most breakages.
-2. If it still fails, enable OAuth: uncomment the `oauth` block, restart, follow the link Lavalink prints to sign in with a burner Google account, then paste the refresh token it prints into `refreshToken`.
-3. A [remote cipher server](https://github.com/kikkia/yt-cipher) (`remoteCipher`) helps when signature deciphering breaks.
+1. **OAuth sign-in (`oauth`).** On the first start, the Lavalink log shows a **google.com/device** link and a code. Open the link, enter the code and sign in with a **burner Google account**, never your main one: Google can restrict accounts used this way. A little later the log prints `Token retrieved successfully` with a refresh token in brackets. Paste that into `oauth.tv.refreshToken`, set `skipInitialization: true`, and restart. **Treat the token like a password:** anyone who has it can use that account. Cut it out of logs before sharing them. If it leaks, remove the YouTube TV access under the Google account's **Security -> Your connections to third-party apps & services** and sign in again.
+2. **Remote cipher (`remoteCipher`).** youtube-plugin 1.18.2 can't decode the signature scrambling in YouTube's current player ("Must find sig function" in the log), so [yt-cipher](https://github.com/kikkia/yt-cipher) does it instead. The config uses yt-cipher's free public instance (`https://cipher.kikkia.dev/`), which is rate-limited (fine up to about 1,000 people listening at once) but has no uptime guarantee. To host your own, run the Docker image `ghcr.io/kikkia/yt-cipher:master` (port 8001) with `API_TOKEN=<a password>` and `OVERRIDE_PLAYER_VARIANT=IAS`, then set `remoteCipher.url` to it and `remoteCipher.password` to the token.
+
+If YouTube playback breaks again later (every client failing in the log):
+
+- Update `youtube-plugin` in `application.yml` to the newest release (https://github.com/lavalink-devs/youtube-source/releases). If you self-host yt-cipher, pull its newest image too.
+- Look at what each client says in the `AllClientsFailedException` block. "Requires login" or "not a bot" points at the sign-in (the token may have expired, so sign in again). "Sig function" or "n function" points at the cipher.
 
 ### 3. The bot
 

@@ -10,9 +10,6 @@ lavalink:
     # YouTube (the built-in source is deprecated and disabled below)
     - dependency: "dev.lavalink.youtube:youtube-plugin:1.18.2"
       snapshot: false
-    # Spotify / Apple Music / Deezer links, mirrored to YouTube for playback, plus lyrics
-    - dependency: "com.github.topi314.lavasrc:lavasrc-plugin:4.8.3"
-      snapshot: false
     # /lyrics from Lavalink
     - dependency: "com.github.topi314.lavalyrics:lavalyrics-plugin:1.1.0"
       snapshot: false
@@ -49,6 +46,10 @@ lavalink:
     youtubeSearchEnabled: true
     soundcloudSearchEnabled: true
     gc-warnings: true
+    timeouts:
+      connectTimeoutMs: 10000
+      connectionRequestTimeoutMs: 10000
+      socketTimeoutMs: 10000
 
 plugins:
   youtube:
@@ -56,21 +57,29 @@ plugins:
     allowSearch: true
     allowDirectVideoIds: true
     allowDirectPlaylistIds: true
-    # Tried in order. If YouTube starts failing ("sign in to confirm you're not a bot"), see the README.
+    # Tried in order. MUSIC handles search; TV (signed in, see oauth below) does the actual playback.
+    # The rest are fallbacks. Anonymous playback is mostly blocked by YouTube now.
     clients:
       - MUSIC
+      - TV
       - ANDROID_VR
       - WEB
       - WEBEMBEDDED
       - TVHTML5_SIMPLY
-    # oauth:
-    #   enabled: true
-    #   tv:
-    #     refreshToken: "paste here after the first sign-in"
-    #     skipInitialization: true
-    # remoteCipher:
-    #   url: "http://localhost:8001"
-    #   password: "your_secret_password"
+    # Required: YouTube refuses most anonymous playback ("Sign in to confirm you're not a bot").
+    # First start: Lavalink logs a google.com/device link and a code. Sign in with a BURNER Google account.
+    # Lavalink then logs a refresh token: paste it below (or set PLUGINS_YOUTUBE_OAUTH_TV_REFRESHTOKEN) and uncomment the tv block so it doesn't ask again. Treat the token like a password.
+    oauth:
+      enabled: true
+      # tv:
+      #   refreshToken: "paste here after the first sign-in"
+      #   skipInitialization: true
+    # Required: youtube-plugin 1.18.2 can't decode YouTube's current player script ("Must find sig function"), so a yt-cipher server does it. This is yt-cipher's free public instance (rate-limited, no uptime guarantee).
+    # To host your own, see the README and swap in its url + password.
+    remoteCipher:
+      url: "https://cipher.kikkia.dev/"
+      userAgent: "jukebox"
+      # password: "your yt-cipher API_TOKEN"
 
   lavasrc:
     providers:
@@ -97,7 +106,7 @@ plugins:
       vkmusic: false
       lrcLib: true
     spotify:
-      # Needed for Spotify links and search. Free at https://developer.spotify.com/dashboard (or set PLUGINS_LAVASRC_SPOTIFY_CLIENTID / PLUGINS_LAVASRC_SPOTIFY_CLIENTSECRET)
+      # Needed for Spotify links and search. The Spotify account that owns the app must have Premium. Create one at https://developer.spotify.com/dashboard (or set PLUGINS_LAVASRC_SPOTIFY_CLIENTID / PLUGINS_LAVASRC_SPOTIFY_CLIENTSECRET)
       clientId: ""
       clientSecret: ""
       countryCode: "GB"
@@ -106,6 +115,9 @@ plugins:
       resolveArtistsInSearch: true
       localFiles: false
     applemusic:
+      # Needed for Apple Music links and search. See the README for how to get one for free
+      # (or set PLUGINS_LAVASRC_APPLEMUSIC_MEDIAAPITOKEN)
+      mediaAPIToken: ""
       countryCode: "GB"
       playlistLoadLimit: 6
       albumLoadLimit: 6
