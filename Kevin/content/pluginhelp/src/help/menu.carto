@@ -44,7 +44,7 @@ pub map pluginhelp
             > (emoji: "🛒", description: "Sell items from a locked chest, or buy from someone's shop") "Chest Shops"
                 call shops()
                 -> self
-            > (emoji: "🏰", description: "Double doors, chest shops and other server features") "PentaraPlugin"
+            > (emoji: "🏰", description: "Double doors, chest shops, seasons and weather") "PentaraPlugin"
                 call pentara()
                 -> self
             > (emoji: "💤", description: "Mark yourself as away") "AFK"

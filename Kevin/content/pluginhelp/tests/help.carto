@@ -1,5 +1,5 @@
 import help.menu.pluginhelp
-import help.ui.{Command, Para, Section, Warning, back, home, has_permission}
+import help.ui.{Command, Para, Section, Tip, Warning, back, home, has_permission}
 
 test "menu lists every plugin"
     start pluginhelp
@@ -59,7 +59,7 @@ test "members don't see staff pages"
     expect choices ["Can I change my nickname?", "*locked*"]
     send home
     choose "PentaraPlugin"
-    expect choices ["My double door doesn't open together", "Chest shops"]
+    expect choices ["My double door doesn't open together", "Chest shops", "Seasons & weather"]
     send home
     choose "Chest Shops"
     expect choices ["Opening a shop", "Buying", "Commands", "FAQ"]
@@ -324,4 +324,37 @@ test "pentara links to chest shops"
     choose "Chest shops"
     expect beat Section(heading: "Buy")
     send back
-    expect choices ["My double door doesn't open together", "Chest shops"]
+    expect choices ["My double door doesn't open together", "Chest shops", "Seasons & weather"]
+
+test "seasons pages"
+    start pluginhelp
+    choose "PentaraPlugin"
+    choose "Seasons & weather"
+    expect beat Section(heading: "❄️ Winter")
+    expect beat Command(usage: "/season")
+    expect choices ["Wind and storms", "Farming", "Snow and ice"]
+    choose "Wind and storms"
+    expect beat Section(heading: "Blizzards")
+    expect beat Warning(text: "*hungry*")
+    send back
+    choose "Farming"
+    expect beat Section(heading: "Winter", text: "25%")
+    expect beat Para(text: "*greenhouse*")
+    send back
+    choose "Snow and ice"
+    expect beat Section(heading: "Ice", text: "*Oceans don't freeze*")
+    expect beat Tip(text: "*never touched*")
+    send back
+    send back
+    expect choices ["My double door doesn't open together", "Chest shops", "Seasons & weather"]
+
+test "seasons staff page"
+    mock query has_permission(_) = true
+    start pluginhelp
+    choose "PentaraPlugin"
+    choose "Seasons & weather"
+    choose "Staff"
+    expect beat Command(usage: "/season set <season> [day]", permission: "pentara.seasons.admin")
+    expect beat Command(usage: "/season wind reset", permission: "pentara.seasons.admin")
+    send home
+    expect choices ["My double door doesn't open together", "Chest shops", "Seasons & weather", "Staff: event dimensions"]

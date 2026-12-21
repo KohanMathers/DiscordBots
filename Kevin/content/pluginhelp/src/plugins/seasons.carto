@@ -1,0 +1,65 @@
+module plugins.seasons
+
+import help.ui.{Page, Para, Section, Command, Tip, Warning, Option, back, home, has_permission}
+
+pub map seasons
+    on back -> back
+    on home -> end
+
+    node overview: Page
+        title = "🍂 Seasons & weather"
+        description = "The world goes through spring, summer, autumn and winter. Each season lasts 3 weeks of real time, so a year takes 12 weeks. Plan around it if you like, or ignore it and carry on."
+        color = "#00a19b"
+        Section("🌱 Spring", "Rainy. Crops grow a little faster.", inline: true)
+        Section("☀️ Summer", "Mostly dry, with the odd big thunderstorm.", inline: true)
+        Section("🍂 Autumn", "Windy. Leaves fall and crops slow down.", inline: true)
+        Section("❄️ Winter", "Snow settles, ponds freeze and crops barely grow.", inline: true)
+        Command("/season", "See the date, the season and which way the wind is blowing.")
+        choice
+            > (emoji: "🌬️") "Wind and storms" -> wind
+            > (emoji: "🌾") "Farming" -> farming
+            > (emoji: "🧊") "Snow and ice" -> snow
+            > (emoji: "🛡️") "Staff" if has_permission("ManageMessages") #danger -> staff
+
+    node wind: Page
+        title = "🍂 Seasons · Wind and storms"
+        Para("The wind slowly changes direction and strength. Outside you'll see it carrying particles, more and faster the stronger it blows. Indoors you won't see any.")
+        Para("Everyday wind is just for show. Only storms are strong enough to push you around, and they're rare, a few times a season:")
+        Section("Gales", "Autumn and spring.", inline: true)
+        Section("Blizzards", "Winter. Snow and wind together.", inline: true)
+        Section("Squalls", "Ahead of some summer thunderstorms.", inline: true)
+        Para("A storm is announced above your hotbar and builds up over a minute. It pushes players and mobs that are out in the open. You can always walk against it, and **sneaking** halves the push. Anything with a roof over it is sheltered.")
+        Tip("A tail wind helps when you're flying with an elytra, even in everyday wind.")
+        Warning("Blizzards make you hungry faster when you're out in the open. Stand near a torch or campfire, or go inside, to stop it.")
+        await
+
+    node farming: Page
+        title = "🍂 Seasons · Farming"
+        Section("Spring", "110%", inline: true)
+        Section("Summer", "100%", inline: true)
+        Section("Autumn", "75%", inline: true)
+        Section("Winter", "25%", inline: true)
+        Para("That's how fast crops grow outdoors. Crops with a roof or glass over them always grow at least at normal speed, so a greenhouse keeps you farming through winter.")
+        Para("Bone meal works as normal all year, and animals grow and breed as normal too.")
+        Tip("Stock up in autumn, build a greenhouse, or live off meat. Winter won't starve you.")
+        await
+
+    node snow: Page
+        title = "🍂 Seasons · Snow and ice"
+        Section("Snow", "In winter it snows where it would normally rain, and a layer of snow settles on open ground. It never builds up deeper than one layer, and torches stop it settling nearby.")
+        Section("Ice", "In the coldest weeks, ponds, lakes and rivers freeze over from the banks inward. Oceans don't freeze. Frozen rivers make good ice boat roads.")
+        Section("Mountains", "It's colder higher up, so winter reaches mountains first and stays there longest.")
+        Para("Everything melts again in spring, sunny spots first.")
+        Tip("Only snow and ice that fell or froze on its own melts. Snow and ice you placed are never touched.")
+        await
+
+    node staff: Page
+        title = "🍂 Seasons · Staff"
+        description = "For testing. Admins have `pentara.seasons.admin`."
+        Command("/season set <season> [day]", "Jump to a day of a season. The calendar carries on from there.", permission: "pentara.seasons.admin")
+        Command("/season storm start [gale|blizzard|squall]", "Start a storm in your world. Without a type you get a blizzard in winter and a gale otherwise.", permission: "pentara.seasons.admin")
+        Command("/season storm stop", "End the storm in your world.", permission: "pentara.seasons.admin")
+        Command("/season wind <direction> <strength>", "Fix the wind, for example `/season wind north-east 0.9`. It only pushes above 0.7.", permission: "pentara.seasons.admin")
+        Command("/season wind reset", "Let the wind change on its own again.", permission: "pentara.seasons.admin")
+        Para("Everything else, from season lengths to storm strength, can be changed in `seasons.yml`.")
+        await

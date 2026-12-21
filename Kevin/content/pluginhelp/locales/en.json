@@ -87,8 +87,8 @@
       "status": "source"
     },
     "help.menu.pluginhelp.menu.25": {
-      "text": "Double doors, chest shops and other server features",
-      "source_hash": "cc9fe6",
+      "text": "Double doors, chest shops, seasons and weather",
+      "source_hash": "629003",
       "status": "source"
     },
     "help.menu.pluginhelp.menu.3": {
@@ -1906,9 +1906,24 @@
       "source_hash": "6b1e28",
       "status": "source"
     },
+    "plugins.pentara.pentara.overview.11": {
+      "text": "🍂 Seasons & weather",
+      "source_hash": "01b09c",
+      "status": "source"
+    },
+    "plugins.pentara.pentara.overview.12": {
+      "text": "Spring, summer, autumn and winter, 3 weeks each. Wind, storms, snow and slower crops in the cold.",
+      "source_hash": "c8e7bb",
+      "status": "source"
+    },
+    "plugins.pentara.pentara.overview.13": {
+      "text": "Seasons & weather",
+      "source_hash": "3da21f",
+      "status": "source"
+    },
     "plugins.pentara.pentara.overview.2": {
-      "text": "PentaraSMP's own plugin. Most of it works behind the scenes. The parts you'll notice are double doors and chest shops.",
-      "source_hash": "55b025",
+      "text": "PentaraSMP's own plugin. Most of it works behind the scenes. The parts you'll notice are double doors, chest shops and the seasons.",
+      "source_hash": "fa7de3",
       "status": "source"
     },
     "plugins.pentara.pentara.overview.3": {
@@ -2119,6 +2134,286 @@
     "plugins.pronouns.pronouns.staff.3": {
       "text": "Admins skip the pronoun filter and the 7-colour gradient limit.",
       "source_hash": "90cf1f",
+      "status": "source"
+    },
+    "plugins.seasons.seasons.farming.1": {
+      "text": "🍂 Seasons · Farming",
+      "source_hash": "edd890",
+      "status": "source"
+    },
+    "plugins.seasons.seasons.farming.10": {
+      "text": "That's how fast crops grow outdoors. Crops with a roof or glass over them always grow at least at normal speed, so a greenhouse keeps you farming through winter.",
+      "source_hash": "5ef4ac",
+      "status": "source"
+    },
+    "plugins.seasons.seasons.farming.11": {
+      "text": "Bone meal works as normal all year, and animals grow and breed as normal too.",
+      "source_hash": "21df91",
+      "status": "source"
+    },
+    "plugins.seasons.seasons.farming.12": {
+      "text": "Stock up in autumn, build a greenhouse, or live off meat. Winter won't starve you.",
+      "source_hash": "ff4cd3",
+      "status": "source"
+    },
+    "plugins.seasons.seasons.farming.2": {
+      "text": "Spring",
+      "source_hash": "db29e8",
+      "status": "source"
+    },
+    "plugins.seasons.seasons.farming.3": {
+      "text": "110%",
+      "source_hash": "bb1e76",
+      "status": "source"
+    },
+    "plugins.seasons.seasons.farming.4": {
+      "text": "Summer",
+      "source_hash": "c0de24",
+      "status": "source"
+    },
+    "plugins.seasons.seasons.farming.5": {
+      "text": "100%",
+      "source_hash": "32e489",
+      "status": "source"
+    },
+    "plugins.seasons.seasons.farming.6": {
+      "text": "Autumn",
+      "source_hash": "e0906c",
+      "status": "source"
+    },
+    "plugins.seasons.seasons.farming.7": {
+      "text": "75%",
+      "source_hash": "10963a",
+      "status": "source"
+    },
+    "plugins.seasons.seasons.farming.8": {
+      "text": "Winter",
+      "source_hash": "1b1786",
+      "status": "source"
+    },
+    "plugins.seasons.seasons.farming.9": {
+      "text": "25%",
+      "source_hash": "72da55",
+      "status": "source"
+    },
+    "plugins.seasons.seasons.overview.1": {
+      "text": "🍂 Seasons & weather",
+      "source_hash": "01b09c",
+      "status": "source"
+    },
+    "plugins.seasons.seasons.overview.10": {
+      "text": "Snow settles, ponds freeze and crops barely grow.",
+      "source_hash": "9d7fdd",
+      "status": "source"
+    },
+    "plugins.seasons.seasons.overview.11": {
+      "text": "See the date, the season and which way the wind is blowing.",
+      "source_hash": "7b4103",
+      "status": "source"
+    },
+    "plugins.seasons.seasons.overview.12": {
+      "text": "Wind and storms",
+      "source_hash": "390670",
+      "status": "source"
+    },
+    "plugins.seasons.seasons.overview.13": {
+      "text": "Farming",
+      "source_hash": "a61abd",
+      "status": "source"
+    },
+    "plugins.seasons.seasons.overview.14": {
+      "text": "Snow and ice",
+      "source_hash": "b51418",
+      "status": "source"
+    },
+    "plugins.seasons.seasons.overview.15": {
+      "text": "Staff",
+      "source_hash": "681927",
+      "status": "source"
+    },
+    "plugins.seasons.seasons.overview.2": {
+      "text": "The world goes through spring, summer, autumn and winter. Each season lasts 3 weeks of real time, so a year takes 12 weeks. Plan around it if you like, or ignore it and carry on.",
+      "source_hash": "957543",
+      "status": "source"
+    },
+    "plugins.seasons.seasons.overview.3": {
+      "text": "🌱 Spring",
+      "source_hash": "bdbc17",
+      "status": "source"
+    },
+    "plugins.seasons.seasons.overview.4": {
+      "text": "Rainy. Crops grow a little faster.",
+      "source_hash": "0745b7",
+      "status": "source"
+    },
+    "plugins.seasons.seasons.overview.5": {
+      "text": "☀️ Summer",
+      "source_hash": "6b80e5",
+      "status": "source"
+    },
+    "plugins.seasons.seasons.overview.6": {
+      "text": "Mostly dry, with the odd big thunderstorm.",
+      "source_hash": "251b84",
+      "status": "source"
+    },
+    "plugins.seasons.seasons.overview.7": {
+      "text": "🍂 Autumn",
+      "source_hash": "fb2a6f",
+      "status": "source"
+    },
+    "plugins.seasons.seasons.overview.8": {
+      "text": "Windy. Leaves fall and crops slow down.",
+      "source_hash": "259776",
+      "status": "source"
+    },
+    "plugins.seasons.seasons.overview.9": {
+      "text": "❄️ Winter",
+      "source_hash": "54e9e8",
+      "status": "source"
+    },
+    "plugins.seasons.seasons.snow.1": {
+      "text": "🍂 Seasons · Snow and ice",
+      "source_hash": "df2c5a",
+      "status": "source"
+    },
+    "plugins.seasons.seasons.snow.2": {
+      "text": "Snow",
+      "source_hash": "4f946d",
+      "status": "source"
+    },
+    "plugins.seasons.seasons.snow.3": {
+      "text": "In winter it snows where it would normally rain, and a layer of snow settles on open ground. It never builds up deeper than one layer, and torches stop it settling nearby.",
+      "source_hash": "636dfe",
+      "status": "source"
+    },
+    "plugins.seasons.seasons.snow.4": {
+      "text": "Ice",
+      "source_hash": "2a1a63",
+      "status": "source"
+    },
+    "plugins.seasons.seasons.snow.5": {
+      "text": "In the coldest weeks, ponds, lakes and rivers freeze over from the banks inward. Oceans don't freeze. Frozen rivers make good ice boat roads.",
+      "source_hash": "e48ae9",
+      "status": "source"
+    },
+    "plugins.seasons.seasons.snow.6": {
+      "text": "Mountains",
+      "source_hash": "0e9b3a",
+      "status": "source"
+    },
+    "plugins.seasons.seasons.snow.7": {
+      "text": "It's colder higher up, so winter reaches mountains first and stays there longest.",
+      "source_hash": "6245e9",
+      "status": "source"
+    },
+    "plugins.seasons.seasons.snow.8": {
+      "text": "Everything melts again in spring, sunny spots first.",
+      "source_hash": "b32349",
+      "status": "source"
+    },
+    "plugins.seasons.seasons.snow.9": {
+      "text": "Only snow and ice that fell or froze on its own melts. Snow and ice you placed are never touched.",
+      "source_hash": "c6a192",
+      "status": "source"
+    },
+    "plugins.seasons.seasons.staff.1": {
+      "text": "🍂 Seasons · Staff",
+      "source_hash": "e42435",
+      "status": "source"
+    },
+    "plugins.seasons.seasons.staff.2": {
+      "text": "For testing. Admins have `pentara.seasons.admin`.",
+      "source_hash": "045cb5",
+      "status": "source"
+    },
+    "plugins.seasons.seasons.staff.3": {
+      "text": "Jump to a day of a season. The calendar carries on from there.",
+      "source_hash": "153289",
+      "status": "source"
+    },
+    "plugins.seasons.seasons.staff.4": {
+      "text": "Start a storm in your world. Without a type you get a blizzard in winter and a gale otherwise.",
+      "source_hash": "8f3acc",
+      "status": "source"
+    },
+    "plugins.seasons.seasons.staff.5": {
+      "text": "End the storm in your world.",
+      "source_hash": "011625",
+      "status": "source"
+    },
+    "plugins.seasons.seasons.staff.6": {
+      "text": "Fix the wind, for example `/season wind north-east 0.9`. It only pushes above 0.7.",
+      "source_hash": "b32a54",
+      "status": "source"
+    },
+    "plugins.seasons.seasons.staff.7": {
+      "text": "Let the wind change on its own again.",
+      "source_hash": "240d1b",
+      "status": "source"
+    },
+    "plugins.seasons.seasons.staff.8": {
+      "text": "Everything else, from season lengths to storm strength, can be changed in `seasons.yml`.",
+      "source_hash": "edcc91",
+      "status": "source"
+    },
+    "plugins.seasons.seasons.wind.1": {
+      "text": "🍂 Seasons · Wind and storms",
+      "source_hash": "3c7270",
+      "status": "source"
+    },
+    "plugins.seasons.seasons.wind.10": {
+      "text": "A storm is announced above your hotbar and builds up over a minute. It pushes players and mobs that are out in the open. You can always walk against it, and **sneaking** halves the push. Anything with a roof over it is sheltered.",
+      "source_hash": "612476",
+      "status": "source"
+    },
+    "plugins.seasons.seasons.wind.11": {
+      "text": "A tail wind helps when you're flying with an elytra, even in everyday wind.",
+      "source_hash": "ecc283",
+      "status": "source"
+    },
+    "plugins.seasons.seasons.wind.12": {
+      "text": "Blizzards make you hungry faster when you're out in the open. Stand near a torch or campfire, or go inside, to stop it.",
+      "source_hash": "36a009",
+      "status": "source"
+    },
+    "plugins.seasons.seasons.wind.2": {
+      "text": "The wind slowly changes direction and strength. Outside you'll see it carrying particles, more and faster the stronger it blows. Indoors you won't see any.",
+      "source_hash": "854727",
+      "status": "source"
+    },
+    "plugins.seasons.seasons.wind.3": {
+      "text": "Everyday wind is just for show. Only storms are strong enough to push you around, and they're rare, a few times a season:",
+      "source_hash": "b25c56",
+      "status": "source"
+    },
+    "plugins.seasons.seasons.wind.4": {
+      "text": "Gales",
+      "source_hash": "fc8107",
+      "status": "source"
+    },
+    "plugins.seasons.seasons.wind.5": {
+      "text": "Autumn and spring.",
+      "source_hash": "32a31a",
+      "status": "source"
+    },
+    "plugins.seasons.seasons.wind.6": {
+      "text": "Blizzards",
+      "source_hash": "09bed1",
+      "status": "source"
+    },
+    "plugins.seasons.seasons.wind.7": {
+      "text": "Winter. Snow and wind together.",
+      "source_hash": "3c0e00",
+      "status": "source"
+    },
+    "plugins.seasons.seasons.wind.8": {
+      "text": "Squalls",
+      "source_hash": "ff1074",
+      "status": "source"
+    },
+    "plugins.seasons.seasons.wind.9": {
+      "text": "Ahead of some summer thunderstorms.",
+      "source_hash": "e4d9f6",
       "status": "source"
     },
     "plugins.shops.shops.buying.1": {

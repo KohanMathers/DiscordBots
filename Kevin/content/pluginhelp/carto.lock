@@ -107,7 +107,7 @@
     {
      "id": "help.menu.pluginhelp.menu.25",
      "ordinal": 21,
-     "hash": "cc9fe6"
+     "hash": "629003"
     },
     {
      "id": "help.menu.pluginhelp.menu.20",
@@ -2072,7 +2072,7 @@
    ]
   },
   "plugins.pentara.pentara.overview": {
-   "next": 11,
+   "next": 14,
    "strings": [
     {
      "id": "plugins.pentara.pentara.overview.1",
@@ -2082,7 +2082,7 @@
     {
      "id": "plugins.pentara.pentara.overview.2",
      "ordinal": 2,
-     "hash": "55b025"
+     "hash": "fa7de3"
     },
     {
      "id": "plugins.pentara.pentara.overview.3",
@@ -2110,18 +2110,33 @@
      "hash": "1140df"
     },
     {
-     "id": "plugins.pentara.pentara.overview.6",
+     "id": "plugins.pentara.pentara.overview.11",
      "ordinal": 8,
+     "hash": "01b09c"
+    },
+    {
+     "id": "plugins.pentara.pentara.overview.12",
+     "ordinal": 9,
+     "hash": "c8e7bb"
+    },
+    {
+     "id": "plugins.pentara.pentara.overview.6",
+     "ordinal": 10,
      "hash": "75eb55"
     },
     {
      "id": "plugins.pentara.pentara.overview.10",
-     "ordinal": 9,
+     "ordinal": 11,
      "hash": "6b1e28"
     },
     {
+     "id": "plugins.pentara.pentara.overview.13",
+     "ordinal": 12,
+     "hash": "3da21f"
+    },
+    {
      "id": "plugins.pentara.pentara.overview.7",
-     "ordinal": 10,
+     "ordinal": 13,
      "hash": "749669"
     }
    ]
@@ -2348,6 +2363,311 @@
      "id": "plugins.pronouns.pronouns.staff.3",
      "ordinal": 3,
      "hash": "90cf1f"
+    }
+   ]
+  },
+  "plugins.seasons.seasons.overview": {
+   "next": 16,
+   "strings": [
+    {
+     "id": "plugins.seasons.seasons.overview.1",
+     "ordinal": 1,
+     "hash": "01b09c"
+    },
+    {
+     "id": "plugins.seasons.seasons.overview.2",
+     "ordinal": 2,
+     "hash": "957543"
+    },
+    {
+     "id": "plugins.seasons.seasons.overview.3",
+     "ordinal": 3,
+     "hash": "bdbc17"
+    },
+    {
+     "id": "plugins.seasons.seasons.overview.4",
+     "ordinal": 4,
+     "hash": "0745b7"
+    },
+    {
+     "id": "plugins.seasons.seasons.overview.5",
+     "ordinal": 5,
+     "hash": "6b80e5"
+    },
+    {
+     "id": "plugins.seasons.seasons.overview.6",
+     "ordinal": 6,
+     "hash": "251b84"
+    },
+    {
+     "id": "plugins.seasons.seasons.overview.7",
+     "ordinal": 7,
+     "hash": "fb2a6f"
+    },
+    {
+     "id": "plugins.seasons.seasons.overview.8",
+     "ordinal": 8,
+     "hash": "259776"
+    },
+    {
+     "id": "plugins.seasons.seasons.overview.9",
+     "ordinal": 9,
+     "hash": "54e9e8"
+    },
+    {
+     "id": "plugins.seasons.seasons.overview.10",
+     "ordinal": 10,
+     "hash": "9d7fdd"
+    },
+    {
+     "id": "plugins.seasons.seasons.overview.11",
+     "ordinal": 11,
+     "hash": "7b4103"
+    },
+    {
+     "id": "plugins.seasons.seasons.overview.12",
+     "ordinal": 12,
+     "hash": "390670"
+    },
+    {
+     "id": "plugins.seasons.seasons.overview.13",
+     "ordinal": 13,
+     "hash": "a61abd"
+    },
+    {
+     "id": "plugins.seasons.seasons.overview.14",
+     "ordinal": 14,
+     "hash": "b51418"
+    },
+    {
+     "id": "plugins.seasons.seasons.overview.15",
+     "ordinal": 15,
+     "hash": "681927"
+    }
+   ]
+  },
+  "plugins.seasons.seasons.wind": {
+   "next": 13,
+   "strings": [
+    {
+     "id": "plugins.seasons.seasons.wind.1",
+     "ordinal": 1,
+     "hash": "3c7270"
+    },
+    {
+     "id": "plugins.seasons.seasons.wind.2",
+     "ordinal": 2,
+     "hash": "854727"
+    },
+    {
+     "id": "plugins.seasons.seasons.wind.3",
+     "ordinal": 3,
+     "hash": "b25c56"
+    },
+    {
+     "id": "plugins.seasons.seasons.wind.4",
+     "ordinal": 4,
+     "hash": "fc8107"
+    },
+    {
+     "id": "plugins.seasons.seasons.wind.5",
+     "ordinal": 5,
+     "hash": "32a31a"
+    },
+    {
+     "id": "plugins.seasons.seasons.wind.6",
+     "ordinal": 6,
+     "hash": "09bed1"
+    },
+    {
+     "id": "plugins.seasons.seasons.wind.7",
+     "ordinal": 7,
+     "hash": "3c0e00"
+    },
+    {
+     "id": "plugins.seasons.seasons.wind.8",
+     "ordinal": 8,
+     "hash": "ff1074"
+    },
+    {
+     "id": "plugins.seasons.seasons.wind.9",
+     "ordinal": 9,
+     "hash": "e4d9f6"
+    },
+    {
+     "id": "plugins.seasons.seasons.wind.10",
+     "ordinal": 10,
+     "hash": "612476"
+    },
+    {
+     "id": "plugins.seasons.seasons.wind.11",
+     "ordinal": 11,
+     "hash": "ecc283"
+    },
+    {
+     "id": "plugins.seasons.seasons.wind.12",
+     "ordinal": 12,
+     "hash": "36a009"
+    }
+   ]
+  },
+  "plugins.seasons.seasons.farming": {
+   "next": 13,
+   "strings": [
+    {
+     "id": "plugins.seasons.seasons.farming.1",
+     "ordinal": 1,
+     "hash": "edd890"
+    },
+    {
+     "id": "plugins.seasons.seasons.farming.2",
+     "ordinal": 2,
+     "hash": "db29e8"
+    },
+    {
+     "id": "plugins.seasons.seasons.farming.3",
+     "ordinal": 3,
+     "hash": "bb1e76"
+    },
+    {
+     "id": "plugins.seasons.seasons.farming.4",
+     "ordinal": 4,
+     "hash": "c0de24"
+    },
+    {
+     "id": "plugins.seasons.seasons.farming.5",
+     "ordinal": 5,
+     "hash": "32e489"
+    },
+    {
+     "id": "plugins.seasons.seasons.farming.6",
+     "ordinal": 6,
+     "hash": "e0906c"
+    },
+    {
+     "id": "plugins.seasons.seasons.farming.7",
+     "ordinal": 7,
+     "hash": "10963a"
+    },
+    {
+     "id": "plugins.seasons.seasons.farming.8",
+     "ordinal": 8,
+     "hash": "1b1786"
+    },
+    {
+     "id": "plugins.seasons.seasons.farming.9",
+     "ordinal": 9,
+     "hash": "72da55"
+    },
+    {
+     "id": "plugins.seasons.seasons.farming.10",
+     "ordinal": 10,
+     "hash": "5ef4ac"
+    },
+    {
+     "id": "plugins.seasons.seasons.farming.11",
+     "ordinal": 11,
+     "hash": "21df91"
+    },
+    {
+     "id": "plugins.seasons.seasons.farming.12",
+     "ordinal": 12,
+     "hash": "ff4cd3"
+    }
+   ]
+  },
+  "plugins.seasons.seasons.snow": {
+   "next": 10,
+   "strings": [
+    {
+     "id": "plugins.seasons.seasons.snow.1",
+     "ordinal": 1,
+     "hash": "df2c5a"
+    },
+    {
+     "id": "plugins.seasons.seasons.snow.2",
+     "ordinal": 2,
+     "hash": "4f946d"
+    },
+    {
+     "id": "plugins.seasons.seasons.snow.3",
+     "ordinal": 3,
+     "hash": "636dfe"
+    },
+    {
+     "id": "plugins.seasons.seasons.snow.4",
+     "ordinal": 4,
+     "hash": "2a1a63"
+    },
+    {
+     "id": "plugins.seasons.seasons.snow.5",
+     "ordinal": 5,
+     "hash": "e48ae9"
+    },
+    {
+     "id": "plugins.seasons.seasons.snow.6",
+     "ordinal": 6,
+     "hash": "0e9b3a"
+    },
+    {
+     "id": "plugins.seasons.seasons.snow.7",
+     "ordinal": 7,
+     "hash": "6245e9"
+    },
+    {
+     "id": "plugins.seasons.seasons.snow.8",
+     "ordinal": 8,
+     "hash": "b32349"
+    },
+    {
+     "id": "plugins.seasons.seasons.snow.9",
+     "ordinal": 9,
+     "hash": "c6a192"
+    }
+   ]
+  },
+  "plugins.seasons.seasons.staff": {
+   "next": 9,
+   "strings": [
+    {
+     "id": "plugins.seasons.seasons.staff.1",
+     "ordinal": 1,
+     "hash": "e42435"
+    },
+    {
+     "id": "plugins.seasons.seasons.staff.2",
+     "ordinal": 2,
+     "hash": "045cb5"
+    },
+    {
+     "id": "plugins.seasons.seasons.staff.3",
+     "ordinal": 3,
+     "hash": "153289"
+    },
+    {
+     "id": "plugins.seasons.seasons.staff.4",
+     "ordinal": 4,
+     "hash": "8f3acc"
+    },
+    {
+     "id": "plugins.seasons.seasons.staff.5",
+     "ordinal": 5,
+     "hash": "011625"
+    },
+    {
+     "id": "plugins.seasons.seasons.staff.6",
+     "ordinal": 6,
+     "hash": "b32a54"
+    },
+    {
+     "id": "plugins.seasons.seasons.staff.7",
+     "ordinal": 7,
+     "hash": "240d1b"
+    },
+    {
+     "id": "plugins.seasons.seasons.staff.8",
+     "ordinal": 8,
+     "hash": "edcc91"
     }
    ]
   },

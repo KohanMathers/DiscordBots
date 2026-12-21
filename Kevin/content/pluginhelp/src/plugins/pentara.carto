@@ -2,6 +2,7 @@ module plugins.pentara
 
 import help.ui.{Page, Para, Section, Command, Tip, Option, back, home, has_permission}
 import plugins.shops.shops
+import plugins.seasons.seasons
 
 pub map pentara
     on back -> back
@@ -9,15 +10,19 @@ pub map pentara
 
     node overview: Page
         title = "🏰 PentaraPlugin"
-        description = "PentaraSMP's own plugin. Most of it works behind the scenes. The parts you'll notice are double doors and chest shops."
+        description = "PentaraSMP's own plugin. Most of it works behind the scenes. The parts you'll notice are double doors, chest shops and the seasons."
         color = "#00a19b"
         Section("🚪 Double doors", "Open or close one door of a double door and the other one follows.")
         Tip("**Sneak** while you right-click to open just one side.")
         Section("🛒 Chest shops", "Sell items from a chest only you can open. Buyers pay at a sign on the front.")
+        Section("🍂 Seasons & weather", "Spring, summer, autumn and winter, 3 weeks each. Wind, storms, snow and slower crops in the cold.")
         choice
             > (emoji: "❓") "My double door doesn't open together" -> faq_doors
             > (emoji: "🛒") "Chest shops"
                 call shops()
+                -> self
+            > (emoji: "🍂") "Seasons & weather"
+                call seasons()
                 -> self
             > (emoji: "🛡️") "Staff: event dimensions" if has_permission("ManageMessages") #danger -> staff
 

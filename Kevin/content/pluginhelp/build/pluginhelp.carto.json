@@ -4,7 +4,7 @@
   "name": "pluginhelp",
   "version": "0.1.0"
  },
- "hash": "sha256:3a521f7550a1d6e8e23bef50b4dbda429f95d1e165aae1eaf35341ba2fe1de1c",
+ "hash": "sha256:143d4fccb53e99f80c68dd34bcb101c521c8f9279cd71961cad4a27e1123c109",
  "types": {
   "help.ui.Command": {
    "kind": "record",
@@ -7608,6 +7608,25 @@
        "meta": {}
       },
       {
+       "op": "beat",
+       "type": "help.ui.Section",
+       "fields": {
+        "heading": {
+         "text": "plugins.pentara.pentara.overview.11",
+         "args": {}
+        },
+        "text": {
+         "text": "plugins.pentara.pentara.overview.12",
+         "args": {}
+        },
+        "inline": {
+         "lit": false
+        }
+       },
+       "tags": [],
+       "meta": {}
+      },
+      {
        "op": "choice",
        "options": [
         {
@@ -7683,6 +7702,44 @@
         },
         {
          "label": {
+          "text": "plugins.pentara.pentara.overview.13",
+          "args": {}
+         },
+         "payload": {
+          "rec": "help.ui.Option",
+          "fields": {
+           "label": {
+            "text": "plugins.pentara.pentara.overview.13",
+            "args": {}
+           },
+           "emoji": {
+            "lit": "🍂"
+           },
+           "description": {
+            "lit": null
+           }
+          }
+         },
+         "tags": [],
+         "meta": {},
+         "body": [
+          {
+           "op": "call",
+           "map": "plugins.seasons.seasons",
+           "args": {}
+          },
+          {
+           "op": "goto",
+           "target": {
+            "self": true
+           },
+           "via": "plugins.pentara.pentara.overview.opt.3"
+          }
+         ],
+         "key": "plugins.pentara.pentara.overview.opt.3"
+        },
+        {
+         "label": {
           "text": "plugins.pentara.pentara.overview.7",
           "args": {}
          },
@@ -7719,15 +7776,15 @@
            "target": {
             "node": "staff"
            },
-           "via": "plugins.pentara.pentara.overview.opt.3"
+           "via": "plugins.pentara.pentara.overview.opt.4"
           }
          ],
-         "key": "plugins.pentara.pentara.overview.opt.3"
+         "key": "plugins.pentara.pentara.overview.opt.4"
         }
        ]
       }
      ],
-     "op_hash": "53c01b71a7849617",
+     "op_hash": "ef999689a8c59ec8",
      "ownHandlers": false
     },
     "faq_doors": {
@@ -7810,7 +7867,7 @@
        "op": "await"
       }
      ],
-     "op_hash": "aff0c87fe5a5b9fc",
+     "op_hash": "35b6980c44f1a108",
      "ownHandlers": false
     },
     "staff": {
@@ -7945,7 +8002,7 @@
        "op": "await"
       }
      ],
-     "op_hash": "5f382f329edc60c5",
+     "op_hash": "907b110a2e2092aa",
      "ownHandlers": false
     }
    },
@@ -8205,7 +8262,7 @@
        ]
       }
      ],
-     "op_hash": "6982580af2bb9fa0",
+     "op_hash": "46cdbae9e4973a39",
      "ownHandlers": false
     },
     "commands": {
@@ -8365,7 +8422,7 @@
        "op": "await"
       }
      ],
-     "op_hash": "9e9049b8ef386999",
+     "op_hash": "fedd561fea5c7e61",
      "ownHandlers": false
     },
     "gradients": {
@@ -8485,7 +8542,7 @@
        "op": "await"
       }
      ],
-     "op_hash": "721a750d6bb252df",
+     "op_hash": "c6d2dc334c54f75a",
      "ownHandlers": false
     },
     "allowed": {
@@ -8580,7 +8637,7 @@
        "op": "await"
       }
      ],
-     "op_hash": "987a684304dc424e",
+     "op_hash": "acc1561e9449b0fa",
      "ownHandlers": false
     },
     "staff": {
@@ -8672,7 +8729,988 @@
        "op": "await"
       }
      ],
-     "op_hash": "5034a4edbcda6dac",
+     "op_hash": "eef91cd2a832ee28",
+     "ownHandlers": false
+    }
+   },
+   "bubble": []
+  },
+  "plugins.seasons.seasons": {
+   "params": [],
+   "returns": null,
+   "locals": [],
+   "entry": "overview",
+   "order": [
+    "overview",
+    "wind",
+    "farming",
+    "snow",
+    "staff"
+   ],
+   "nodes": {
+    "overview": {
+     "kind": "help.ui.Page",
+     "payload": {
+      "title": {
+       "text": "plugins.seasons.seasons.overview.1",
+       "args": {}
+      },
+      "description": {
+       "text": "plugins.seasons.seasons.overview.2",
+       "args": {}
+      },
+      "color": {
+       "lit": "#00a19b"
+      },
+      "thumbnail": {
+       "lit": null
+      }
+     },
+     "tags": [],
+     "meta": {},
+     "handlers": [
+      {
+       "on": "help.ui.back",
+       "bind": null,
+       "guard": null,
+       "body": [
+        {
+         "op": "goto",
+         "target": {
+          "back": true
+         }
+        }
+       ],
+       "origin": "map",
+       "id": "plugins.seasons.seasons.h1"
+      },
+      {
+       "on": "help.ui.home",
+       "bind": null,
+       "guard": null,
+       "body": [
+        {
+         "op": "goto",
+         "target": {
+          "end": null
+         }
+        }
+       ],
+       "origin": "map",
+       "id": "plugins.seasons.seasons.h2"
+      }
+     ],
+     "body": [
+      {
+       "op": "beat",
+       "type": "help.ui.Section",
+       "fields": {
+        "heading": {
+         "text": "plugins.seasons.seasons.overview.3",
+         "args": {}
+        },
+        "text": {
+         "text": "plugins.seasons.seasons.overview.4",
+         "args": {}
+        },
+        "inline": {
+         "lit": true
+        }
+       },
+       "tags": [],
+       "meta": {}
+      },
+      {
+       "op": "beat",
+       "type": "help.ui.Section",
+       "fields": {
+        "heading": {
+         "text": "plugins.seasons.seasons.overview.5",
+         "args": {}
+        },
+        "text": {
+         "text": "plugins.seasons.seasons.overview.6",
+         "args": {}
+        },
+        "inline": {
+         "lit": true
+        }
+       },
+       "tags": [],
+       "meta": {}
+      },
+      {
+       "op": "beat",
+       "type": "help.ui.Section",
+       "fields": {
+        "heading": {
+         "text": "plugins.seasons.seasons.overview.7",
+         "args": {}
+        },
+        "text": {
+         "text": "plugins.seasons.seasons.overview.8",
+         "args": {}
+        },
+        "inline": {
+         "lit": true
+        }
+       },
+       "tags": [],
+       "meta": {}
+      },
+      {
+       "op": "beat",
+       "type": "help.ui.Section",
+       "fields": {
+        "heading": {
+         "text": "plugins.seasons.seasons.overview.9",
+         "args": {}
+        },
+        "text": {
+         "text": "plugins.seasons.seasons.overview.10",
+         "args": {}
+        },
+        "inline": {
+         "lit": true
+        }
+       },
+       "tags": [],
+       "meta": {}
+      },
+      {
+       "op": "beat",
+       "type": "help.ui.Command",
+       "fields": {
+        "usage": {
+         "lit": "/season"
+        },
+        "text": {
+         "text": "plugins.seasons.seasons.overview.11",
+         "args": {}
+        },
+        "permission": {
+         "lit": null
+        },
+        "aliases": {
+         "lit": []
+        }
+       },
+       "tags": [],
+       "meta": {}
+      },
+      {
+       "op": "choice",
+       "options": [
+        {
+         "label": {
+          "text": "plugins.seasons.seasons.overview.12",
+          "args": {}
+         },
+         "payload": {
+          "rec": "help.ui.Option",
+          "fields": {
+           "label": {
+            "text": "plugins.seasons.seasons.overview.12",
+            "args": {}
+           },
+           "emoji": {
+            "lit": "🌬️"
+           },
+           "description": {
+            "lit": null
+           }
+          }
+         },
+         "tags": [],
+         "meta": {},
+         "body": [
+          {
+           "op": "goto",
+           "target": {
+            "node": "wind"
+           },
+           "via": "plugins.seasons.seasons.overview.opt.1"
+          }
+         ],
+         "key": "plugins.seasons.seasons.overview.opt.1"
+        },
+        {
+         "label": {
+          "text": "plugins.seasons.seasons.overview.13",
+          "args": {}
+         },
+         "payload": {
+          "rec": "help.ui.Option",
+          "fields": {
+           "label": {
+            "text": "plugins.seasons.seasons.overview.13",
+            "args": {}
+           },
+           "emoji": {
+            "lit": "🌾"
+           },
+           "description": {
+            "lit": null
+           }
+          }
+         },
+         "tags": [],
+         "meta": {},
+         "body": [
+          {
+           "op": "goto",
+           "target": {
+            "node": "farming"
+           },
+           "via": "plugins.seasons.seasons.overview.opt.2"
+          }
+         ],
+         "key": "plugins.seasons.seasons.overview.opt.2"
+        },
+        {
+         "label": {
+          "text": "plugins.seasons.seasons.overview.14",
+          "args": {}
+         },
+         "payload": {
+          "rec": "help.ui.Option",
+          "fields": {
+           "label": {
+            "text": "plugins.seasons.seasons.overview.14",
+            "args": {}
+           },
+           "emoji": {
+            "lit": "🧊"
+           },
+           "description": {
+            "lit": null
+           }
+          }
+         },
+         "tags": [],
+         "meta": {},
+         "body": [
+          {
+           "op": "goto",
+           "target": {
+            "node": "snow"
+           },
+           "via": "plugins.seasons.seasons.overview.opt.3"
+          }
+         ],
+         "key": "plugins.seasons.seasons.overview.opt.3"
+        },
+        {
+         "label": {
+          "text": "plugins.seasons.seasons.overview.15",
+          "args": {}
+         },
+         "payload": {
+          "rec": "help.ui.Option",
+          "fields": {
+           "label": {
+            "text": "plugins.seasons.seasons.overview.15",
+            "args": {}
+           },
+           "emoji": {
+            "lit": "🛡️"
+           },
+           "description": {
+            "lit": null
+           }
+          }
+         },
+         "visible": {
+          "query": "help.ui.has_permission",
+          "args": [
+           {
+            "lit": "ManageMessages"
+           }
+          ]
+         },
+         "tags": [
+          "danger"
+         ],
+         "meta": {},
+         "body": [
+          {
+           "op": "goto",
+           "target": {
+            "node": "staff"
+           },
+           "via": "plugins.seasons.seasons.overview.opt.4"
+          }
+         ],
+         "key": "plugins.seasons.seasons.overview.opt.4"
+        }
+       ]
+      }
+     ],
+     "op_hash": "dcee7bed49ceb524",
+     "ownHandlers": false
+    },
+    "wind": {
+     "kind": "help.ui.Page",
+     "payload": {
+      "title": {
+       "text": "plugins.seasons.seasons.wind.1",
+       "args": {}
+      },
+      "description": {
+       "lit": null
+      },
+      "color": {
+       "lit": null
+      },
+      "thumbnail": {
+       "lit": null
+      }
+     },
+     "tags": [],
+     "meta": {},
+     "handlers": [
+      {
+       "on": "help.ui.back",
+       "bind": null,
+       "guard": null,
+       "body": [
+        {
+         "op": "goto",
+         "target": {
+          "back": true
+         }
+        }
+       ],
+       "origin": "map",
+       "id": "plugins.seasons.seasons.h1"
+      },
+      {
+       "on": "help.ui.home",
+       "bind": null,
+       "guard": null,
+       "body": [
+        {
+         "op": "goto",
+         "target": {
+          "end": null
+         }
+        }
+       ],
+       "origin": "map",
+       "id": "plugins.seasons.seasons.h2"
+      }
+     ],
+     "body": [
+      {
+       "op": "beat",
+       "type": "help.ui.Para",
+       "fields": {
+        "text": {
+         "text": "plugins.seasons.seasons.wind.2",
+         "args": {}
+        }
+       },
+       "tags": [],
+       "meta": {}
+      },
+      {
+       "op": "beat",
+       "type": "help.ui.Para",
+       "fields": {
+        "text": {
+         "text": "plugins.seasons.seasons.wind.3",
+         "args": {}
+        }
+       },
+       "tags": [],
+       "meta": {}
+      },
+      {
+       "op": "beat",
+       "type": "help.ui.Section",
+       "fields": {
+        "heading": {
+         "text": "plugins.seasons.seasons.wind.4",
+         "args": {}
+        },
+        "text": {
+         "text": "plugins.seasons.seasons.wind.5",
+         "args": {}
+        },
+        "inline": {
+         "lit": true
+        }
+       },
+       "tags": [],
+       "meta": {}
+      },
+      {
+       "op": "beat",
+       "type": "help.ui.Section",
+       "fields": {
+        "heading": {
+         "text": "plugins.seasons.seasons.wind.6",
+         "args": {}
+        },
+        "text": {
+         "text": "plugins.seasons.seasons.wind.7",
+         "args": {}
+        },
+        "inline": {
+         "lit": true
+        }
+       },
+       "tags": [],
+       "meta": {}
+      },
+      {
+       "op": "beat",
+       "type": "help.ui.Section",
+       "fields": {
+        "heading": {
+         "text": "plugins.seasons.seasons.wind.8",
+         "args": {}
+        },
+        "text": {
+         "text": "plugins.seasons.seasons.wind.9",
+         "args": {}
+        },
+        "inline": {
+         "lit": true
+        }
+       },
+       "tags": [],
+       "meta": {}
+      },
+      {
+       "op": "beat",
+       "type": "help.ui.Para",
+       "fields": {
+        "text": {
+         "text": "plugins.seasons.seasons.wind.10",
+         "args": {}
+        }
+       },
+       "tags": [],
+       "meta": {}
+      },
+      {
+       "op": "beat",
+       "type": "help.ui.Tip",
+       "fields": {
+        "text": {
+         "text": "plugins.seasons.seasons.wind.11",
+         "args": {}
+        }
+       },
+       "tags": [],
+       "meta": {}
+      },
+      {
+       "op": "beat",
+       "type": "help.ui.Warning",
+       "fields": {
+        "text": {
+         "text": "plugins.seasons.seasons.wind.12",
+         "args": {}
+        }
+       },
+       "tags": [],
+       "meta": {}
+      },
+      {
+       "op": "await"
+      }
+     ],
+     "op_hash": "0534a2205b54df8b",
+     "ownHandlers": false
+    },
+    "farming": {
+     "kind": "help.ui.Page",
+     "payload": {
+      "title": {
+       "text": "plugins.seasons.seasons.farming.1",
+       "args": {}
+      },
+      "description": {
+       "lit": null
+      },
+      "color": {
+       "lit": null
+      },
+      "thumbnail": {
+       "lit": null
+      }
+     },
+     "tags": [],
+     "meta": {},
+     "handlers": [
+      {
+       "on": "help.ui.back",
+       "bind": null,
+       "guard": null,
+       "body": [
+        {
+         "op": "goto",
+         "target": {
+          "back": true
+         }
+        }
+       ],
+       "origin": "map",
+       "id": "plugins.seasons.seasons.h1"
+      },
+      {
+       "on": "help.ui.home",
+       "bind": null,
+       "guard": null,
+       "body": [
+        {
+         "op": "goto",
+         "target": {
+          "end": null
+         }
+        }
+       ],
+       "origin": "map",
+       "id": "plugins.seasons.seasons.h2"
+      }
+     ],
+     "body": [
+      {
+       "op": "beat",
+       "type": "help.ui.Section",
+       "fields": {
+        "heading": {
+         "text": "plugins.seasons.seasons.farming.2",
+         "args": {}
+        },
+        "text": {
+         "text": "plugins.seasons.seasons.farming.3",
+         "args": {}
+        },
+        "inline": {
+         "lit": true
+        }
+       },
+       "tags": [],
+       "meta": {}
+      },
+      {
+       "op": "beat",
+       "type": "help.ui.Section",
+       "fields": {
+        "heading": {
+         "text": "plugins.seasons.seasons.farming.4",
+         "args": {}
+        },
+        "text": {
+         "text": "plugins.seasons.seasons.farming.5",
+         "args": {}
+        },
+        "inline": {
+         "lit": true
+        }
+       },
+       "tags": [],
+       "meta": {}
+      },
+      {
+       "op": "beat",
+       "type": "help.ui.Section",
+       "fields": {
+        "heading": {
+         "text": "plugins.seasons.seasons.farming.6",
+         "args": {}
+        },
+        "text": {
+         "text": "plugins.seasons.seasons.farming.7",
+         "args": {}
+        },
+        "inline": {
+         "lit": true
+        }
+       },
+       "tags": [],
+       "meta": {}
+      },
+      {
+       "op": "beat",
+       "type": "help.ui.Section",
+       "fields": {
+        "heading": {
+         "text": "plugins.seasons.seasons.farming.8",
+         "args": {}
+        },
+        "text": {
+         "text": "plugins.seasons.seasons.farming.9",
+         "args": {}
+        },
+        "inline": {
+         "lit": true
+        }
+       },
+       "tags": [],
+       "meta": {}
+      },
+      {
+       "op": "beat",
+       "type": "help.ui.Para",
+       "fields": {
+        "text": {
+         "text": "plugins.seasons.seasons.farming.10",
+         "args": {}
+        }
+       },
+       "tags": [],
+       "meta": {}
+      },
+      {
+       "op": "beat",
+       "type": "help.ui.Para",
+       "fields": {
+        "text": {
+         "text": "plugins.seasons.seasons.farming.11",
+         "args": {}
+        }
+       },
+       "tags": [],
+       "meta": {}
+      },
+      {
+       "op": "beat",
+       "type": "help.ui.Tip",
+       "fields": {
+        "text": {
+         "text": "plugins.seasons.seasons.farming.12",
+         "args": {}
+        }
+       },
+       "tags": [],
+       "meta": {}
+      },
+      {
+       "op": "await"
+      }
+     ],
+     "op_hash": "a1e906fe716d8ca9",
+     "ownHandlers": false
+    },
+    "snow": {
+     "kind": "help.ui.Page",
+     "payload": {
+      "title": {
+       "text": "plugins.seasons.seasons.snow.1",
+       "args": {}
+      },
+      "description": {
+       "lit": null
+      },
+      "color": {
+       "lit": null
+      },
+      "thumbnail": {
+       "lit": null
+      }
+     },
+     "tags": [],
+     "meta": {},
+     "handlers": [
+      {
+       "on": "help.ui.back",
+       "bind": null,
+       "guard": null,
+       "body": [
+        {
+         "op": "goto",
+         "target": {
+          "back": true
+         }
+        }
+       ],
+       "origin": "map",
+       "id": "plugins.seasons.seasons.h1"
+      },
+      {
+       "on": "help.ui.home",
+       "bind": null,
+       "guard": null,
+       "body": [
+        {
+         "op": "goto",
+         "target": {
+          "end": null
+         }
+        }
+       ],
+       "origin": "map",
+       "id": "plugins.seasons.seasons.h2"
+      }
+     ],
+     "body": [
+      {
+       "op": "beat",
+       "type": "help.ui.Section",
+       "fields": {
+        "heading": {
+         "text": "plugins.seasons.seasons.snow.2",
+         "args": {}
+        },
+        "text": {
+         "text": "plugins.seasons.seasons.snow.3",
+         "args": {}
+        },
+        "inline": {
+         "lit": false
+        }
+       },
+       "tags": [],
+       "meta": {}
+      },
+      {
+       "op": "beat",
+       "type": "help.ui.Section",
+       "fields": {
+        "heading": {
+         "text": "plugins.seasons.seasons.snow.4",
+         "args": {}
+        },
+        "text": {
+         "text": "plugins.seasons.seasons.snow.5",
+         "args": {}
+        },
+        "inline": {
+         "lit": false
+        }
+       },
+       "tags": [],
+       "meta": {}
+      },
+      {
+       "op": "beat",
+       "type": "help.ui.Section",
+       "fields": {
+        "heading": {
+         "text": "plugins.seasons.seasons.snow.6",
+         "args": {}
+        },
+        "text": {
+         "text": "plugins.seasons.seasons.snow.7",
+         "args": {}
+        },
+        "inline": {
+         "lit": false
+        }
+       },
+       "tags": [],
+       "meta": {}
+      },
+      {
+       "op": "beat",
+       "type": "help.ui.Para",
+       "fields": {
+        "text": {
+         "text": "plugins.seasons.seasons.snow.8",
+         "args": {}
+        }
+       },
+       "tags": [],
+       "meta": {}
+      },
+      {
+       "op": "beat",
+       "type": "help.ui.Tip",
+       "fields": {
+        "text": {
+         "text": "plugins.seasons.seasons.snow.9",
+         "args": {}
+        }
+       },
+       "tags": [],
+       "meta": {}
+      },
+      {
+       "op": "await"
+      }
+     ],
+     "op_hash": "2ad5a6fbcb516750",
+     "ownHandlers": false
+    },
+    "staff": {
+     "kind": "help.ui.Page",
+     "payload": {
+      "title": {
+       "text": "plugins.seasons.seasons.staff.1",
+       "args": {}
+      },
+      "description": {
+       "text": "plugins.seasons.seasons.staff.2",
+       "args": {}
+      },
+      "color": {
+       "lit": null
+      },
+      "thumbnail": {
+       "lit": null
+      }
+     },
+     "tags": [],
+     "meta": {},
+     "handlers": [
+      {
+       "on": "help.ui.back",
+       "bind": null,
+       "guard": null,
+       "body": [
+        {
+         "op": "goto",
+         "target": {
+          "back": true
+         }
+        }
+       ],
+       "origin": "map",
+       "id": "plugins.seasons.seasons.h1"
+      },
+      {
+       "on": "help.ui.home",
+       "bind": null,
+       "guard": null,
+       "body": [
+        {
+         "op": "goto",
+         "target": {
+          "end": null
+         }
+        }
+       ],
+       "origin": "map",
+       "id": "plugins.seasons.seasons.h2"
+      }
+     ],
+     "body": [
+      {
+       "op": "beat",
+       "type": "help.ui.Command",
+       "fields": {
+        "usage": {
+         "lit": "/season set <season> [day]"
+        },
+        "text": {
+         "text": "plugins.seasons.seasons.staff.3",
+         "args": {}
+        },
+        "permission": {
+         "lit": "pentara.seasons.admin"
+        },
+        "aliases": {
+         "lit": []
+        }
+       },
+       "tags": [],
+       "meta": {}
+      },
+      {
+       "op": "beat",
+       "type": "help.ui.Command",
+       "fields": {
+        "usage": {
+         "lit": "/season storm start [gale|blizzard|squall]"
+        },
+        "text": {
+         "text": "plugins.seasons.seasons.staff.4",
+         "args": {}
+        },
+        "permission": {
+         "lit": "pentara.seasons.admin"
+        },
+        "aliases": {
+         "lit": []
+        }
+       },
+       "tags": [],
+       "meta": {}
+      },
+      {
+       "op": "beat",
+       "type": "help.ui.Command",
+       "fields": {
+        "usage": {
+         "lit": "/season storm stop"
+        },
+        "text": {
+         "text": "plugins.seasons.seasons.staff.5",
+         "args": {}
+        },
+        "permission": {
+         "lit": "pentara.seasons.admin"
+        },
+        "aliases": {
+         "lit": []
+        }
+       },
+       "tags": [],
+       "meta": {}
+      },
+      {
+       "op": "beat",
+       "type": "help.ui.Command",
+       "fields": {
+        "usage": {
+         "lit": "/season wind <direction> <strength>"
+        },
+        "text": {
+         "text": "plugins.seasons.seasons.staff.6",
+         "args": {}
+        },
+        "permission": {
+         "lit": "pentara.seasons.admin"
+        },
+        "aliases": {
+         "lit": []
+        }
+       },
+       "tags": [],
+       "meta": {}
+      },
+      {
+       "op": "beat",
+       "type": "help.ui.Command",
+       "fields": {
+        "usage": {
+         "lit": "/season wind reset"
+        },
+        "text": {
+         "text": "plugins.seasons.seasons.staff.7",
+         "args": {}
+        },
+        "permission": {
+         "lit": "pentara.seasons.admin"
+        },
+        "aliases": {
+         "lit": []
+        }
+       },
+       "tags": [],
+       "meta": {}
+      },
+      {
+       "op": "beat",
+       "type": "help.ui.Para",
+       "fields": {
+        "text": {
+         "text": "plugins.seasons.seasons.staff.8",
+         "args": {}
+        }
+       },
+       "tags": [],
+       "meta": {}
+      },
+      {
+       "op": "await"
+      }
+     ],
+     "op_hash": "b15b8c17f5cafd05",
      "ownHandlers": false
     }
    },
@@ -8991,7 +10029,7 @@
        ]
       }
      ],
-     "op_hash": "c1f280398b0af9e9",
+     "op_hash": "f4be851a0bfb0969",
      "ownHandlers": false
     },
     "setup": {
@@ -9162,7 +10200,7 @@
        "op": "await"
       }
      ],
-     "op_hash": "e46bf14d10a2c1c2",
+     "op_hash": "b2c7f4e2a437e320",
      "ownHandlers": false
     },
     "buying": {
@@ -9295,7 +10333,7 @@
        "op": "await"
       }
      ],
-     "op_hash": "8d505d1a0d77f44f",
+     "op_hash": "75eb554590ee0700",
      "ownHandlers": false
     },
     "commands": {
@@ -9450,7 +10488,7 @@
        "op": "await"
       }
      ],
-     "op_hash": "6226540e0fab9661",
+     "op_hash": "4b4519beb7dff679",
      "ownHandlers": false
     },
     "faq": {
@@ -9709,7 +10747,7 @@
        ]
       }
      ],
-     "op_hash": "17d3307270ce663c",
+     "op_hash": "b4a042dcd29fdeae",
      "ownHandlers": false
     },
     "faq_safe": {
@@ -9792,7 +10830,7 @@
        "op": "await"
       }
      ],
-     "op_hash": "a3ae6c346aaf7d4a",
+     "op_hash": "93124c509826589e",
      "ownHandlers": false
     },
     "faq_price": {
@@ -9863,7 +10901,7 @@
        "op": "await"
       }
      ],
-     "op_hash": "bd798ea2cf60f859",
+     "op_hash": "3f4c37f3af19d456",
      "ownHandlers": false
     },
     "faq_close": {
@@ -9946,7 +10984,7 @@
        "op": "await"
       }
      ],
-     "op_hash": "8452b45a956a508c",
+     "op_hash": "e41fdaf6684cb284",
      "ownHandlers": false
     },
     "faq_sales": {
@@ -10029,7 +11067,7 @@
        "op": "await"
       }
      ],
-     "op_hash": "3e6580a099d7c421",
+     "op_hash": "6ec8b277bca66890",
      "ownHandlers": false
     },
     "faq_multiple": {
@@ -10100,7 +11138,7 @@
        "op": "await"
       }
      ],
-     "op_hash": "905278c65df83298",
+     "op_hash": "f4ffc04ab31beae3",
      "ownHandlers": false
     },
     "faq_placed": {
@@ -10171,7 +11209,7 @@
        "op": "await"
       }
      ],
-     "op_hash": "6d6da5e79a3c7521",
+     "op_hash": "55747543f883d2a8",
      "ownHandlers": false
     },
     "staff": {
@@ -10255,7 +11293,7 @@
        "op": "await"
       }
      ],
-     "op_hash": "a0ed00672c465a04",
+     "op_hash": "9b1f05fc73e2d7c4",
      "ownHandlers": false
     }
    },
@@ -10505,7 +11543,7 @@
        ]
       }
      ],
-     "op_hash": "640b7cbd5f1af725",
+     "op_hash": "2a04d98db9232ae0",
      "ownHandlers": false
     },
     "commands": {
@@ -10773,7 +11811,7 @@
        "op": "await"
       }
      ],
-     "op_hash": "0236758276b50462",
+     "op_hash": "d4abdfc2b82c1fe1",
      "ownHandlers": false
     },
     "url": {
@@ -10892,7 +11930,7 @@
        "op": "await"
       }
      ],
-     "op_hash": "a7bfe7c74978f9e5",
+     "op_hash": "08067d09bc0060f3",
      "ownHandlers": false
     },
     "favourites": {
@@ -11035,7 +12073,7 @@
        "op": "await"
       }
      ],
-     "op_hash": "066816b598f6dc5f",
+     "op_hash": "80a8839df4229b10",
      "ownHandlers": false
     },
     "faq": {
@@ -11106,7 +12144,7 @@
        "op": "await"
       }
      ],
-     "op_hash": "b54725029618a18c",
+     "op_hash": "d6146c36d8361f85",
      "ownHandlers": false
     }
    },
@@ -11436,7 +12474,7 @@
        ]
       }
      ],
-     "op_hash": "951c3ecf13276ed1",
+     "op_hash": "7b373bcfc335b7e9",
      "ownHandlers": false
     },
     "commands": {
@@ -11633,7 +12671,7 @@
        "op": "await"
       }
      ],
-     "op_hash": "daf2fd0a8ae4208f",
+     "op_hash": "236de9a73733f19f",
      "ownHandlers": false
     },
     "sharing": {
@@ -11759,7 +12797,7 @@
        "op": "await"
       }
      ],
-     "op_hash": "ca5592862afe0e05",
+     "op_hash": "e5332edc4fdf9bec",
      "ownHandlers": false
     },
     "tags": {
@@ -11882,7 +12920,7 @@
        "op": "await"
       }
      ],
-     "op_hash": "6022bbbf5cce0090",
+     "op_hash": "ada45e121372b82f",
      "ownHandlers": false
     },
     "faq": {
@@ -12108,7 +13146,7 @@
        ]
       }
      ],
-     "op_hash": "0941a9ea8db18d62",
+     "op_hash": "37f11ceb1c319d3f",
      "ownHandlers": false
     },
     "faq_default": {
@@ -12179,7 +13217,7 @@
        "op": "await"
       }
      ],
-     "op_hash": "5f785f0cafec06fd",
+     "op_hash": "8ba42ed7c89921bc",
      "ownHandlers": false
     },
     "faq_unsafe": {
@@ -12262,7 +13300,7 @@
        "op": "await"
       }
      ],
-     "op_hash": "5899be4c30b157db",
+     "op_hash": "517a9f4e440aaa35",
      "ownHandlers": false
     },
     "faq_moved": {
@@ -12333,7 +13371,7 @@
        "op": "await"
       }
      ],
-     "op_hash": "cb617fb26e4efb1c",
+     "op_hash": "420a9c76575c719e",
      "ownHandlers": false
     },
     "faq_limit": {
@@ -12404,7 +13442,7 @@
        "op": "await"
       }
      ],
-     "op_hash": "0066262353959695",
+     "op_hash": "e7f30edef6579509",
      "ownHandlers": false
     },
     "faq_move": {
@@ -12487,7 +13525,7 @@
        "op": "await"
       }
      ],
-     "op_hash": "08cd755ae5c9eac0",
+     "op_hash": "1c9999e670b624ee",
      "ownHandlers": false
     },
     "staff": {
@@ -12685,7 +13723,7 @@
        "op": "await"
       }
      ],
-     "op_hash": "2c2cd567ef574109",
+     "op_hash": "6f2abbc621d86bf3",
      "ownHandlers": false
     }
    },
@@ -12959,7 +13997,7 @@
        ]
       }
      ],
-     "op_hash": "b0358e42300f7f61",
+     "op_hash": "49f86ee17adc76ac",
      "ownHandlers": false
     },
     "commands": {
@@ -13093,7 +14131,7 @@
        "op": "await"
       }
      ],
-     "op_hash": "0a982580f8694f24",
+     "op_hash": "277bdde388a16b1a",
      "ownHandlers": false
     },
     "tools": {
@@ -13278,7 +14316,7 @@
        "op": "await"
       }
      ],
-     "op_hash": "da6b1b04a75abd8e",
+     "op_hash": "593aa6620e034925",
      "ownHandlers": false
     },
     "patterns": {
@@ -13418,7 +14456,7 @@
        "op": "await"
       }
      ],
-     "op_hash": "8b54ee38760bc8bd",
+     "op_hash": "270359a3a42ede3f",
      "ownHandlers": false
     },
     "modes": {
@@ -13599,7 +14637,7 @@
        "op": "await"
       }
      ],
-     "op_hash": "95f0f10d65f423c0",
+     "op_hash": "6f6d6d062ac53e36",
      "ownHandlers": false
     }
    },
@@ -13778,14 +14816,14 @@
    "hash": "8399eb"
   },
   "help.menu.pluginhelp.menu.25": {
-   "source": "Double doors, chest shops and other server features",
+   "source": "Double doors, chest shops, seasons and weather",
    "placeholders": [],
    "context": {
     "node": "menu",
     "file": "src/help/menu.carto",
     "line": 47
    },
-   "hash": "cc9fe6"
+   "hash": "629003"
   },
   "help.menu.pluginhelp.menu.3": {
    "source": "You can come back here any time with the 🏠 button.",
@@ -17388,7 +18426,7 @@
    "context": {
     "node": "faq_doors",
     "file": "src/plugins/pentara.carto",
-    "line": 25
+    "line": 30
    },
    "hash": "e6f170"
   },
@@ -17398,7 +18436,7 @@
    "context": {
     "node": "faq_doors",
     "file": "src/plugins/pentara.carto",
-    "line": 26
+    "line": 31
    },
    "hash": "1e062e"
   },
@@ -17408,7 +18446,7 @@
    "context": {
     "node": "faq_doors",
     "file": "src/plugins/pentara.carto",
-    "line": 27
+    "line": 32
    },
    "hash": "a3211a"
   },
@@ -17418,7 +18456,7 @@
    "context": {
     "node": "overview",
     "file": "src/plugins/pentara.carto",
-    "line": 11
+    "line": 12
    },
    "hash": "76ca9c"
   },
@@ -17428,19 +18466,49 @@
    "context": {
     "node": "overview",
     "file": "src/plugins/pentara.carto",
-    "line": 19
+    "line": 21
    },
    "hash": "6b1e28"
   },
-  "plugins.pentara.pentara.overview.2": {
-   "source": "PentaraSMP's own plugin. Most of it works behind the scenes. The parts you'll notice are double doors and chest shops.",
+  "plugins.pentara.pentara.overview.11": {
+   "source": "🍂 Seasons & weather",
    "placeholders": [],
    "context": {
     "node": "overview",
     "file": "src/plugins/pentara.carto",
-    "line": 12
+    "line": 18
    },
-   "hash": "55b025"
+   "hash": "01b09c"
+  },
+  "plugins.pentara.pentara.overview.12": {
+   "source": "Spring, summer, autumn and winter, 3 weeks each. Wind, storms, snow and slower crops in the cold.",
+   "placeholders": [],
+   "context": {
+    "node": "overview",
+    "file": "src/plugins/pentara.carto",
+    "line": 18
+   },
+   "hash": "c8e7bb"
+  },
+  "plugins.pentara.pentara.overview.13": {
+   "source": "Seasons & weather",
+   "placeholders": [],
+   "context": {
+    "node": "overview",
+    "file": "src/plugins/pentara.carto",
+    "line": 24
+   },
+   "hash": "3da21f"
+  },
+  "plugins.pentara.pentara.overview.2": {
+   "source": "PentaraSMP's own plugin. Most of it works behind the scenes. The parts you'll notice are double doors, chest shops and the seasons.",
+   "placeholders": [],
+   "context": {
+    "node": "overview",
+    "file": "src/plugins/pentara.carto",
+    "line": 13
+   },
+   "hash": "fa7de3"
   },
   "plugins.pentara.pentara.overview.3": {
    "source": "🚪 Double doors",
@@ -17448,7 +18516,7 @@
    "context": {
     "node": "overview",
     "file": "src/plugins/pentara.carto",
-    "line": 14
+    "line": 15
    },
    "hash": "e9d47a"
   },
@@ -17458,7 +18526,7 @@
    "context": {
     "node": "overview",
     "file": "src/plugins/pentara.carto",
-    "line": 14
+    "line": 15
    },
    "hash": "4ed436"
   },
@@ -17468,7 +18536,7 @@
    "context": {
     "node": "overview",
     "file": "src/plugins/pentara.carto",
-    "line": 15
+    "line": 16
    },
    "hash": "785c48"
   },
@@ -17478,7 +18546,7 @@
    "context": {
     "node": "overview",
     "file": "src/plugins/pentara.carto",
-    "line": 18
+    "line": 20
    },
    "hash": "75eb55"
   },
@@ -17491,7 +18559,7 @@
     ],
     "node": "overview",
     "file": "src/plugins/pentara.carto",
-    "line": 22
+    "line": 27
    },
    "hash": "749669"
   },
@@ -17501,7 +18569,7 @@
    "context": {
     "node": "overview",
     "file": "src/plugins/pentara.carto",
-    "line": 16
+    "line": 17
    },
    "hash": "d9d483"
   },
@@ -17511,7 +18579,7 @@
    "context": {
     "node": "overview",
     "file": "src/plugins/pentara.carto",
-    "line": 16
+    "line": 17
    },
    "hash": "1140df"
   },
@@ -17521,7 +18589,7 @@
    "context": {
     "node": "staff",
     "file": "src/plugins/pentara.carto",
-    "line": 31
+    "line": 36
    },
    "hash": "6692c8"
   },
@@ -17531,7 +18599,7 @@
    "context": {
     "node": "staff",
     "file": "src/plugins/pentara.carto",
-    "line": 32
+    "line": 37
    },
    "hash": "0de3d2"
   },
@@ -17541,7 +18609,7 @@
    "context": {
     "node": "staff",
     "file": "src/plugins/pentara.carto",
-    "line": 33
+    "line": 38
    },
    "hash": "a146e3"
   },
@@ -17551,7 +18619,7 @@
    "context": {
     "node": "staff",
     "file": "src/plugins/pentara.carto",
-    "line": 34
+    "line": 39
    },
    "hash": "4a9b89"
   },
@@ -17561,7 +18629,7 @@
    "context": {
     "node": "staff",
     "file": "src/plugins/pentara.carto",
-    "line": 35
+    "line": 40
    },
    "hash": "e02617"
   },
@@ -17571,7 +18639,7 @@
    "context": {
     "node": "staff",
     "file": "src/plugins/pentara.carto",
-    "line": 36
+    "line": 41
    },
    "hash": "ff6bc1"
   },
@@ -17870,6 +18938,569 @@
     "line": 47
    },
    "hash": "90cf1f"
+  },
+  "plugins.seasons.seasons.farming.1": {
+   "source": "🍂 Seasons · Farming",
+   "placeholders": [],
+   "context": {
+    "node": "farming",
+    "file": "src/plugins/seasons.carto",
+    "line": 37
+   },
+   "hash": "edd890"
+  },
+  "plugins.seasons.seasons.farming.10": {
+   "source": "That's how fast crops grow outdoors. Crops with a roof or glass over them always grow at least at normal speed, so a greenhouse keeps you farming through winter.",
+   "placeholders": [],
+   "context": {
+    "node": "farming",
+    "file": "src/plugins/seasons.carto",
+    "line": 42
+   },
+   "hash": "5ef4ac"
+  },
+  "plugins.seasons.seasons.farming.11": {
+   "source": "Bone meal works as normal all year, and animals grow and breed as normal too.",
+   "placeholders": [],
+   "context": {
+    "node": "farming",
+    "file": "src/plugins/seasons.carto",
+    "line": 43
+   },
+   "hash": "21df91"
+  },
+  "plugins.seasons.seasons.farming.12": {
+   "source": "Stock up in autumn, build a greenhouse, or live off meat. Winter won't starve you.",
+   "placeholders": [],
+   "context": {
+    "node": "farming",
+    "file": "src/plugins/seasons.carto",
+    "line": 44
+   },
+   "hash": "ff4cd3"
+  },
+  "plugins.seasons.seasons.farming.2": {
+   "source": "Spring",
+   "placeholders": [],
+   "context": {
+    "node": "farming",
+    "file": "src/plugins/seasons.carto",
+    "line": 38
+   },
+   "hash": "db29e8"
+  },
+  "plugins.seasons.seasons.farming.3": {
+   "source": "110%",
+   "placeholders": [],
+   "context": {
+    "node": "farming",
+    "file": "src/plugins/seasons.carto",
+    "line": 38
+   },
+   "hash": "bb1e76"
+  },
+  "plugins.seasons.seasons.farming.4": {
+   "source": "Summer",
+   "placeholders": [],
+   "context": {
+    "node": "farming",
+    "file": "src/plugins/seasons.carto",
+    "line": 39
+   },
+   "hash": "c0de24"
+  },
+  "plugins.seasons.seasons.farming.5": {
+   "source": "100%",
+   "placeholders": [],
+   "context": {
+    "node": "farming",
+    "file": "src/plugins/seasons.carto",
+    "line": 39
+   },
+   "hash": "32e489"
+  },
+  "plugins.seasons.seasons.farming.6": {
+   "source": "Autumn",
+   "placeholders": [],
+   "context": {
+    "node": "farming",
+    "file": "src/plugins/seasons.carto",
+    "line": 40
+   },
+   "hash": "e0906c"
+  },
+  "plugins.seasons.seasons.farming.7": {
+   "source": "75%",
+   "placeholders": [],
+   "context": {
+    "node": "farming",
+    "file": "src/plugins/seasons.carto",
+    "line": 40
+   },
+   "hash": "10963a"
+  },
+  "plugins.seasons.seasons.farming.8": {
+   "source": "Winter",
+   "placeholders": [],
+   "context": {
+    "node": "farming",
+    "file": "src/plugins/seasons.carto",
+    "line": 41
+   },
+   "hash": "1b1786"
+  },
+  "plugins.seasons.seasons.farming.9": {
+   "source": "25%",
+   "placeholders": [],
+   "context": {
+    "node": "farming",
+    "file": "src/plugins/seasons.carto",
+    "line": 41
+   },
+   "hash": "72da55"
+  },
+  "plugins.seasons.seasons.overview.1": {
+   "source": "🍂 Seasons & weather",
+   "placeholders": [],
+   "context": {
+    "node": "overview",
+    "file": "src/plugins/seasons.carto",
+    "line": 10
+   },
+   "hash": "01b09c"
+  },
+  "plugins.seasons.seasons.overview.10": {
+   "source": "Snow settles, ponds freeze and crops barely grow.",
+   "placeholders": [],
+   "context": {
+    "node": "overview",
+    "file": "src/plugins/seasons.carto",
+    "line": 16
+   },
+   "hash": "9d7fdd"
+  },
+  "plugins.seasons.seasons.overview.11": {
+   "source": "See the date, the season and which way the wind is blowing.",
+   "placeholders": [],
+   "context": {
+    "node": "overview",
+    "file": "src/plugins/seasons.carto",
+    "line": 17
+   },
+   "hash": "7b4103"
+  },
+  "plugins.seasons.seasons.overview.12": {
+   "source": "Wind and storms",
+   "placeholders": [],
+   "context": {
+    "node": "overview",
+    "file": "src/plugins/seasons.carto",
+    "line": 19
+   },
+   "hash": "390670"
+  },
+  "plugins.seasons.seasons.overview.13": {
+   "source": "Farming",
+   "placeholders": [],
+   "context": {
+    "node": "overview",
+    "file": "src/plugins/seasons.carto",
+    "line": 20
+   },
+   "hash": "a61abd"
+  },
+  "plugins.seasons.seasons.overview.14": {
+   "source": "Snow and ice",
+   "placeholders": [],
+   "context": {
+    "node": "overview",
+    "file": "src/plugins/seasons.carto",
+    "line": 21
+   },
+   "hash": "b51418"
+  },
+  "plugins.seasons.seasons.overview.15": {
+   "source": "Staff",
+   "placeholders": [],
+   "context": {
+    "tags": [
+     "danger"
+    ],
+    "node": "overview",
+    "file": "src/plugins/seasons.carto",
+    "line": 22
+   },
+   "hash": "681927"
+  },
+  "plugins.seasons.seasons.overview.2": {
+   "source": "The world goes through spring, summer, autumn and winter. Each season lasts 3 weeks of real time, so a year takes 12 weeks. Plan around it if you like, or ignore it and carry on.",
+   "placeholders": [],
+   "context": {
+    "node": "overview",
+    "file": "src/plugins/seasons.carto",
+    "line": 11
+   },
+   "hash": "957543"
+  },
+  "plugins.seasons.seasons.overview.3": {
+   "source": "🌱 Spring",
+   "placeholders": [],
+   "context": {
+    "node": "overview",
+    "file": "src/plugins/seasons.carto",
+    "line": 13
+   },
+   "hash": "bdbc17"
+  },
+  "plugins.seasons.seasons.overview.4": {
+   "source": "Rainy. Crops grow a little faster.",
+   "placeholders": [],
+   "context": {
+    "node": "overview",
+    "file": "src/plugins/seasons.carto",
+    "line": 13
+   },
+   "hash": "0745b7"
+  },
+  "plugins.seasons.seasons.overview.5": {
+   "source": "☀️ Summer",
+   "placeholders": [],
+   "context": {
+    "node": "overview",
+    "file": "src/plugins/seasons.carto",
+    "line": 14
+   },
+   "hash": "6b80e5"
+  },
+  "plugins.seasons.seasons.overview.6": {
+   "source": "Mostly dry, with the odd big thunderstorm.",
+   "placeholders": [],
+   "context": {
+    "node": "overview",
+    "file": "src/plugins/seasons.carto",
+    "line": 14
+   },
+   "hash": "251b84"
+  },
+  "plugins.seasons.seasons.overview.7": {
+   "source": "🍂 Autumn",
+   "placeholders": [],
+   "context": {
+    "node": "overview",
+    "file": "src/plugins/seasons.carto",
+    "line": 15
+   },
+   "hash": "fb2a6f"
+  },
+  "plugins.seasons.seasons.overview.8": {
+   "source": "Windy. Leaves fall and crops slow down.",
+   "placeholders": [],
+   "context": {
+    "node": "overview",
+    "file": "src/plugins/seasons.carto",
+    "line": 15
+   },
+   "hash": "259776"
+  },
+  "plugins.seasons.seasons.overview.9": {
+   "source": "❄️ Winter",
+   "placeholders": [],
+   "context": {
+    "node": "overview",
+    "file": "src/plugins/seasons.carto",
+    "line": 16
+   },
+   "hash": "54e9e8"
+  },
+  "plugins.seasons.seasons.snow.1": {
+   "source": "🍂 Seasons · Snow and ice",
+   "placeholders": [],
+   "context": {
+    "node": "snow",
+    "file": "src/plugins/seasons.carto",
+    "line": 48
+   },
+   "hash": "df2c5a"
+  },
+  "plugins.seasons.seasons.snow.2": {
+   "source": "Snow",
+   "placeholders": [],
+   "context": {
+    "node": "snow",
+    "file": "src/plugins/seasons.carto",
+    "line": 49
+   },
+   "hash": "4f946d"
+  },
+  "plugins.seasons.seasons.snow.3": {
+   "source": "In winter it snows where it would normally rain, and a layer of snow settles on open ground. It never builds up deeper than one layer, and torches stop it settling nearby.",
+   "placeholders": [],
+   "context": {
+    "node": "snow",
+    "file": "src/plugins/seasons.carto",
+    "line": 49
+   },
+   "hash": "636dfe"
+  },
+  "plugins.seasons.seasons.snow.4": {
+   "source": "Ice",
+   "placeholders": [],
+   "context": {
+    "node": "snow",
+    "file": "src/plugins/seasons.carto",
+    "line": 50
+   },
+   "hash": "2a1a63"
+  },
+  "plugins.seasons.seasons.snow.5": {
+   "source": "In the coldest weeks, ponds, lakes and rivers freeze over from the banks inward. Oceans don't freeze. Frozen rivers make good ice boat roads.",
+   "placeholders": [],
+   "context": {
+    "node": "snow",
+    "file": "src/plugins/seasons.carto",
+    "line": 50
+   },
+   "hash": "e48ae9"
+  },
+  "plugins.seasons.seasons.snow.6": {
+   "source": "Mountains",
+   "placeholders": [],
+   "context": {
+    "node": "snow",
+    "file": "src/plugins/seasons.carto",
+    "line": 51
+   },
+   "hash": "0e9b3a"
+  },
+  "plugins.seasons.seasons.snow.7": {
+   "source": "It's colder higher up, so winter reaches mountains first and stays there longest.",
+   "placeholders": [],
+   "context": {
+    "node": "snow",
+    "file": "src/plugins/seasons.carto",
+    "line": 51
+   },
+   "hash": "6245e9"
+  },
+  "plugins.seasons.seasons.snow.8": {
+   "source": "Everything melts again in spring, sunny spots first.",
+   "placeholders": [],
+   "context": {
+    "node": "snow",
+    "file": "src/plugins/seasons.carto",
+    "line": 52
+   },
+   "hash": "b32349"
+  },
+  "plugins.seasons.seasons.snow.9": {
+   "source": "Only snow and ice that fell or froze on its own melts. Snow and ice you placed are never touched.",
+   "placeholders": [],
+   "context": {
+    "node": "snow",
+    "file": "src/plugins/seasons.carto",
+    "line": 53
+   },
+   "hash": "c6a192"
+  },
+  "plugins.seasons.seasons.staff.1": {
+   "source": "🍂 Seasons · Staff",
+   "placeholders": [],
+   "context": {
+    "node": "staff",
+    "file": "src/plugins/seasons.carto",
+    "line": 57
+   },
+   "hash": "e42435"
+  },
+  "plugins.seasons.seasons.staff.2": {
+   "source": "For testing. Admins have `pentara.seasons.admin`.",
+   "placeholders": [],
+   "context": {
+    "node": "staff",
+    "file": "src/plugins/seasons.carto",
+    "line": 58
+   },
+   "hash": "045cb5"
+  },
+  "plugins.seasons.seasons.staff.3": {
+   "source": "Jump to a day of a season. The calendar carries on from there.",
+   "placeholders": [],
+   "context": {
+    "node": "staff",
+    "file": "src/plugins/seasons.carto",
+    "line": 59
+   },
+   "hash": "153289"
+  },
+  "plugins.seasons.seasons.staff.4": {
+   "source": "Start a storm in your world. Without a type you get a blizzard in winter and a gale otherwise.",
+   "placeholders": [],
+   "context": {
+    "node": "staff",
+    "file": "src/plugins/seasons.carto",
+    "line": 60
+   },
+   "hash": "8f3acc"
+  },
+  "plugins.seasons.seasons.staff.5": {
+   "source": "End the storm in your world.",
+   "placeholders": [],
+   "context": {
+    "node": "staff",
+    "file": "src/plugins/seasons.carto",
+    "line": 61
+   },
+   "hash": "011625"
+  },
+  "plugins.seasons.seasons.staff.6": {
+   "source": "Fix the wind, for example `/season wind north-east 0.9`. It only pushes above 0.7.",
+   "placeholders": [],
+   "context": {
+    "node": "staff",
+    "file": "src/plugins/seasons.carto",
+    "line": 62
+   },
+   "hash": "b32a54"
+  },
+  "plugins.seasons.seasons.staff.7": {
+   "source": "Let the wind change on its own again.",
+   "placeholders": [],
+   "context": {
+    "node": "staff",
+    "file": "src/plugins/seasons.carto",
+    "line": 63
+   },
+   "hash": "240d1b"
+  },
+  "plugins.seasons.seasons.staff.8": {
+   "source": "Everything else, from season lengths to storm strength, can be changed in `seasons.yml`.",
+   "placeholders": [],
+   "context": {
+    "node": "staff",
+    "file": "src/plugins/seasons.carto",
+    "line": 64
+   },
+   "hash": "edcc91"
+  },
+  "plugins.seasons.seasons.wind.1": {
+   "source": "🍂 Seasons · Wind and storms",
+   "placeholders": [],
+   "context": {
+    "node": "wind",
+    "file": "src/plugins/seasons.carto",
+    "line": 25
+   },
+   "hash": "3c7270"
+  },
+  "plugins.seasons.seasons.wind.10": {
+   "source": "A storm is announced above your hotbar and builds up over a minute. It pushes players and mobs that are out in the open. You can always walk against it, and **sneaking** halves the push. Anything with a roof over it is sheltered.",
+   "placeholders": [],
+   "context": {
+    "node": "wind",
+    "file": "src/plugins/seasons.carto",
+    "line": 31
+   },
+   "hash": "612476"
+  },
+  "plugins.seasons.seasons.wind.11": {
+   "source": "A tail wind helps when you're flying with an elytra, even in everyday wind.",
+   "placeholders": [],
+   "context": {
+    "node": "wind",
+    "file": "src/plugins/seasons.carto",
+    "line": 32
+   },
+   "hash": "ecc283"
+  },
+  "plugins.seasons.seasons.wind.12": {
+   "source": "Blizzards make you hungry faster when you're out in the open. Stand near a torch or campfire, or go inside, to stop it.",
+   "placeholders": [],
+   "context": {
+    "node": "wind",
+    "file": "src/plugins/seasons.carto",
+    "line": 33
+   },
+   "hash": "36a009"
+  },
+  "plugins.seasons.seasons.wind.2": {
+   "source": "The wind slowly changes direction and strength. Outside you'll see it carrying particles, more and faster the stronger it blows. Indoors you won't see any.",
+   "placeholders": [],
+   "context": {
+    "node": "wind",
+    "file": "src/plugins/seasons.carto",
+    "line": 26
+   },
+   "hash": "854727"
+  },
+  "plugins.seasons.seasons.wind.3": {
+   "source": "Everyday wind is just for show. Only storms are strong enough to push you around, and they're rare, a few times a season:",
+   "placeholders": [],
+   "context": {
+    "node": "wind",
+    "file": "src/plugins/seasons.carto",
+    "line": 27
+   },
+   "hash": "b25c56"
+  },
+  "plugins.seasons.seasons.wind.4": {
+   "source": "Gales",
+   "placeholders": [],
+   "context": {
+    "node": "wind",
+    "file": "src/plugins/seasons.carto",
+    "line": 28
+   },
+   "hash": "fc8107"
+  },
+  "plugins.seasons.seasons.wind.5": {
+   "source": "Autumn and spring.",
+   "placeholders": [],
+   "context": {
+    "node": "wind",
+    "file": "src/plugins/seasons.carto",
+    "line": 28
+   },
+   "hash": "32a31a"
+  },
+  "plugins.seasons.seasons.wind.6": {
+   "source": "Blizzards",
+   "placeholders": [],
+   "context": {
+    "node": "wind",
+    "file": "src/plugins/seasons.carto",
+    "line": 29
+   },
+   "hash": "09bed1"
+  },
+  "plugins.seasons.seasons.wind.7": {
+   "source": "Winter. Snow and wind together.",
+   "placeholders": [],
+   "context": {
+    "node": "wind",
+    "file": "src/plugins/seasons.carto",
+    "line": 29
+   },
+   "hash": "3c0e00"
+  },
+  "plugins.seasons.seasons.wind.8": {
+   "source": "Squalls",
+   "placeholders": [],
+   "context": {
+    "node": "wind",
+    "file": "src/plugins/seasons.carto",
+    "line": 30
+   },
+   "hash": "ff1074"
+  },
+  "plugins.seasons.seasons.wind.9": {
+   "source": "Ahead of some summer thunderstorms.",
+   "placeholders": [],
+   "context": {
+    "node": "wind",
+    "file": "src/plugins/seasons.carto",
+    "line": 30
+   },
+   "hash": "e4d9f6"
   },
   "plugins.shops.shops.buying.1": {
    "source": "🛒 Chest Shops · Buying",
