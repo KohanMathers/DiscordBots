@@ -19,6 +19,7 @@ import { targetChannel } from '../../discord/router.ts';
 import { t } from '../../messages.ts';
 import { runPurge } from '../../services/purge.ts';
 import type { CommandSpec, ComponentSpec, Module } from '../types.ts';
+import { exportCancel, exportMessages } from './export.ts';
 
 const MM = PermissionFlagsBits.ManageMessages;
 const LOCKABLE = [ChannelType.GuildText, ChannelType.GuildAnnouncement, ChannelType.GuildForum, ChannelType.GuildMedia, ChannelType.GuildVoice, ChannelType.GuildStageVoice] as const;
@@ -194,9 +195,9 @@ const purgeCancel: ComponentSpec = {
 export const moderationModule: Module = {
   id: 'moderation',
   name: 'Moderation',
-  description: 'Lock and unlock channels, and purge messages',
-  commands: [lock, unlock, purge],
-  components: [purgeCancel],
+  description: 'Lock and unlock channels, and purge or export messages',
+  commands: [lock, unlock, purge, exportMessages],
+  components: [purgeCancel, exportCancel],
   migrations: {
     '0100_moderation': {
       async up(db) {

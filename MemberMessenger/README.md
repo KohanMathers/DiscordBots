@@ -24,7 +24,7 @@ pnpm start
 
 `pnpm test` runs the tests (no network) and `pnpm typecheck` checks types. On Pterodactyl, use the shared egg at the repo root with App Directory `MemberMessenger`.
 
-**Developer Portal:** turn on the **Server Members** intent. Join positions and member counts need it. Message Content stays off unless you set `ENABLE_MESSAGE_CONTENT=true`, which enables passive auto-responses and `/purge contains:`.
+**Developer Portal:** turn on the **Server Members** intent. Join positions and member counts need it. Message Content stays off unless you set `ENABLE_MESSAGE_CONTENT=true`, which enables passive auto-responses and `/purge contains:`. `/exportmessages` needs Message Content on in the portal, but not the setting.
 
 **Invite permissions:** View Channels, Send Messages, Send Messages in Threads, Embed Links, Read Message History, Manage Messages (purge) and Manage Roles (lock, which edits channel permissions). Scopes: `bot applications.commands`.
 
@@ -38,6 +38,7 @@ pnpm start
 | `/server info`                                                                           | everyone        | Owner, age, people/bot split, channels, roles, boosts, verification                                                |
 | `/lock [channel] [duration] [reason]`, `/unlock [channel]`                               | Manage Messages | Exact snapshot and restore of overrides, optional auto-unlock. In a thread, acts on the parent channel             |
 | `/purge amount [user] [contains] [bots_only] [include_pinned]`                           | Manage Messages | 1–1000 messages, batched; messages older than 14 days are deleted one by one; progress updates and a Cancel button |
+| `/exportmessages channel format [from] [to]`                                             | Manage Messages | Saves a channel or thread as txt, md, html, json, jsonl, csv or xml. `from` and `to` take message IDs or links     |
 | `/autoresponse add\|edit\|remove\|list`, right-click a message -> **Send auto-response** | Manage Messages | Saved replies with case-insensitive keywords, an optional embed, and optional passive matching                     |
 | `/schedule create\|list\|edit\|cancel\|preview`                                          | Manage Messages | One-off or daily/weekly/monthly posts; time zone aware; the text is written in a form                              |
 | `/fun intro [member]`, `/fun tonight`                                                    | everyone        | Top Gear-style intros from the content packs                                                                       |
@@ -63,7 +64,11 @@ Moderation and settings replies are ephemeral; info and fun replies are public. 
   - **Downtime:** after a restart, overdue messages within the grace window (24 h by default) are sent. Older ones are marked `missed` and the creator is told.
   - **Time input:** `when` accepts `DD/MM/YYYY HH:MM`, `YYYY-MM-DD HH:MM`, `HH:MM`, `tomorrow HH:MM` or `in 2h`. Past times are rejected. Abbreviations like `EST` are rejected with a suggestion (`America/New_York`).
 - **Join position.** A join-order index is kept up to date from member join and leave events, and rebuilt from a full member fetch at most daily. A lookup is one indexed count (tested at 10,000 members), with bots excluded.
-- **Audit log.** Locks, unlocks, purges, auto-response changes, schedule changes and settings changes each write an `audit_log` row. A job posts an embed to `log.channel`; the row and the job are written in the same transaction.
+- **Message exports.** `/exportmessages` reads from `from` (or the start of the channel) to `to` (or the moment the command was run), both included, and replies privately with the file.
+  - **Limits:** one export per server at a time. It stops after 12 minutes, because Discord closes the reply at 15, then sends what it has and gives the ID to continue from. Files over the upload limit are gzipped.
+  - **Access:** you need Manage Messages, View Channel and Read Message History in the exported channel. For a private thread you must also be in it or have Manage Threads.
+  - **Contents:** attachments are saved as links, which Discord expires. CSV cells that look like formulas get a leading `'`; JSON keeps the exact text.
+- **Audit log.** Locks, unlocks, purges, message exports, auto-response changes, schedule changes and settings changes each write an `audit_log` row. A job posts an embed to `log.channel`; the row and the job are written in the same transaction.
 - **Data lifecycle.** Leaving a server sets `left_at`. A daily job deletes everything for servers gone longer than `GUILD_DATA_GRACE_DAYS` (30). Rejoining cancels it. `/config export` and `/config reset-data` cover data requests.
 - **Ops.**
   - `/healthz` returns 200 only when the gateway is connected and the database answers.

@@ -14,7 +14,7 @@ fill it in.**
 
 ## Base version this fork tracks
 
-- MemberMessenger base: 3.0.3 (see CHANGELOG.md)
+- MemberMessenger base: 3.1.0 (see CHANGELOG.md)
 
 ## Changes from the base
 
