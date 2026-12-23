@@ -1,0 +1,8 @@
+[project]
+name    = "pluginhelp-fixture"
+version = "0.1.0"
+src     = "src"
+
+[build]
+entries = ["help.menu.pluginhelp"]
+profile = "strict"

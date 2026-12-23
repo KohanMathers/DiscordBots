@@ -1,0 +1,45 @@
+module help.menu
+
+import help.ui.{Page, Tip, Section, Command, Link, Option, back, home, has_permission}
+
+@endless
+pub map pluginhelp
+    node menu: Page
+        title = "Plugin help"
+        Tip("Pick one.")
+        choice
+            > "Homes"
+                call homes()
+                -> self
+            > "Other"
+                call homes()
+                -> self
+
+pub map homes
+    on back -> back
+    on home -> end
+
+    node overview: Page
+        title = "Homes"
+        color = "#3ba55d"
+        Section("Homes", "Up to 10.", inline: true)
+        Section("Warmup", "3 seconds.", inline: true)
+        choice
+            > "Commands" #primary -> commands
+            > "Store" -> store
+            > "Staff" if has_permission("ManageMessages") #danger -> staff
+
+    node commands: Page
+        title = "Commands"
+        Command("/sethome", "Save a home.")
+        Command("/home [name]", "Go home.", permission: "homes.use", aliases: ["/h"])
+        await
+
+    node store: Page
+        title = "Store"
+        Link("Open the store", "https://example.com/store")
+        await
+
+    node staff: Page
+        title = "Staff"
+        await
